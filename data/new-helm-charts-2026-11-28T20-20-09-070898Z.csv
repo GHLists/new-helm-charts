@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-11-28T19:28:18Z,wireguard-exporter,wireguard-exporter,0.3.3,"Prometheus exporter for WireGuard (kernel netlink), deployed as a DaemonSet"
+2026-11-28T19:30:56Z,config-portal,envmap,0.7.77,"Self-hosted DevOps control plane — GitOps config editing, cluster visibility and management, pipelines, security audit, logs and inventory."

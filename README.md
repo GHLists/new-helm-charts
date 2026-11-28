@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 13:22 UTC
+## Latest list — 2026-11-28 20:20 UTC
 
-New charts added between 2026-11-28 12:19 UTC and 2026-11-28 13:22 UTC.
+New charts added between 2026-11-28 19:19 UTC and 2026-11-28 20:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-28T13-22-18-239961Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-28T20-20-09-070898Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-28 13:03:02 | [netatlas](https://artifacthub.io/packages/helm/netatlas/netatlas) | netatlas | 0.1.0 | See the network policies of several Kubernetes clusters from one place. |
+| 2026-11-28 19:28:18 | [wireguard-exporter](https://artifacthub.io/packages/helm/wireguard-exporter/wireguard-exporter) | wireguard-exporter | 0.3.3 | Prometheus exporter for WireGuard (kernel netlink), deployed as a DaemonSet |
+| 2026-11-28 19:30:56 | [config-portal](https://artifacthub.io/packages/helm/envmap/config-portal) | envmap | 0.7.77 | Self-hosted DevOps control plane — GitOps config editing, cluster visibility an… |
 
 ## Data source
 
