@@ -1,0 +1,6 @@
+created_at,chart,repository,version,description
+2026-11-29T11:21:00Z,graphiti-mcp,upstreamyard,0.1.0,"Graphiti MCP server Helm chart for Kubernetes. Zep's open-source temporal knowledge graph memory for AI agents (Claude, Cursor, any MCP client) over streamable HTTP, on the official knowledge-graph-mcp image, with FalkorDB or Neo4j, OpenAI, Azure OpenAI, Anthropic, Gemini, Groq or any OpenAI-compat…"
+2026-11-29T11:44:08Z,voimain-relay,biatec-repo,5.1.1,VOI relay node for voimain-1.0 blockchain.
+2026-11-29T11:47:22Z,algorand-indexer,biatec-repo,3.11.1,"Algorand indexer (follower node, conduit, postgres and indexer API) for the Algorand mainnet blockchain."
+2026-11-29T11:47:22Z,voimain-indexer,biatec-repo,3.11.1,"Voi indexer (follower node, conduit, postgres and indexer API) for the Voi mainnet blockchain."
+2026-11-29T11:57:14Z,vss,vss,0.1.0-beta.1,"Vesicle Server Suite (VSS), a Matrix homeserver built as microservices."
