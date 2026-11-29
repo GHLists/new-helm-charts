@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 16:18 UTC
+## Latest list — 2026-11-29 17:19 UTC
 
-New charts added between 2026-11-29 15:21 UTC and 2026-11-29 16:18 UTC.
+New charts added between 2026-11-29 16:18 UTC and 2026-11-29 17:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-29T16-18-47-208854Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-29T17-19-21-399446Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-29 15:40:49 | [nifi](https://artifacthub.io/packages/helm/upstreamyard/nifi) | upstreamyard | 0.1.0 | Apache NiFi Helm chart for Kubernetes. Clustered NiFi 2.x on the official image… |
+| 2026-11-29 16:38:18 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-11-29 16:57:05 | [talaan](https://artifacthub.io/packages/helm/talaan/talaan) | talaan | 0.3.0 | Lightweight LDAPv3 + SCIM directory with a full change history |
 
 ## Data source
 
