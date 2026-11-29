@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 15:21 UTC
+## Latest list — 2026-11-29 16:18 UTC
 
-New charts added between 2026-11-29 14:21 UTC and 2026-11-29 15:21 UTC.
+New charts added between 2026-11-29 15:21 UTC and 2026-11-29 16:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-29T15-21-04-020296Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-29T16-18-47-208854Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-29 14:31:27 | [kubernetes-tool-orchestrator](https://artifacthub.io/packages/helm/kubernetes-tool-orchestrator/kubernetes-tool-orchestrator) | kubernetes-tool-orchest… | 0.1.0 | Governed tool execution for AI agents on Kubernetes (KTO tool API) |
+| 2026-11-29 15:40:49 | [nifi](https://artifacthub.io/packages/helm/upstreamyard/nifi) | upstreamyard | 0.1.0 | Apache NiFi Helm chart for Kubernetes. Clustered NiFi 2.x on the official image… |
 
 ## Data source
 

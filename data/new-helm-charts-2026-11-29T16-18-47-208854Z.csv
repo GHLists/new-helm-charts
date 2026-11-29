@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-11-29T15:40:49Z,nifi,upstreamyard,0.1.0,"Apache NiFi Helm chart for Kubernetes. Clustered NiFi 2.x on the official image without ZooKeeper (Kubernetes leader election and state), TLS between nodes generated or from cert-manager, single-user, OIDC or LDAP login, safe scale-down that offloads queued data, non-root and helm test. Community c…"
