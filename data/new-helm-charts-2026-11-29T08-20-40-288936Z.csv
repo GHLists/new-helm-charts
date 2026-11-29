@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-11-29T07:34:22Z,krakend,upstreamyard,0.1.0,"KrakenD Helm chart for Kubernetes. KrakenD 3 Community Edition API gateway on the official image, with flexible configuration (templates, settings, secrets from environment variables), config linting before rollout, zero-downtime rolling upgrades, Prometheus metrics, TLS, HPA, Gateway API HTTPRoute…"
+2026-11-29T07:36:51Z,otari,upstreamyard,0.1.0,"Otari Helm chart for Kubernetes. Mozilla.ai's open-source, self-hosted AI gateway and LLM proxy (one OpenAI-compatible endpoint for 40+ providers, virtual API keys, budgets, rate limits, usage tracking) on the official image, with PostgreSQL migrations, multiple replicas, Redis rate limits, S3 file…"

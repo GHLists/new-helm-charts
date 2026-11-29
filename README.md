@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 20:20 UTC
+## Latest list — 2026-11-29 08:20 UTC
 
-New charts added between 2026-11-28 19:19 UTC and 2026-11-28 20:20 UTC.
+New charts added between 2026-11-29 07:18 UTC and 2026-11-29 08:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-28T20-20-09-070898Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-29T08-20-40-288936Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-28 19:28:18 | [wireguard-exporter](https://artifacthub.io/packages/helm/wireguard-exporter/wireguard-exporter) | wireguard-exporter | 0.3.3 | Prometheus exporter for WireGuard (kernel netlink), deployed as a DaemonSet |
-| 2026-11-28 19:30:56 | [config-portal](https://artifacthub.io/packages/helm/envmap/config-portal) | envmap | 0.7.77 | Self-hosted DevOps control plane — GitOps config editing, cluster visibility an… |
+| 2026-11-29 07:34:22 | [krakend](https://artifacthub.io/packages/helm/upstreamyard/krakend) | upstreamyard | 0.1.0 | KrakenD Helm chart for Kubernetes. KrakenD 3 Community Edition API gateway on t… |
+| 2026-11-29 07:36:51 | [otari](https://artifacthub.io/packages/helm/upstreamyard/otari) | upstreamyard | 0.1.0 | Otari Helm chart for Kubernetes. Mozilla.ai's open-source, self-hosted AI gatew… |
 
 ## Data source
 
