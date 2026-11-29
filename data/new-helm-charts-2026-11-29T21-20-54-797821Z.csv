@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-11-29T20:22:42Z,voimain-relay,biatec-repo,5.1.1,VOI relay node for voimain-1.0 blockchain.
+2026-11-29T20:57:38Z,algorand-indexer,biatec-repo,3.11.1,"Algorand indexer (follower node, conduit, postgres and indexer API) for the Algorand mainnet blockchain."
+2026-11-29T20:57:38Z,voimain-indexer,biatec-repo,3.11.1,"Voi indexer (follower node, conduit, postgres and indexer API) for the Voi mainnet blockchain."
