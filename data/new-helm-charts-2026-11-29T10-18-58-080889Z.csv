@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-11-29T09:56:30Z,shadewright,shadewright,0.7.0-rc.1,A Kubernetes operations agent that diagnoses incidents with an LLM and proposes fixes only as GitOps pull requests
