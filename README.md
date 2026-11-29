@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 17:19 UTC
+## Latest list — 2026-11-29 18:20 UTC
 
-New charts added between 2026-11-29 16:18 UTC and 2026-11-29 17:19 UTC.
+New charts added between 2026-11-29 17:19 UTC and 2026-11-29 18:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-29T17-19-21-399446Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-29T18-20-04-233796Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-29 16:38:18 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
-| 2026-11-29 16:57:05 | [talaan](https://artifacthub.io/packages/helm/talaan/talaan) | talaan | 0.3.0 | Lightweight LDAPv3 + SCIM directory with a full change history |
+| 2026-11-29 17:42:22 | [voimain-relay](https://artifacthub.io/packages/helm/biatec-repo/voimain-relay) | biatec-repo | 5.1.1 | VOI relay node for voimain-1.0 blockchain. |
 
 ## Data source
 
