@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-11-30T08:39:53Z,pnex,pnex,0.3.2,"PNeX on Kubernetes — API, job worker, Rauthy (OIDC), OpenObserve, Valkey, RustFS and a CloudNativePG database."
+2026-11-30T08:39:53Z,pnex-runner,pnex,0.1.1,"PNeX runner on Kubernetes — takes agent runs, image builds and scans from a PNeX server and runs each one in its own pod."
