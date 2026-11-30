@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-11-29T23:53:04Z,trama-server,microboxlabs,0.1.0,"A Helm chart for the Trama sharing server — shared boards, their live queries and the web viewer"
