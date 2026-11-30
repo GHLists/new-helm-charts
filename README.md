@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 21:19 UTC
+## Latest list — 2026-11-30 22:21 UTC
 
-New charts added between 2026-11-30 20:20 UTC and 2026-11-30 21:19 UTC.
+New charts added between 2026-11-30 21:19 UTC and 2026-11-30 22:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T21-19-40-497223Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T22-21-38-368921Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-30 20:21:33 | [qrep](https://artifacthub.io/packages/helm/ibm-helm/qrep) | ibm-helm | 1.0.0 | Helm chart to deploy QRep for a Db2 instance |
-| 2026-11-30 20:21:33 | [qrep-rbac](https://artifacthub.io/packages/helm/ibm-helm/qrep-rbac) | ibm-helm | 1.0.0 | Helm chart for QRep shared RBAC resources |
-| 2026-11-30 20:55:56 | [flyte-devbox](https://artifacthub.io/packages/helm/flyte/flyte-devbox) | flyte | 0.1.0 | A Helm chart for the Flyte local demo cluster |
+| 2026-11-30 21:47:24 | [domain-locker](https://artifacthub.io/packages/helm/domain-locker/domain-locker) | domain-locker | 0.3.10 | A Helm chart for deploying Domain Locker |
 
 ## Data source
 
