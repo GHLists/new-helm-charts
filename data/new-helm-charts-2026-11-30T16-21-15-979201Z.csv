@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-11-30T15:28:16Z,shardscope,shardscope,0.6.2,Read-only Elasticsearch and OpenSearch cluster dashboard that goes down to the shard

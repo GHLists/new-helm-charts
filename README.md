@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 14:19 UTC
+## Latest list — 2026-11-30 16:21 UTC
 
-New charts added between 2026-11-30 13:19 UTC and 2026-11-30 14:19 UTC.
+New charts added between 2026-11-30 15:21 UTC and 2026-11-30 16:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T14-19-21-944599Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T16-21-15-979201Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-30 13:53:29 | [openunison-k8s-cluster-management-by-group](https://artifacthub.io/packages/helm/tremolo/openunison-k8s-cluster-management-by-group) | tremolo | 0.1.0 | A Helm chart for Kubernetes |
-| 2026-11-30 13:53:29 | [openunison-vcluster-admins](https://artifacthub.io/packages/helm/tremolo/openunison-vcluster-admins) | tremolo | 0.1.0 | Generates cluster-admins for vclusters |
+| 2026-11-30 15:28:16 | [shardscope](https://artifacthub.io/packages/helm/shardscope/shardscope) | shardscope | 0.6.2 | Read-only Elasticsearch and OpenSearch cluster dashboard that goes down to the… |
 
 ## Data source
 
