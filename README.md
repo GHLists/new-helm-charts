@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 22:21 UTC
+## Latest list — 2026-11-30 23:21 UTC
 
-New charts added between 2026-11-30 21:19 UTC and 2026-11-30 22:21 UTC.
+New charts added between 2026-11-30 22:21 UTC and 2026-11-30 23:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T22-21-38-368921Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T23-21-45-596022Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-30 21:47:24 | [domain-locker](https://artifacthub.io/packages/helm/domain-locker/domain-locker) | domain-locker | 0.3.10 | A Helm chart for deploying Domain Locker |
+| 2026-11-30 22:31:17 | [havewa](https://artifacthub.io/packages/helm/havewa/havewa) | havewa | 0.1.0 | Helm chart for HaVeWa, an open-source property management (Hausverwaltung / WEG… |
+| 2026-11-30 22:40:29 | [kubepilot](https://artifacthub.io/packages/helm/kubepilot/kubepilot) | kubepilot | 0.3.0 | Strictly read-only Kubernetes and GenAI root-cause diagnosis service, Web Conso… |
+| 2026-11-30 23:03:28 | [ella-smsc](https://artifacthub.io/packages/helm/openshift/ella-smsc) | openshift | 0.1.4 | Ella SMSC, an SMS service center for private 4G and 5G networks. |
 
 ## Data source
 
