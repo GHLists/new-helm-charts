@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-11-30T18:44:34Z,hydradb,quench-hydradb,0.0.1,"HydraDB -- graph database on object storage (SlateDB on S3 or a local volume) with OpenCypher over Bolt and HTTP. Shipped under the Elastic License 2.0, which is NOT OSI-approved and bars offering it to third parties as a hosted or managed service; read the licence before deploying. Single-node sha…"

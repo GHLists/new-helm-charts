@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 16:21 UTC
+## Latest list — 2026-11-30 19:19 UTC
 
-New charts added between 2026-11-30 15:21 UTC and 2026-11-30 16:21 UTC.
+New charts added between 2026-11-30 18:22 UTC and 2026-11-30 19:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T16-21-15-979201Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T19-19-45-605012Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-30 15:28:16 | [shardscope](https://artifacthub.io/packages/helm/shardscope/shardscope) | shardscope | 0.6.2 | Read-only Elasticsearch and OpenSearch cluster dashboard that goes down to the… |
+| 2026-11-30 18:44:34 | [hydradb](https://artifacthub.io/packages/helm/quench-hydradb/hydradb) | quench-hydradb | 0.0.1 | HydraDB -- graph database on object storage (SlateDB on S3 or a local volume) w… |
 
 ## Data source
 
