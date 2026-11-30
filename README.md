@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 02:21 UTC
+## Latest list — 2026-11-30 03:21 UTC
 
-New charts added between 2026-11-30 01:21 UTC and 2026-11-30 02:21 UTC.
+New charts added between 2026-11-30 02:21 UTC and 2026-11-30 03:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T02-21-11-130867Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T03-21-11-462823Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-30 01:38:30 | [home-assistant](https://artifacthub.io/packages/helm/schichtel/home-assistant) | schichtel | 0.1.1 | A Helm chart for Home Assistant |
+| 2026-11-30 03:02:06 | [llm-gateway](https://artifacthub.io/packages/helm/helm-charts1/llm-gateway) | helm-charts1 | 0.1.4 | OpenAI-compatible LLM gateway with routing, fallback, budgets and PII redaction |
 
 ## Data source
 
