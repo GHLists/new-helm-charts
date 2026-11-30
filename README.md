@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 00:21 UTC
+## Latest list — 2026-11-30 02:21 UTC
 
-New charts added between 2026-11-29 23:21 UTC and 2026-11-30 00:21 UTC.
+New charts added between 2026-11-30 01:21 UTC and 2026-11-30 02:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T00-21-37-020025Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T02-21-11-130867Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-29 23:53:04 | [trama-server](https://artifacthub.io/packages/helm/microboxlabs/trama-server) | microboxlabs | 0.1.0 | A Helm chart for the Trama sharing server — shared boards, their live queries a… |
+| 2026-11-30 01:38:30 | [home-assistant](https://artifacthub.io/packages/helm/schichtel/home-assistant) | schichtel | 0.1.1 | A Helm chart for Home Assistant |
 
 ## Data source
 
