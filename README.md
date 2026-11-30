@@ -14,16 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 09:18 UTC
+## Latest list — 2026-11-30 10:18 UTC
 
-New charts added between 2026-11-30 08:30 UTC and 2026-11-30 09:18 UTC.
+New charts added between 2026-11-30 09:18 UTC and 2026-11-30 10:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T09-18-58-67863Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T10-18-45-887911Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-30 08:39:53 | [pnex](https://artifacthub.io/packages/helm/pnex/pnex) | pnex | 0.3.2 | PNeX on Kubernetes — API, job worker, Rauthy (OIDC), OpenObserve, Valkey, RustF… |
-| 2026-11-30 08:39:53 | [pnex-runner](https://artifacthub.io/packages/helm/pnex/pnex-runner) | pnex | 0.1.1 | PNeX runner on Kubernetes — takes agent runs, image builds and scans from a PNe… |
+| 2026-11-30 09:53:11 | [ankra-cloud-cosi](https://artifacthub.io/packages/helm/ankra-charts/ankra-cloud-cosi) | ankra-charts | 0.1.0 | COSI driver cosi.ankra.cloud for Ankra Cloud object storage (S3 buckets from Bu… |
+| 2026-11-30 09:53:11 | [gateway-api-crds](https://artifacthub.io/packages/helm/ankra-charts/gateway-api-crds) | ankra-charts | 1.5.1 | Kubernetes Gateway API CRDs (standard channel) as a small Helm chart, vendored… |
+| 2026-11-30 09:53:11 | [isms-builder](https://artifacthub.io/packages/helm/ankra-charts/isms-builder) | ankra-charts | 0.1.0 | ISMS Builder on Kubernetes - the open-source ISO 27001 / NIS2 ISMS template bui… |
+| 2026-11-30 09:53:11 | [kamaji](https://artifacthub.io/packages/helm/ankra-charts/kamaji) | ankra-charts | 26.11.4 | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 
