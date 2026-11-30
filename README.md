@@ -14,18 +14,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 10:18 UTC
+## Latest list — 2026-11-30 11:20 UTC
 
-New charts added between 2026-11-30 09:18 UTC and 2026-11-30 10:18 UTC.
+New charts added between 2026-11-30 10:18 UTC and 2026-11-30 11:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T10-18-45-887911Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T11-20-17-477711Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-30 09:53:11 | [ankra-cloud-cosi](https://artifacthub.io/packages/helm/ankra-charts/ankra-cloud-cosi) | ankra-charts | 0.1.0 | COSI driver cosi.ankra.cloud for Ankra Cloud object storage (S3 buckets from Bu… |
-| 2026-11-30 09:53:11 | [gateway-api-crds](https://artifacthub.io/packages/helm/ankra-charts/gateway-api-crds) | ankra-charts | 1.5.1 | Kubernetes Gateway API CRDs (standard channel) as a small Helm chart, vendored… |
-| 2026-11-30 09:53:11 | [isms-builder](https://artifacthub.io/packages/helm/ankra-charts/isms-builder) | ankra-charts | 0.1.0 | ISMS Builder on Kubernetes - the open-source ISO 27001 / NIS2 ISMS template bui… |
-| 2026-11-30 09:53:11 | [kamaji](https://artifacthub.io/packages/helm/ankra-charts/kamaji) | ankra-charts | 26.11.4 | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-11-30 10:44:35 | [kubearmor](https://artifacthub.io/packages/helm/quench-kubearmor/kubearmor) | quench-kubearmor | 0.0.1 | KubeArmor runtime enforcement: a daemon on every node restricts what processes… |
+| 2026-11-30 10:46:45 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-11-30 10:55:37 | [gateway-api-crds](https://artifacthub.io/packages/helm/ankra-charts/gateway-api-crds) | ankra-charts | 1.5.1 | Kubernetes Gateway API CRDs (standard channel) as a small Helm chart, vendored… |
+| 2026-11-30 10:55:37 | [isms-builder](https://artifacthub.io/packages/helm/ankra-charts/isms-builder) | ankra-charts | 0.1.0 | ISMS Builder on Kubernetes - the open-source ISO 27001 / NIS2 ISMS template bui… |
+| 2026-11-30 10:55:37 | [kamaji](https://artifacthub.io/packages/helm/ankra-charts/kamaji) | ankra-charts | 26.11.4 | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 
