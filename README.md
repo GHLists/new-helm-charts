@@ -14,17 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 12:22 UTC
+## Latest list — 2026-11-30 14:19 UTC
 
-New charts added between 2026-11-30 11:20 UTC and 2026-11-30 12:22 UTC.
+New charts added between 2026-11-30 13:19 UTC and 2026-11-30 14:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-11-30T12-22-03-273919Z.csv)
+[Full CSV](data/new-helm-charts-2026-11-30T14-19-21-944599Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-11-30 11:21:59 | [gateway-api-crds](https://artifacthub.io/packages/helm/ankra-charts/gateway-api-crds) | ankra-charts | 1.5.1 | Kubernetes Gateway API CRDs (standard channel) as a small Helm chart, vendored… |
-| 2026-11-30 11:21:59 | [isms-builder](https://artifacthub.io/packages/helm/ankra-charts/isms-builder) | ankra-charts | 0.1.0 | ISMS Builder on Kubernetes - the open-source ISO 27001 / NIS2 ISMS template bui… |
-| 2026-11-30 11:21:59 | [kamaji](https://artifacthub.io/packages/helm/ankra-charts/kamaji) | ankra-charts | 26.11.4 | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-11-30 13:53:29 | [openunison-k8s-cluster-management-by-group](https://artifacthub.io/packages/helm/tremolo/openunison-k8s-cluster-management-by-group) | tremolo | 0.1.0 | A Helm chart for Kubernetes |
+| 2026-11-30 13:53:29 | [openunison-vcluster-admins](https://artifacthub.io/packages/helm/tremolo/openunison-vcluster-admins) | tremolo | 0.1.0 | Generates cluster-admins for vclusters |
 
 ## Data source
 
