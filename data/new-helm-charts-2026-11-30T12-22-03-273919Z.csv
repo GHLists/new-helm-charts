@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-11-30T11:21:59Z,gateway-api-crds,ankra-charts,1.5.1,"Kubernetes Gateway API CRDs (standard channel) as a small Helm chart, vendored unchanged from the upstream release. Kept on uninstall, so removing the release never deletes a route."
+2026-11-30T11:21:59Z,isms-builder,ankra-charts,0.1.0,"ISMS Builder on Kubernetes - the open-source ISO 27001 / NIS2 ISMS template builder, digest-pinned, non-root, persistent, network-restricted by default, with managed-secret guardrails."
+2026-11-30T11:21:59Z,kamaji,ankra-charts,26.11.4,Kamaji is the Hosted Control Plane Manager for Kubernetes.
