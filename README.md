@@ -14,16 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 18:22 UTC
+## Latest list — 2026-12-01 20:23 UTC
 
-New charts added between 2026-12-01 17:23 UTC and 2026-12-01 18:22 UTC.
+New charts added between 2026-12-01 19:22 UTC and 2026-12-01 20:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-01T18-22-13-611019Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-01T20-23-08-125625Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-01 17:30:09 | [arc-milter](https://artifacthub.io/packages/helm/arc-milter/arc-milter) | arc-milter | 0.1.3 | Postfix milter that adds an ARC set (RFC 8617) to each forwarded message |
-| 2026-12-01 17:31:41 | [mailfrom-milter](https://artifacthub.io/packages/helm/mailfrom-milter/mailfrom-milter) | mailfrom-milter | 1.3.20 | Postfix milter that checks From-header and envelope-from domain alignment |
+| 2026-12-01 19:31:03 | [github-activity-exporter](https://artifacthub.io/packages/helm/github-activity-exporter/github-activity-exporter) | github-activity-exporter | 0.10.0 | Collects GitHub pull request and issue activity and pushes it via OTLP. |
+| 2026-12-01 19:32:56 | [bark](https://artifacthub.io/packages/helm/korioinc/bark) | korioinc | 0.1.0 | Simple self-hosted Bark push notification server (Finb/bark-server) for Kuberne… |
+| 2026-12-01 19:32:58 | [posthog](https://artifacthub.io/packages/helm/korioinc/posthog) | korioinc | 1.0.0 | PostHog with operator-managed Apache Kafka, ClickHouse and Keeper |
 
 ## Data source
 

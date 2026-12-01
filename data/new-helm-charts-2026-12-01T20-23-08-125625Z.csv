@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-01T19:31:03Z,github-activity-exporter,github-activity-exporter,0.10.0,Collects GitHub pull request and issue activity and pushes it via OTLP.
+2026-12-01T19:32:56Z,bark,korioinc,0.1.0,Simple self-hosted Bark push notification server (Finb/bark-server) for Kubernetes.
+2026-12-01T19:32:58Z,posthog,korioinc,1.0.0,"PostHog with operator-managed Apache Kafka, ClickHouse and Keeper"
