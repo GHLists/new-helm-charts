@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 13:23 UTC
+## Latest list — 2026-12-01 14:19 UTC
 
-New charts added between 2026-12-01 12:21 UTC and 2026-12-01 13:23 UTC.
+New charts added between 2026-12-01 13:23 UTC and 2026-12-01 14:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-01T13-23-05-20363Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-01T14-19-59-978082Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-01 13:04:57 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-01 14:03:00 | [hibiscus-server](https://artifacthub.io/packages/helm/hibiscus/hibiscus-server) | hibiscus | 0.1.0 | Hibiscus Payment Server - headless HBCI/FinTS client that fetches bank accounts… |
+| 2026-12-01 14:03:58 | [redhat-dotnet](https://artifacthub.io/packages/helm/openshift/redhat-dotnet) | openshift | 0.0.3 | A Helm chart to build and deploy .NET applications |
 
 ## Data source
 
