@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 12:21 UTC
+## Latest list — 2026-12-01 13:23 UTC
 
-New charts added between 2026-12-01 11:21 UTC and 2026-12-01 12:21 UTC.
+New charts added between 2026-12-01 12:21 UTC and 2026-12-01 13:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-01T12-21-04-195833Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-01T13-23-05-20363Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-01 11:53:31 | [cluster-externalsecrets](https://artifacthub.io/packages/helm/startx/cluster-externalsecrets) | startx | 21.3.420 | Helm chart used to configure the External Secrets Operator for Red Hat OpenShif… |
+| 2026-12-01 13:04:57 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 
