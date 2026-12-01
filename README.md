@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 17:23 UTC
+## Latest list — 2026-12-01 18:22 UTC
 
-New charts added between 2026-12-01 16:21 UTC and 2026-12-01 17:23 UTC.
+New charts added between 2026-12-01 17:23 UTC and 2026-12-01 18:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-01T17-23-04-744004Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-01T18-22-13-611019Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-01 16:31:07 | [fastnetmon-advanced](https://artifacthub.io/packages/helm/fastnetmon-advanced/fastnetmon-advanced) | fastnetmon-advanced | 0.1.0 | Helm chart for FastNetMon Advanced |
-| 2026-12-01 16:44:07 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-01 17:30:09 | [arc-milter](https://artifacthub.io/packages/helm/arc-milter/arc-milter) | arc-milter | 0.1.3 | Postfix milter that adds an ARC set (RFC 8617) to each forwarded message |
+| 2026-12-01 17:31:41 | [mailfrom-milter](https://artifacthub.io/packages/helm/mailfrom-milter/mailfrom-milter) | mailfrom-milter | 1.3.20 | Postfix milter that checks From-header and envelope-from domain alignment |
 
 ## Data source
 
