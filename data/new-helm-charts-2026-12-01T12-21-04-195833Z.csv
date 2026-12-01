@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-01T11:53:31Z,cluster-externalsecrets,startx,21.3.420,"Helm chart used to configure the External Secrets Operator for Red Hat OpenShift at the cluster level, with its cluster secret stores"
