@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 09:21 UTC
+## Latest list — 2026-12-01 11:21 UTC
 
-New charts added between 2026-12-01 08:19 UTC and 2026-12-01 09:21 UTC.
+New charts added between 2026-12-01 10:22 UTC and 2026-12-01 11:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-01T09-21-55-309279Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-01T11-21-47-971608Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-01 08:48:14 | [cluster-bitwarden](https://artifacthub.io/packages/helm/startx/cluster-bitwarden) | startx | 21.3.420 | Helm chart used to deploy a bridge between the External Secrets Operator and a… |
-| 2026-12-01 08:48:15 | [cluster-coo](https://artifacthub.io/packages/helm/startx/cluster-coo) | startx | 21.3.419 | Configure the Cluster Observability Operator with the monitoring stacks of the… |
+| 2026-12-01 10:34:26 | [conan-server](https://artifacthub.io/packages/helm/conan-server/conan-server) | conan-server | 0.5.2 | A Helm chart for Conan Server (C++ dependency and package management) |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-01T10:34:26Z,conan-server,conan-server,0.5.2,A Helm chart for Conan Server (C++ dependency and package management)
