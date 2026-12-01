@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 21:20 UTC
+## Latest list — 2026-12-01 23:22 UTC
 
-New charts added between 2026-12-01 20:23 UTC and 2026-12-01 21:20 UTC.
+New charts added between 2026-12-01 22:20 UTC and 2026-12-01 23:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-01T21-20-22-992247Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-01T23-22-28-480405Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-01 20:38:35 | [gremlin-operator](https://artifacthub.io/packages/helm/gremlin/gremlin-operator) | gremlin | 0.1.0 | The Gremlin Kubernetes Operator, with its reconciler and credential manager pro… |
+| 2026-12-01 22:27:18 | [mo-backup](https://artifacthub.io/packages/helm/mogenius/mo-backup) | mogenius | 1.0.29 | This is the mogenius backup script. |
+| 2026-12-01 22:29:18 | [mo-backup-mysql](https://artifacthub.io/packages/helm/mogenius/mo-backup-mysql) | mogenius | 1.0.29 | This is the mogenius backup script. |
 
 ## Data source
 
