@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 02:19 UTC
+## Latest list — 2026-12-02 06:21 UTC
 
-New charts added between 2026-12-02 01:20 UTC and 2026-12-02 02:19 UTC.
+New charts added between 2026-12-02 05:22 UTC and 2026-12-02 06:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-02T02-19-34-455815Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-02T06-21-17-228119Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-02 01:44:04 | [subsidy](https://artifacthub.io/packages/helm/csghub/subsidy) | csghub | 1.0.4 | Subsidy service - enterprise subsidy application and approval platform. The Fas… |
+| 2026-12-02 06:06:58 | [yarilo-autoconfig](https://artifacthub.io/packages/helm/yarilo-autoconfig/yarilo-autoconfig) | yarilo-autoconfig | 0.1.8 | Mail client autoconfiguration for yarilo (Thunderbird autoconfig, Outlook Autod… |
 
 ## Data source
 
