@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 15:21 UTC
+## Latest list — 2026-12-02 17:21 UTC
 
-New charts added between 2026-12-02 14:21 UTC and 2026-12-02 15:21 UTC.
+New charts added between 2026-12-02 16:19 UTC and 2026-12-02 17:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-02T15-21-38-946898Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-02T17-21-14-907881Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-02 14:26:19 | [socket-io-server](https://artifacthub.io/packages/helm/socketio-high-availability-server-with-redis/socket-io-server) | socketio-high-availabil… | 1.0.1 | High-availability Socket.IO server with Redis adapter |
+| 2026-12-02 16:31:45 | [hafen](https://artifacthub.io/packages/helm/hafen/hafen) | hafen | 0.1.0 | Kubernetes operator for serving LLMs, with autoscaling on LLM metrics, scale to… |
+| 2026-12-02 16:37:21 | [common](https://artifacthub.io/packages/helm/t-v-charts-common/common) | t-v-charts-common | 0.2.0 | A Helm library chart of shared templates for app and media-server charts |
+| 2026-12-02 17:10:24 | [prometheus-operator-crds](https://artifacthub.io/packages/helm/spnngl-prometheus-operator-crds/prometheus-operator-crds) | spnngl-prometheus-opera… | 0.95.2 | CustomResourceDefinitions for Prometheus Operator (Prometheus, Alertmanager, Se… |
 
 ## Data source
 
