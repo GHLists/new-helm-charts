@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-02T01:44:04Z,subsidy,csghub,1.0.4,Subsidy service - enterprise subsidy application and approval platform. The Fastify API and the Vue web UI are shipped in a single image and served on one port.

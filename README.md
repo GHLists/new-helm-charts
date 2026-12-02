@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 23:22 UTC
+## Latest list — 2026-12-02 02:19 UTC
 
-New charts added between 2026-12-01 22:20 UTC and 2026-12-01 23:22 UTC.
+New charts added between 2026-12-02 01:20 UTC and 2026-12-02 02:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-01T23-22-28-480405Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-02T02-19-34-455815Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-01 22:27:18 | [mo-backup](https://artifacthub.io/packages/helm/mogenius/mo-backup) | mogenius | 1.0.29 | This is the mogenius backup script. |
-| 2026-12-01 22:29:18 | [mo-backup-mysql](https://artifacthub.io/packages/helm/mogenius/mo-backup-mysql) | mogenius | 1.0.29 | This is the mogenius backup script. |
+| 2026-12-02 01:44:04 | [subsidy](https://artifacthub.io/packages/helm/csghub/subsidy) | csghub | 1.0.4 | Subsidy service - enterprise subsidy application and approval platform. The Fas… |
 
 ## Data source
 
