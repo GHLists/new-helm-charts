@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-02T14:26:19Z,socket-io-server,socketio-high-availability-server-with-redis,1.0.1,High-availability Socket.IO server with Redis adapter
