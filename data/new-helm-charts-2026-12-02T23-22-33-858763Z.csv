@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-02T22:57:15Z,adguard,t-v-charts-adguard,0.1.0,Network-wide ad and tracker blocking DNS server with a web UI
+2026-12-02T22:57:15Z,adguardhome-sync,t-v-charts-adguardhome-sync,0.1.0,Replicates AdGuard Home configuration from one authoritative instance to one or more replicas
+2026-12-02T22:57:15Z,flaresolverr,t-v-charts-flaresolverr,0.1.0,"A proxy server that bypasses Cloudflare and DDoS-Guard protection, using a headless browser"
+2026-12-02T22:57:16Z,metube,t-v-charts-metube,0.1.0,"A web UI for youtube-dl / yt-dlp, letting you queue downloads from a browser"
