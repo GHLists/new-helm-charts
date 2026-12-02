@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 11:21 UTC
+## Latest list — 2026-12-02 12:21 UTC
 
-New charts added between 2026-12-02 10:20 UTC and 2026-12-02 11:21 UTC.
+New charts added between 2026-12-02 11:21 UTC and 2026-12-02 12:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-02T11-21-42-898476Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-02T12-21-42-776946Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-02 10:29:49 | [credential-issuer](https://artifacthub.io/packages/helm/kubeblocks/credential-issuer) | kubeblocks | 0.14.0-alpha.10 | Issues Pod-bound cluster keys to registered workloads |
+| 2026-12-02 11:37:24 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 
