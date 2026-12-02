@@ -14,17 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 17:21 UTC
+## Latest list — 2026-12-02 21:21 UTC
 
-New charts added between 2026-12-02 16:19 UTC and 2026-12-02 17:21 UTC.
+New charts added between 2026-12-02 20:22 UTC and 2026-12-02 21:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-02T17-21-14-907881Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-02T21-21-52-562857Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-02 16:31:45 | [hafen](https://artifacthub.io/packages/helm/hafen/hafen) | hafen | 0.1.0 | Kubernetes operator for serving LLMs, with autoscaling on LLM metrics, scale to… |
-| 2026-12-02 16:37:21 | [common](https://artifacthub.io/packages/helm/t-v-charts-common/common) | t-v-charts-common | 0.2.0 | A Helm library chart of shared templates for app and media-server charts |
-| 2026-12-02 17:10:24 | [prometheus-operator-crds](https://artifacthub.io/packages/helm/spnngl-prometheus-operator-crds/prometheus-operator-crds) | spnngl-prometheus-opera… | 0.95.2 | CustomResourceDefinitions for Prometheus Operator (Prometheus, Alertmanager, Se… |
+| 2026-12-02 20:30:59 | [cozy-installer](https://artifacthub.io/packages/helm/cozystack/cozy-installer) | cozystack | 1.6.6-rc.1 |  |
+| 2026-12-02 21:16:19 | [srs-milter](https://artifacthub.io/packages/helm/srs-milter/srs-milter) | srs-milter | 0.1.0 | Postfix milter for the Sender Rewriting Scheme with a bounded number of bounces… |
 
 ## Data source
 
