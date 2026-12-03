@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-03T20:34:07Z,matrix-alerts,t-v-charts-matrix-alerts,0.1.0,Alertmanager webhook receiver that posts alerts into Matrix rooms
+2026-12-03T20:34:08Z,maintainerr,t-v-charts-maintainerr,0.1.0,"Rule-based media library cleanup for Sonarr, Radarr and Seerr"
+2026-12-03T20:34:08Z,mas,t-v-charts-matrix-authentication-service,0.1.0,Matrix Authentication Service - the OIDC-native authentication front end for Synapse
