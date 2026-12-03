@@ -14,18 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 00:22 UTC
+## Latest list — 2026-12-03 01:19 UTC
 
-New charts added between 2026-12-02 23:22 UTC and 2026-12-03 00:22 UTC.
+New charts added between 2026-12-03 00:22 UTC and 2026-12-03 01:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-03T00-22-11-142332Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T01-19-45-766335Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-02 23:28:16 | [apprise](https://artifacthub.io/packages/helm/t-v-charts-apprise/apprise) | t-v-charts-apprise | 0.3.1 | Apprise API - a notification gateway for 100+ services behind one HTTP API |
-| 2026-12-02 23:28:16 | [common](https://artifacthub.io/packages/helm/t-v-charts-common/common) | t-v-charts-common | 0.3.0 | A Helm library chart of shared templates for app and media-server charts |
-| 2026-12-02 23:34:45 | [kure](https://artifacthub.io/packages/helm/kure-monitor/kure) | kure-monitor | 2.6.3 | Kubernetes AI observability platform with proactive AI Advice, security scannin… |
-| 2026-12-02 23:56:28 | [rearm](https://artifacthub.io/packages/helm/rearm/rearm) | rearm | 1.5.1 | ReARM Helm chart for Kubernetes |
+| 2026-12-03 00:31:25 | [kslip](https://artifacthub.io/packages/helm/kslip/kslip) | kslip | 0.2.0 | A Kubernetes control plane for teams of AI agents that build software together. |
 
 ## Data source
 
