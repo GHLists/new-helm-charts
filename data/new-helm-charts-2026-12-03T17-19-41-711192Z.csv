@@ -1,0 +1,7 @@
+created_at,chart,repository,version,description
+2026-12-03T16:28:52Z,lidarr,t-v-charts-lidarr,0.1.0,Music collection manager for Usenet and BitTorrent users
+2026-12-03T16:29:02Z,kratix,syntasso,0.0.1,A Helm chart for installing Kratix (https://kratix.io)
+2026-12-03T16:29:06Z,cosmotech-asset-data-layer-api,cosmotech-api,1.0.0,A Helm chart for the Cosmo Tech Asset Data Layer API
+2026-12-03T16:57:28Z,lingarr,t-v-charts-lingarr,0.1.0,Automated subtitle translation for Sonarr and Radarr libraries
+2026-12-03T17:05:32Z,livekit,t-v-charts-livekit,0.1.0,"Open source WebRTC SFU, the media server behind MatrixRTC (Element Call) and similar deployments"
+2026-12-03T17:05:32Z,lk-jwt-service,t-v-charts-lk-jwt-service,0.1.0,MatrixRTC authorization service - mints LiveKit JWTs for Matrix room members
