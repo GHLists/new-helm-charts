@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-03T06:27:37Z,sonarqube,quench-sonarqube,0.0.1,"SonarQube Community Build: continuous code-quality and security inspection, with its web UI, API, Compute Engine and embedded Elasticsearch, on a bundled PostgreSQL. Hardened by QuenchWorks as a minimal, nonroot, CVE-gated image, cosign-signed and pinned by digest."
+2026-12-03T06:31:23Z,keyfold,keyfold,0.12.0,"Controller for the GitSecret CRD: reconciles GPG-wrapped ciphertext carried inline in the object into a plain Kubernetes Secret, with no repo clone and no network hop in the decrypt path."

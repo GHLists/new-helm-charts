@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 03:22 UTC
+## Latest list — 2026-12-03 07:20 UTC
 
-New charts added between 2026-12-03 02:22 UTC and 2026-12-03 03:22 UTC.
+New charts added between 2026-12-03 06:21 UTC and 2026-12-03 07:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-03T03-22-22-972355Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T07-20-04-694381Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-03 02:56:45 | [neuvector](https://artifacthub.io/packages/helm/quench-neuvector/neuvector) | quench-neuvector | 0.0.1 | NeuVector container security: a controller, an enforcer on every node, a scanne… |
+| 2026-12-03 06:27:37 | [sonarqube](https://artifacthub.io/packages/helm/quench-sonarqube/sonarqube) | quench-sonarqube | 0.0.1 | SonarQube Community Build: continuous code-quality and security inspection, wit… |
+| 2026-12-03 06:31:23 | [keyfold](https://artifacthub.io/packages/helm/keyfold/keyfold) | keyfold | 0.12.0 | Controller for the GitSecret CRD: reconciles GPG-wrapped ciphertext carried inl… |
 
 ## Data source
 
