@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 18:22 UTC
+## Latest list — 2026-12-03 19:22 UTC
 
-New charts added between 2026-12-03 17:19 UTC and 2026-12-03 18:22 UTC.
+New charts added between 2026-12-03 18:22 UTC and 2026-12-03 19:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-03T18-22-28-419407Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T19-22-10-035295Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-03 17:51:22 | [lldap](https://artifacthub.io/packages/helm/t-v-charts-lldap/lldap) | t-v-charts-lldap | 0.1.0 | Light LDAP implementation for user management, with a web UI and password self-… |
+| 2026-12-03 18:51:17 | [vaultwarden](https://artifacthub.io/packages/helm/vault-warden-helm-chart/vaultwarden) | vault-warden-helm-chart | 0.1.0 | Vaultwarden password manager for Kubernetes with durable storage and optional H… |
 
 ## Data source
 
