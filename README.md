@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 12:21 UTC
+## Latest list — 2026-12-03 13:21 UTC
 
-New charts added between 2026-12-03 11:20 UTC and 2026-12-03 12:21 UTC.
+New charts added between 2026-12-03 12:21 UTC and 2026-12-03 13:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-03T12-21-25-369359Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T13-21-03-115876Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-03 11:22:48 | [gokapi](https://artifacthub.io/packages/helm/t-v-charts-gokapi/gokapi) | t-v-charts-gokapi | 0.1.0 | Self-hosted file sharing with expiring download links |
-| 2026-12-03 11:57:17 | [homepage](https://artifacthub.io/packages/helm/t-v-charts-homepage/homepage) | t-v-charts-homepage | 0.1.1 | A highly customizable homepage / application dashboard with service discovery |
+| 2026-12-03 12:27:54 | [node-local-dns](https://artifacthub.io/packages/helm/spnngl-node-local-dns/node-local-dns) | spnngl-node-local-dns | 0.2.0 | NodeLocal DNSCache (node-cache) DaemonSet in iptables, link-local or Cilium Loc… |
 
 ## Data source
 

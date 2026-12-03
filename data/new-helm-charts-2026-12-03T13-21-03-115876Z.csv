@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-03T12:27:54Z,node-local-dns,spnngl-node-local-dns,0.2.0,"NodeLocal DNSCache (node-cache) DaemonSet in iptables, link-local or Cilium Local Redirect Policy mode, with a Corefile that resolves the cluster domain out of the box"
