@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-03T22:33:27Z,suricata,quench-suricata,0.0.2,"Suricata: network intrusion detection on every node, matching traffic against the Emerging Threats open rules and writing alerts as EVE JSON. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-03T22:34:48Z,playerr,t-v-charts-playerr,0.1.0,Self-hosted game library manager and PVR inspired by Radarr and Sonarr
+2026-12-03T23:05:20Z,prowlarr,t-v-charts-prowlarr,0.1.0,Indexer manager/proxy for the *arr ecosystem
+2026-12-03T23:05:21Z,profilarr,t-v-charts-profilarr,0.1.0,"Configuration management platform for Radarr/Sonarr - quality profiles and custom formats, synced from a PCD-format git repo"

@@ -14,19 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 22:22 UTC
+## Latest list — 2026-12-03 23:18 UTC
 
-New charts added between 2026-12-03 21:22 UTC and 2026-12-03 22:22 UTC.
+New charts added between 2026-12-03 22:22 UTC and 2026-12-03 23:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-03T22-22-13-133521Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T23-18-56-594309Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-03 22:06:19 | [matrix-arr](https://artifacthub.io/packages/helm/t-v-charts-matrix-arr/matrix-arr) | t-v-charts-matrix-arr | 0.1.0 | matrix-arr - turns *arr Webhook events into rich Matrix messages. The *arr apps… |
-| 2026-12-03 22:06:19 | [navidrome](https://artifacthub.io/packages/helm/t-v-charts-navidrome/navidrome) | t-v-charts-navidrome | 0.1.0 | Self-hosted music streaming server with a Subsonic-compatible API |
-| 2026-12-03 22:06:19 | [netbootxyz](https://artifacthub.io/packages/helm/t-v-charts-netbootxyz/netbootxyz) | t-v-charts-netbootxyz | 0.1.0 | Network boot (PXE/iPXE/TFTP) server for OS installers, with a customizable boot… |
-| 2026-12-03 22:06:19 | [ntfy](https://artifacthub.io/packages/helm/t-v-charts-ntfy/ntfy) | t-v-charts-ntfy | 0.1.0 | Pub/sub push notification server - publish with HTTP, receive on phone, desktop… |
-| 2026-12-03 22:06:20 | [omnibus](https://artifacthub.io/packages/helm/t-v-charts-omnibus/omnibus) | t-v-charts-omnibus | 0.1.1 | Comic and manga acquisition, library management and metadata, with native OIDC |
+| 2026-12-03 22:33:27 | [suricata](https://artifacthub.io/packages/helm/quench-suricata/suricata) | quench-suricata | 0.0.2 | Suricata: network intrusion detection on every node, matching traffic against t… |
+| 2026-12-03 22:34:48 | [playerr](https://artifacthub.io/packages/helm/t-v-charts-playerr/playerr) | t-v-charts-playerr | 0.1.0 | Self-hosted game library manager and PVR inspired by Radarr and Sonarr |
+| 2026-12-03 23:05:20 | [prowlarr](https://artifacthub.io/packages/helm/t-v-charts-prowlarr/prowlarr) | t-v-charts-prowlarr | 0.1.0 | Indexer manager/proxy for the *arr ecosystem |
+| 2026-12-03 23:05:21 | [profilarr](https://artifacthub.io/packages/helm/t-v-charts-profilarr/profilarr) | t-v-charts-profilarr | 0.1.0 | Configuration management platform for Radarr/Sonarr - quality profiles and cust… |
 
 ## Data source
 
