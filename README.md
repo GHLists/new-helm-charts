@@ -14,18 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 23:22 UTC
+## Latest list — 2026-12-03 00:22 UTC
 
-New charts added between 2026-12-02 22:19 UTC and 2026-12-02 23:22 UTC.
+New charts added between 2026-12-02 23:22 UTC and 2026-12-03 00:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-02T23-22-33-858763Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T00-22-11-142332Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-02 22:57:15 | [adguard](https://artifacthub.io/packages/helm/t-v-charts-adguard/adguard) | t-v-charts-adguard | 0.1.0 | Network-wide ad and tracker blocking DNS server with a web UI |
-| 2026-12-02 22:57:15 | [adguardhome-sync](https://artifacthub.io/packages/helm/t-v-charts-adguardhome-sync/adguardhome-sync) | t-v-charts-adguardhome-… | 0.1.0 | Replicates AdGuard Home configuration from one authoritative instance to one or… |
-| 2026-12-02 22:57:15 | [flaresolverr](https://artifacthub.io/packages/helm/t-v-charts-flaresolverr/flaresolverr) | t-v-charts-flaresolverr | 0.1.0 | A proxy server that bypasses Cloudflare and DDoS-Guard protection, using a head… |
-| 2026-12-02 22:57:16 | [metube](https://artifacthub.io/packages/helm/t-v-charts-metube/metube) | t-v-charts-metube | 0.1.0 | A web UI for youtube-dl / yt-dlp, letting you queue downloads from a browser |
+| 2026-12-02 23:28:16 | [apprise](https://artifacthub.io/packages/helm/t-v-charts-apprise/apprise) | t-v-charts-apprise | 0.3.1 | Apprise API - a notification gateway for 100+ services behind one HTTP API |
+| 2026-12-02 23:28:16 | [common](https://artifacthub.io/packages/helm/t-v-charts-common/common) | t-v-charts-common | 0.3.0 | A Helm library chart of shared templates for app and media-server charts |
+| 2026-12-02 23:34:45 | [kure](https://artifacthub.io/packages/helm/kure-monitor/kure) | kure-monitor | 2.6.3 | Kubernetes AI observability platform with proactive AI Advice, security scannin… |
+| 2026-12-02 23:56:28 | [rearm](https://artifacthub.io/packages/helm/rearm/rearm) | rearm | 1.5.1 | ReARM Helm chart for Kubernetes |
 
 ## Data source
 
