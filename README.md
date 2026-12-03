@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 01:19 UTC
+## Latest list — 2026-12-03 03:22 UTC
 
-New charts added between 2026-12-03 00:22 UTC and 2026-12-03 01:19 UTC.
+New charts added between 2026-12-03 02:22 UTC and 2026-12-03 03:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-03T01-19-45-766335Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T03-22-22-972355Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-03 00:31:25 | [kslip](https://artifacthub.io/packages/helm/kslip/kslip) | kslip | 0.2.0 | A Kubernetes control plane for teams of AI agents that build software together. |
+| 2026-12-03 02:56:45 | [neuvector](https://artifacthub.io/packages/helm/quench-neuvector/neuvector) | quench-neuvector | 0.0.1 | NeuVector container security: a controller, an enforcer on every node, a scanne… |
 
 ## Data source
 
