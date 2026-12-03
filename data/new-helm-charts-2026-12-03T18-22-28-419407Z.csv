@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-03T17:51:22Z,lldap,t-v-charts-lldap,0.1.0,"Light LDAP implementation for user management, with a web UI and password self-service"
