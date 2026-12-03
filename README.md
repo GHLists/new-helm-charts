@@ -14,17 +14,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 21:22 UTC
+## Latest list — 2026-12-03 22:22 UTC
 
-New charts added between 2026-12-03 20:19 UTC and 2026-12-03 21:22 UTC.
+New charts added between 2026-12-03 21:22 UTC and 2026-12-03 22:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-03T21-22-23-488784Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T22-22-13-133521Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-03 20:34:07 | [matrix-alerts](https://artifacthub.io/packages/helm/t-v-charts-matrix-alerts/matrix-alerts) | t-v-charts-matrix-alerts | 0.1.0 | Alertmanager webhook receiver that posts alerts into Matrix rooms |
-| 2026-12-03 20:34:08 | [maintainerr](https://artifacthub.io/packages/helm/t-v-charts-maintainerr/maintainerr) | t-v-charts-maintainerr | 0.1.0 | Rule-based media library cleanup for Sonarr, Radarr and Seerr |
-| 2026-12-03 20:34:08 | [mas](https://artifacthub.io/packages/helm/t-v-charts-matrix-authentication-service/mas) | t-v-charts-matrix-authe… | 0.1.0 | Matrix Authentication Service - the OIDC-native authentication front end for Sy… |
+| 2026-12-03 22:06:19 | [matrix-arr](https://artifacthub.io/packages/helm/t-v-charts-matrix-arr/matrix-arr) | t-v-charts-matrix-arr | 0.1.0 | matrix-arr - turns *arr Webhook events into rich Matrix messages. The *arr apps… |
+| 2026-12-03 22:06:19 | [navidrome](https://artifacthub.io/packages/helm/t-v-charts-navidrome/navidrome) | t-v-charts-navidrome | 0.1.0 | Self-hosted music streaming server with a Subsonic-compatible API |
+| 2026-12-03 22:06:19 | [netbootxyz](https://artifacthub.io/packages/helm/t-v-charts-netbootxyz/netbootxyz) | t-v-charts-netbootxyz | 0.1.0 | Network boot (PXE/iPXE/TFTP) server for OS installers, with a customizable boot… |
+| 2026-12-03 22:06:19 | [ntfy](https://artifacthub.io/packages/helm/t-v-charts-ntfy/ntfy) | t-v-charts-ntfy | 0.1.0 | Pub/sub push notification server - publish with HTTP, receive on phone, desktop… |
+| 2026-12-03 22:06:20 | [omnibus](https://artifacthub.io/packages/helm/t-v-charts-omnibus/omnibus) | t-v-charts-omnibus | 0.1.1 | Comic and manga acquisition, library management and metadata, with native OIDC |
 
 ## Data source
 

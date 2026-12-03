@@ -1,0 +1,6 @@
+created_at,chart,repository,version,description
+2026-12-03T22:06:19Z,matrix-arr,t-v-charts-matrix-arr,0.1.0,"matrix-arr - turns *arr Webhook events into rich Matrix messages. The *arr apps ship two notification agents that matter here: a NATIVE Discord agent, which builds a full embed (accent bar, poster thumbnail, a labelled field list), and a generic Apprise/webhook agent, which emits exactly two string…"
+2026-12-03T22:06:19Z,navidrome,t-v-charts-navidrome,0.1.0,Self-hosted music streaming server with a Subsonic-compatible API
+2026-12-03T22:06:19Z,netbootxyz,t-v-charts-netbootxyz,0.1.0,"Network boot (PXE/iPXE/TFTP) server for OS installers, with a customizable boot menu"
+2026-12-03T22:06:19Z,ntfy,t-v-charts-ntfy,0.1.0,"Pub/sub push notification server - publish with HTTP, receive on phone, desktop or CLI"
+2026-12-03T22:06:20Z,omnibus,t-v-charts-omnibus,0.1.1,"Comic and manga acquisition, library management and metadata, with native OIDC"
