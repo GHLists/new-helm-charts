@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-03T15:30:13Z,azimuth-caas-operator,azimuth-caas-operator,0.24.4,Helm chart for deploying the Azimuth Cluster-as-a-Service operator.
+2026-12-03T15:34:36Z,libretranslate,t-v-charts-libretranslate,0.1.0,"Self-hosted, offline-capable translation API"

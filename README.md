@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 15:21 UTC
+## Latest list — 2026-12-03 16:19 UTC
 
-New charts added between 2026-12-03 14:19 UTC and 2026-12-03 15:21 UTC.
+New charts added between 2026-12-03 15:21 UTC and 2026-12-03 16:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-03T15-21-35-433752Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-03T16-19-27-79042Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-03 15:05:25 | [jellystat](https://artifacthub.io/packages/helm/t-v-charts-jellystat/jellystat) | t-v-charts-jellystat | 0.1.0 | Statistics and watch history for Jellyfin |
-| 2026-12-03 15:05:25 | [kavita](https://artifacthub.io/packages/helm/t-v-charts-kavita/kavita) | t-v-charts-kavita | 0.1.0 | Self-hosted comics, manga and ebook server with a built-in reader |
+| 2026-12-03 15:30:13 | [azimuth-caas-operator](https://artifacthub.io/packages/helm/azimuth-caas-operator/azimuth-caas-operator) | azimuth-caas-operator | 0.24.4 | Helm chart for deploying the Azimuth Cluster-as-a-Service operator. |
+| 2026-12-03 15:34:36 | [libretranslate](https://artifacthub.io/packages/helm/t-v-charts-libretranslate/libretranslate) | t-v-charts-libretransla… | 0.1.0 | Self-hosted, offline-capable translation API |
 
 ## Data source
 
