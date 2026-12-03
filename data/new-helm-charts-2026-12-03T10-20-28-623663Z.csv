@@ -1,0 +1,16 @@
+created_at,chart,repository,version,description
+2026-12-03T09:28:13Z,audiobookshelf,t-v-charts-audiobookshelf,0.1.4,"Self-hosted audiobook, podcast and ebook server with progress sync across web and mobile apps"
+2026-12-03T09:28:13Z,aurral,t-v-charts-aurral,0.1.3,"Self-hosted music discovery, request and download manager"
+2026-12-03T09:28:13Z,autobrr,t-v-charts-autobrr,0.1.3,"Download automation for torrents and Usenet, built around indexer IRC/RSS feeds"
+2026-12-03T09:28:13Z,bazarr,t-v-charts-bazarr,0.1.2,Subtitle manager for Sonarr and Radarr libraries
+2026-12-03T09:28:13Z,beets,t-v-charts-beets,0.2.2,Scheduled lyrics fetcher for a music library - writes .lrc sidecars and embedded tags via beets/LRCLIB
+2026-12-03T09:28:13Z,bindery,t-v-charts-bindery,0.1.2,Self-hosted ebook and audiobook collection manager - a Readarr alternative with no single point of failure on metadata
+2026-12-03T09:28:13Z,byparr,t-v-charts-byparr,0.1.1,"A proxy server that bypasses Cloudflare and DDoS-Guard protection, using a headless browser - a FlareSolverr-compatible API"
+2026-12-03T09:28:13Z,cleanuparr,t-v-charts-cleanuparr,0.1.1,Advanced download cleanup manager for the Servarr ecosystem
+2026-12-03T09:28:13Z,ddns-updater,t-v-charts-ddns-updater,0.1.1,"Dynamic DNS updater for many providers in one pod, with a status web UI"
+2026-12-03T09:28:14Z,deluge,t-v-charts-deluge,0.1.1,"Lightweight BitTorrent client with a web UI, daemon/client model"
+2026-12-03T09:28:14Z,element,t-v-charts-element,0.2.1,"Element Web - a Matrix chat client, served as a static bundle by nginx"
+2026-12-03T09:28:14Z,fetcharr,t-v-charts-fetcharr,0.1.1,Periodically forces Radarr/Sonarr/Lidarr/Readarr to search for missing or below-cutoff media
+2026-12-03T09:28:14Z,fileflows,t-v-charts-fileflows,0.1.2,"Rule-based media processing and transcoding, with a shipped health-check-and-remux flow"
+2026-12-03T09:28:14Z,floppy,t-v-charts-floppy,0.1.1,Self-hosted media tracker and diary (Trakt / Letterboxd / TV Time alternative)
+2026-12-03T09:57:12Z,garage,t-v-charts-garage,0.1.0,"Garage - S3-compatible distributed object storage, tailored for self-hosting. Vendored from upstream git rather than consumed as a dependency: upstream publishes no Helm repository. templates/ and the base values.yaml are copied from git.deuxfleurs.fr/Deuxfleurs/garage script/helm/garage, with loca…"
