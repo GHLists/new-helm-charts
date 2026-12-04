@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 05:23 UTC
+## Latest list — 2026-12-04 06:19 UTC
 
-New charts added between 2026-12-04 04:21 UTC and 2026-12-04 05:23 UTC.
+New charts added between 2026-12-04 05:23 UTC and 2026-12-04 06:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T05-23-08-869264Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T06-19-07-171387Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 05:01:13 | [aviz-operator](https://artifacthub.io/packages/helm/aviz-operator/aviz-operator) | aviz-operator | 0.1.0 | Kubernetes operator for Aviz ONES AI fabrics: tenants, GPU allocations and VPC… |
+| 2026-12-04 06:02:04 | [vaultwarden](https://artifacthub.io/packages/helm/vaultwarden-chart/vaultwarden) | vaultwarden-chart | 0.1.0 | Vaultwarden password manager for Kubernetes with durable storage and optional H… |
+| 2026-12-04 06:02:04 | [vaultwarden-helm](https://artifacthub.io/packages/helm/vaultwarden-chart/vaultwarden-helm) | vaultwarden-chart | 0.2.0 | Vaultwarden password manager for Kubernetes with durable storage and optional H… |
 
 ## Data source
 
