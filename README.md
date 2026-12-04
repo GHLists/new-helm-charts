@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 11:19 UTC
+## Latest list — 2026-12-04 12:18 UTC
 
-New charts added between 2026-12-04 10:21 UTC and 2026-12-04 11:19 UTC.
+New charts added between 2026-12-04 11:19 UTC and 2026-12-04 12:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T11-19-12-444626Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T12-18-42-380071Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 11:02:34 | [gateway-addons-helm](https://artifacthub.io/packages/helm/gateway-addons-helm/gateway-addons-helm) | gateway-addons-helm | 1.9.2 | An Add-ons Helm chart for Envoy Gateway |
-| 2026-12-04 11:05:57 | [tracearr](https://artifacthub.io/packages/helm/t-v-charts-tracearr/tracearr) | t-v-charts-tracearr | 0.1.3 | Real-time monitoring for Plex, Jellyfin and Emby - active streams, playback his… |
+| 2026-12-04 11:34:27 | [stackurity-reporter](https://artifacthub.io/packages/helm/stackurity-reporter/stackurity-reporter) | stackurity-reporter | 0.17.1 | Reports a Kubernetes cluster's workloads, the images they run and their exposur… |
+| 2026-12-04 11:34:29 | [stackurity](https://artifacthub.io/packages/helm/stackurity/stackurity) | stackurity | 0.20.47 | Self-hosted software inventory, vulnerability and lifecycle intelligence, and c… |
 
 ## Data source
 

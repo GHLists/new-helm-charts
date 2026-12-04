@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-04T11:34:27Z,stackurity-reporter,stackurity-reporter,0.17.1,"Reports a Kubernetes cluster's workloads, the images they run and their exposure to Stackurity, from inside the cluster with read-only access"
+2026-12-04T11:34:29Z,stackurity,stackurity,0.20.47,"Self-hosted software inventory, vulnerability and lifecycle intelligence, and controlled remediation"
