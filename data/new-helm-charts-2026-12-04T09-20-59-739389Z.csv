@@ -1,0 +1,11 @@
+created_at,chart,repository,version,description
+2026-12-04T09:05:10Z,qbittorrent,t-v-charts-qbittorrent,0.1.0,BitTorrent client with a web UI
+2026-12-04T09:05:10Z,questarr,t-v-charts-questarr,0.1.0,"Arr-inspired game manager - discover, track and automatically download the games you want"
+2026-12-04T09:05:10Z,radarr,t-v-charts-radarr,0.1.0,Movie collection manager for Usenet and BitTorrent users
+2026-12-04T09:05:10Z,rensaio,t-v-charts-rensaio,0.1.0,"Manga series manager and downloader using Mihon/Tachiyomi extensions, with native OIDC"
+2026-12-04T09:05:10Z,rflood,t-v-charts-rflood,0.1.0,rTorrent with the Flood web UI
+2026-12-04T09:05:10Z,sonarr,t-v-charts-sonarr,0.1.0,TV collection manager for Usenet and BitTorrent users
+2026-12-04T09:05:11Z,speedtest-tracker,t-v-charts-speedtest-tracker,0.1.0,"Self-hosted internet speed test monitoring, scheduled runs via the Ookla Speedtest CLI"
+2026-12-04T09:05:12Z,themerr,t-v-charts-themerr,0.1.0,Theme song and trailer manager for Plex and Jellyfin using ThemerrDB
+2026-12-04T09:05:13Z,suwayomi,t-v-charts-suwayomi,0.1.0,Manga reader server running Mihon/Tachiyomi extensions
+2026-12-04T09:05:13Z,synapse,t-v-charts-synapse,0.1.1,Synapse - the Matrix homeserver
