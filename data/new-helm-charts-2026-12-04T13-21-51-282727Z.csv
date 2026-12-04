@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-04T12:24:58Z,squadron-keel-cli,foomo,0.1.0,"Squadron Keel CLI Chart, runs one keel.CLI image as deployments, statefulsets, cronjobs and helm hook jobs with shared config"

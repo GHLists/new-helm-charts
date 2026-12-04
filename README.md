@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 12:18 UTC
+## Latest list — 2026-12-04 13:21 UTC
 
-New charts added between 2026-12-04 11:19 UTC and 2026-12-04 12:18 UTC.
+New charts added between 2026-12-04 12:18 UTC and 2026-12-04 13:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T12-18-42-380071Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T13-21-51-282727Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 11:34:27 | [stackurity-reporter](https://artifacthub.io/packages/helm/stackurity-reporter/stackurity-reporter) | stackurity-reporter | 0.17.1 | Reports a Kubernetes cluster's workloads, the images they run and their exposur… |
-| 2026-12-04 11:34:29 | [stackurity](https://artifacthub.io/packages/helm/stackurity/stackurity) | stackurity | 0.20.47 | Self-hosted software inventory, vulnerability and lifecycle intelligence, and c… |
+| 2026-12-04 12:24:58 | [squadron-keel-cli](https://artifacthub.io/packages/helm/foomo/squadron-keel-cli) | foomo | 0.1.0 | Squadron Keel CLI Chart, runs one keel.CLI image as deployments, statefulsets,… |
 
 ## Data source
 
