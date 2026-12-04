@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 10:21 UTC
+## Latest list — 2026-12-04 11:19 UTC
 
-New charts added between 2026-12-04 09:20 UTC and 2026-12-04 10:21 UTC.
+New charts added between 2026-12-04 10:21 UTC and 2026-12-04 11:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T10-21-02-742101Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T11-19-12-444626Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 09:24:57 | [jupyter-imagepuller](https://artifacthub.io/packages/helm/jupyter-jsc/jupyter-imagepuller) | jupyter-jsc | 1.0.0 | A Helm chart for Kubernetes |
+| 2026-12-04 11:02:34 | [gateway-addons-helm](https://artifacthub.io/packages/helm/gateway-addons-helm/gateway-addons-helm) | gateway-addons-helm | 1.9.2 | An Add-ons Helm chart for Envoy Gateway |
+| 2026-12-04 11:05:57 | [tracearr](https://artifacthub.io/packages/helm/t-v-charts-tracearr/tracearr) | t-v-charts-tracearr | 0.1.3 | Real-time monitoring for Plex, Jellyfin and Emby - active streams, playback his… |
 
 ## Data source
 
