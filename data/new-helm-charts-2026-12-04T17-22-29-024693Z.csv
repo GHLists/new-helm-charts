@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-04T16:41:44Z,vaultwarden-helm,vaultwarden-chart,1.0.0,Vaultwarden password manager for Kubernetes with durable storage and optional HTTPS routing
