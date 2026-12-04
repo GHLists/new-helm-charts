@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 17:22 UTC
+## Latest list — 2026-12-04 18:19 UTC
 
-New charts added between 2026-12-04 16:21 UTC and 2026-12-04 17:22 UTC.
+New charts added between 2026-12-04 17:22 UTC and 2026-12-04 18:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T17-22-29-024693Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T18-19-14-829009Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 16:41:44 | [vaultwarden-helm](https://artifacthub.io/packages/helm/vaultwarden-chart/vaultwarden-helm) | vaultwarden-chart | 1.0.0 | Vaultwarden password manager for Kubernetes with durable storage and optional H… |
+| 2026-12-04 18:03:12 | [kubepqc](https://artifacthub.io/packages/helm/kubepqc/kubepqc) | kubepqc | 0.1.0 | In-cluster TLS and post-quantum readiness inventory dashboard |
 
 ## Data source
 
