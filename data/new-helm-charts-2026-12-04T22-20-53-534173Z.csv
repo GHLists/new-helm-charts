@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-04T21:37:55Z,opensourceom,opensourceom,0.7.0,"Self-hosted OpenSourceOM Core API, optional Postgres, and optional scheduled collectors"
+2026-12-04T22:03:04Z,middle-monitor,middle-monitor,0.3.2,"Self-hosted Middle Monitor - uptime checks, host metrics, traces, logs and alerting in one place."

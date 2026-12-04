@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 21:19 UTC
+## Latest list — 2026-12-04 22:20 UTC
 
-New charts added between 2026-12-04 20:20 UTC and 2026-12-04 21:19 UTC.
+New charts added between 2026-12-04 21:19 UTC and 2026-12-04 22:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T21-19-40-712235Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T22-20-53-534173Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 20:30:16 | [aviz-operator](https://artifacthub.io/packages/helm/aviz-operator/aviz-operator) | aviz-operator | 0.1.0 | Kubernetes operator for Aviz ONES AI fabrics: tenants, GPU allocations and VPC… |
-| 2026-12-04 20:31:14 | [cicd-subsystem-application](https://artifacthub.io/packages/helm/exordis/cicd-subsystem-application) | exordis | 0.35.1 | Base helm-chart for deployment of application as a part of subsystem |
+| 2026-12-04 21:37:55 | [opensourceom](https://artifacthub.io/packages/helm/opensourceom/opensourceom) | opensourceom | 0.7.0 | Self-hosted OpenSourceOM Core API, optional Postgres, and optional scheduled co… |
+| 2026-12-04 22:03:04 | [middle-monitor](https://artifacthub.io/packages/helm/middle-monitor/middle-monitor) | middle-monitor | 0.3.2 | Self-hosted Middle Monitor - uptime checks, host metrics, traces, logs and aler… |
 
 ## Data source
 
