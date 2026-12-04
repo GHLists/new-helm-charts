@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-04T20:30:16Z,aviz-operator,aviz-operator,0.1.0,"Kubernetes operator for Aviz ONES AI fabrics: tenants, GPU allocations and VPC peerings"
+2026-12-04T20:31:14Z,cicd-subsystem-application,exordis,0.35.1,Base helm-chart for deployment of application as a part of subsystem
