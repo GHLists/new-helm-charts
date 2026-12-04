@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 18:19 UTC
+## Latest list — 2026-12-04 20:20 UTC
 
-New charts added between 2026-12-04 17:22 UTC and 2026-12-04 18:19 UTC.
+New charts added between 2026-12-04 19:18 UTC and 2026-12-04 20:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T18-19-14-829009Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T20-20-54-316419Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 18:03:12 | [kubepqc](https://artifacthub.io/packages/helm/kubepqc/kubepqc) | kubepqc | 0.1.0 | In-cluster TLS and post-quantum readiness inventory dashboard |
+| 2026-12-04 20:04:33 | [oxynote](https://artifacthub.io/packages/helm/oxynote/oxynote) | oxynote | 0.12.2 | Oxynote, an open-source technical wiki that connects to the systems it describe… |
 
 ## Data source
 
