@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 15:21 UTC
+## Latest list — 2026-12-04 16:21 UTC
 
-New charts added between 2026-12-04 14:21 UTC and 2026-12-04 15:21 UTC.
+New charts added between 2026-12-04 15:21 UTC and 2026-12-04 16:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T15-21-34-515348Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T16-21-08-143757Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 14:32:27 | [jupyter-imagepuller](https://artifacthub.io/packages/helm/jupyter-jsc/jupyter-imagepuller) | jupyter-jsc | 1.0.0 | A Helm chart for Kubernetes |
+| 2026-12-04 15:49:20 | [vaultwarden-helm](https://artifacthub.io/packages/helm/vaultwarden-chart/vaultwarden-helm) | vaultwarden-chart | 1.0.0 | Vaultwarden password manager for Kubernetes with durable storage and optional H… |
+| 2026-12-04 16:03:04 | [mock-server](https://artifacthub.io/packages/helm/mock-server/mock-server) | mock-server | 9.2.0 | A drop-in for MockServer, written in Rust: MockServer's REST API, command line,… |
 
 ## Data source
 

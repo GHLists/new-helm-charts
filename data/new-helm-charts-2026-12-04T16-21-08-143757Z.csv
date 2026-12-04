@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-04T15:49:20Z,vaultwarden-helm,vaultwarden-chart,1.0.0,Vaultwarden password manager for Kubernetes with durable storage and optional HTTPS routing
+2026-12-04T16:03:04Z,mock-server,mock-server,9.2.0,"A drop-in for MockServer, written in Rust: MockServer's REST API, command line, environment variables and properties, so its clients and Testcontainers modules work unchanged; one static binary in a FROM-scratch image, no JVM."
