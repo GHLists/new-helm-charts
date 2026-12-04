@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-04T14:02:54Z,kudash,kudash,0.1.11,"Read-only Kubernetes dashboard with network, storage and RBAC maps. Zero dependencies, never reads Secrets."

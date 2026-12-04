@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 13:21 UTC
+## Latest list — 2026-12-04 14:21 UTC
 
-New charts added between 2026-12-04 12:18 UTC and 2026-12-04 13:21 UTC.
+New charts added between 2026-12-04 13:21 UTC and 2026-12-04 14:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T13-21-51-282727Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T14-21-42-062609Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 12:24:58 | [squadron-keel-cli](https://artifacthub.io/packages/helm/foomo/squadron-keel-cli) | foomo | 0.1.0 | Squadron Keel CLI Chart, runs one keel.CLI image as deployments, statefulsets,… |
+| 2026-12-04 14:02:54 | [kudash](https://artifacthub.io/packages/helm/kudash/kudash) | kudash | 0.1.11 | Read-only Kubernetes dashboard with network, storage and RBAC maps. Zero depend… |
 
 ## Data source
 
