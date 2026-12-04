@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 01:28 UTC
+## Latest list — 2026-12-04 05:23 UTC
 
-New charts added between 2026-12-04 00:20 UTC and 2026-12-04 01:28 UTC.
+New charts added between 2026-12-04 04:21 UTC and 2026-12-04 05:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-04T01-28-02-007587Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-04T05-23-08-869264Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-04 00:30:13 | [aviz-operator](https://artifacthub.io/packages/helm/aviz-operator/aviz-operator) | aviz-operator | 0.1.0 | Kubernetes operator for Aviz ONES AI fabrics: tenants, GPU allocations and VPC… |
+| 2026-12-04 05:01:13 | [aviz-operator](https://artifacthub.io/packages/helm/aviz-operator/aviz-operator) | aviz-operator | 0.1.0 | Kubernetes operator for Aviz ONES AI fabrics: tenants, GPU allocations and VPC… |
 
 ## Data source
 
