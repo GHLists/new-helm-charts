@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-05T21:02:01Z,deaconguard,deaconguard,1.23.0-rc.1,"DeaconGuard finds what's vulnerable, misconfigured or compromised across Linux servers, Kubernetes clusters and container images. The server with its dashboard, an agent on every node, and a cluster agent."
