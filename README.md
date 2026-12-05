@@ -14,39 +14,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 17:19 UTC
+## Latest list — 2026-12-05 19:21 UTC
 
-New charts added between 2026-12-05 16:19 UTC and 2026-12-05 17:19 UTC.
+New charts added between 2026-12-05 18:21 UTC and 2026-12-05 19:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-05T17-19-34-994772Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-05T19-21-15-585415Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-05 16:31:47 | [bazarr](https://artifacthub.io/packages/helm/lbenicio-community/bazarr) | lbenicio-community | 0.1.0 | Bazarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
-| 2026-12-05 16:31:47 | [glance](https://artifacthub.io/packages/helm/lbenicio-community/glance) | lbenicio-community | 0.1.3 | A Helm chart for glance |
-| 2026-12-05 16:31:47 | [helm-pilot](https://artifacthub.io/packages/helm/lbenicio-community/helm-pilot) | lbenicio-community | 0.2.4 | AI-powered Helm management dashboard for Kubernetes clusters |
-| 2026-12-05 16:31:47 | [homebridge](https://artifacthub.io/packages/helm/lbenicio-community/homebridge) | lbenicio-community | 0.1.22 | Homebridge with managed or existing persistent storage, including NFS and local… |
-| 2026-12-05 16:31:47 | [jellyfin](https://artifacthub.io/packages/helm/lbenicio-community/jellyfin) | lbenicio-community | 0.1.0 | Jellyfin (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
-| 2026-12-05 16:31:47 | [jellyseerr](https://artifacthub.io/packages/helm/lbenicio-community/jellyseerr) | lbenicio-community | 0.1.0 | Jellyseerr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
-| 2026-12-05 16:31:47 | [kubernetes-dashboard](https://artifacthub.io/packages/helm/lbenicio-community/kubernetes-dashboard) | lbenicio-community | 7.14.12 | General-purpose web UI for Kubernetes clusters |
-| 2026-12-05 16:31:47 | [listmonk](https://artifacthub.io/packages/helm/lbenicio-community/listmonk) | lbenicio-community | 0.1.0 | Self-hosted newsletter and mailing list manager |
-| 2026-12-05 16:31:47 | [minio-storage](https://artifacthub.io/packages/helm/lbenicio-community/minio-storage) | lbenicio-community | 0.1.2 | Single-instance MinIO with S3-only credentials, TLS, and the storage-node data… |
-| 2026-12-05 16:31:47 | [ping](https://artifacthub.io/packages/helm/lbenicio-community/ping) | lbenicio-community | 0.1.1 | Blackbox exporter for probing endpoints |
-| 2026-12-05 16:31:47 | [pod-cleaner](https://artifacthub.io/packages/helm/lbenicio-community/pod-cleaner) | lbenicio-community | 0.1.1 | CronJob that periodically cleans up completed pods |
-| 2026-12-05 16:31:47 | [postgres-cnpg](https://artifacthub.io/packages/helm/lbenicio-community/postgres-cnpg) | lbenicio-community | 0.1.1 | CloudNativePG single-instance cluster and stable service for the local storage… |
-| 2026-12-05 16:31:47 | [prowlarr](https://artifacthub.io/packages/helm/lbenicio-community/prowlarr) | lbenicio-community | 0.1.0 | Prowlarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
-| 2026-12-05 16:31:47 | [qbittorrent](https://artifacthub.io/packages/helm/lbenicio-community/qbittorrent) | lbenicio-community | 0.1.0 | Qbittorrent (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
-| 2026-12-05 16:31:47 | [radarr](https://artifacthub.io/packages/helm/lbenicio-community/radarr) | lbenicio-community | 0.1.0 | Radarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
-| 2026-12-05 16:31:47 | [rke2-multus](https://artifacthub.io/packages/helm/lbenicio-community/rke2-multus) | lbenicio-community | 4.3.118-lbenicio.1 | Multus Helm chart for Kubernetes |
-| 2026-12-05 16:31:47 | [rpi4-v4l2-device-plugin](https://artifacthub.io/packages/helm/lbenicio-community/rpi4-v4l2-device-plugin) | lbenicio-community | 0.1.0 | Allocate Raspberry Pi 4 V4L2 H.264 decoder and encoder devices to Kubernetes wo… |
-| 2026-12-05 16:31:47 | [searxng](https://artifacthub.io/packages/helm/lbenicio-community/searxng) | lbenicio-community | 0.1.3 | Privacy-respecting metasearch engine with managed or existing PVCs, including N… |
-| 2026-12-05 16:31:47 | [smtp](https://artifacthub.io/packages/helm/lbenicio-community/smtp) | lbenicio-community | 0.1.4 | A Helm chart for smtp |
-| 2026-12-05 16:31:47 | [sonarr](https://artifacthub.io/packages/helm/lbenicio-community/sonarr) | lbenicio-community | 0.1.0 | Sonarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
-| 2026-12-05 16:31:47 | [speedtest](https://artifacthub.io/packages/helm/lbenicio-community/speedtest) | lbenicio-community | 0.1.0 | Internet performance exporter (speedtest, fast.com) |
-| 2026-12-05 16:31:47 | [stremio](https://artifacthub.io/packages/helm/lbenicio-community/stremio) | lbenicio-community | 0.1.11 | Helm chart for Stremio server, web client, metadata worker, Torrentio addon, an… |
-| 2026-12-05 16:31:47 | [timemachine](https://artifacthub.io/packages/helm/lbenicio-community/timemachine) | lbenicio-community | 0.1.6 | Time Machine Samba backup server with managed named local PVs, PVCs, and Storag… |
-| 2026-12-05 16:31:47 | [uptime-kuma](https://artifacthub.io/packages/helm/lbenicio-community/uptime-kuma) | lbenicio-community | 0.1.4 | A self-hosted monitoring tool like Uptime Robot |
-| 2026-12-05 16:31:47 | [whoami](https://artifacthub.io/packages/helm/lbenicio-community/whoami) | lbenicio-community | 0.1.2 | A Helm chart for whoami |
+| 2026-12-05 19:01:18 | [bazarr](https://artifacthub.io/packages/helm/lbenicio-community/bazarr) | lbenicio-community | 0.1.0 | Bazarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
+| 2026-12-05 19:01:18 | [glance](https://artifacthub.io/packages/helm/lbenicio-community/glance) | lbenicio-community | 0.1.3 | A Helm chart for glance |
+| 2026-12-05 19:01:18 | [helm-pilot](https://artifacthub.io/packages/helm/lbenicio-community/helm-pilot) | lbenicio-community | 0.2.4 | AI-powered Helm management dashboard for Kubernetes clusters |
+| 2026-12-05 19:01:18 | [homebridge](https://artifacthub.io/packages/helm/lbenicio-community/homebridge) | lbenicio-community | 0.1.22 | Homebridge with managed or existing persistent storage, including NFS and local… |
+| 2026-12-05 19:01:18 | [jellyfin](https://artifacthub.io/packages/helm/lbenicio-community/jellyfin) | lbenicio-community | 0.1.0 | Jellyfin (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
+| 2026-12-05 19:01:18 | [jellyseerr](https://artifacthub.io/packages/helm/lbenicio-community/jellyseerr) | lbenicio-community | 0.1.0 | Jellyseerr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
+| 2026-12-05 19:01:18 | [kubernetes-dashboard](https://artifacthub.io/packages/helm/lbenicio-community/kubernetes-dashboard) | lbenicio-community | 7.14.12 | General-purpose web UI for Kubernetes clusters |
+| 2026-12-05 19:01:18 | [listmonk](https://artifacthub.io/packages/helm/lbenicio-community/listmonk) | lbenicio-community | 0.1.0 | Self-hosted newsletter and mailing list manager |
+| 2026-12-05 19:01:18 | [minio-storage](https://artifacthub.io/packages/helm/lbenicio-community/minio-storage) | lbenicio-community | 0.1.2 | Single-instance MinIO with S3-only credentials, TLS, and the storage-node data… |
+| 2026-12-05 19:01:18 | [ping](https://artifacthub.io/packages/helm/lbenicio-community/ping) | lbenicio-community | 0.1.1 | Blackbox exporter for probing endpoints |
+| 2026-12-05 19:01:18 | [pod-cleaner](https://artifacthub.io/packages/helm/lbenicio-community/pod-cleaner) | lbenicio-community | 0.1.1 | CronJob that periodically cleans up completed pods |
+| 2026-12-05 19:01:18 | [postgres-cnpg](https://artifacthub.io/packages/helm/lbenicio-community/postgres-cnpg) | lbenicio-community | 0.1.1 | CloudNativePG single-instance cluster and stable service for the local storage… |
+| 2026-12-05 19:01:18 | [prowlarr](https://artifacthub.io/packages/helm/lbenicio-community/prowlarr) | lbenicio-community | 0.1.0 | Prowlarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
+| 2026-12-05 19:01:18 | [qbittorrent](https://artifacthub.io/packages/helm/lbenicio-community/qbittorrent) | lbenicio-community | 0.1.0 | Qbittorrent (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
+| 2026-12-05 19:01:18 | [radarr](https://artifacthub.io/packages/helm/lbenicio-community/radarr) | lbenicio-community | 0.1.0 | Radarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
+| 2026-12-05 19:01:18 | [rke2-multus](https://artifacthub.io/packages/helm/lbenicio-community/rke2-multus) | lbenicio-community | 4.3.118-lbenicio.1 | Multus Helm chart for Kubernetes |
+| 2026-12-05 19:01:18 | [rpi4-v4l2-device-plugin](https://artifacthub.io/packages/helm/lbenicio-community/rpi4-v4l2-device-plugin) | lbenicio-community | 0.1.0 | Allocate Raspberry Pi 4 V4L2 H.264 decoder and encoder devices to Kubernetes wo… |
+| 2026-12-05 19:01:18 | [searxng](https://artifacthub.io/packages/helm/lbenicio-community/searxng) | lbenicio-community | 0.1.3 | Privacy-respecting metasearch engine with managed or existing PVCs, including N… |
+| 2026-12-05 19:01:18 | [smtp](https://artifacthub.io/packages/helm/lbenicio-community/smtp) | lbenicio-community | 0.1.4 | A Helm chart for smtp |
+| 2026-12-05 19:01:18 | [sonarr](https://artifacthub.io/packages/helm/lbenicio-community/sonarr) | lbenicio-community | 0.1.0 | Sonarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.) |
+| 2026-12-05 19:01:18 | [speedtest](https://artifacthub.io/packages/helm/lbenicio-community/speedtest) | lbenicio-community | 0.1.0 | Internet performance exporter (speedtest, fast.com) |
+| 2026-12-05 19:01:18 | [stremio](https://artifacthub.io/packages/helm/lbenicio-community/stremio) | lbenicio-community | 0.1.11 | Helm chart for Stremio server, web client, metadata worker, Torrentio addon, an… |
+| 2026-12-05 19:01:18 | [timemachine](https://artifacthub.io/packages/helm/lbenicio-community/timemachine) | lbenicio-community | 0.1.6 | Time Machine Samba backup server with managed named local PVs, PVCs, and Storag… |
+| 2026-12-05 19:01:18 | [uptime-kuma](https://artifacthub.io/packages/helm/lbenicio-community/uptime-kuma) | lbenicio-community | 0.1.4 | A self-hosted monitoring tool like Uptime Robot |
+| 2026-12-05 19:01:18 | [whoami](https://artifacthub.io/packages/helm/lbenicio-community/whoami) | lbenicio-community | 0.1.2 | A Helm chart for whoami |
 
 ## Data source
 
