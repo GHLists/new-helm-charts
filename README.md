@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 00:19 UTC
+## Latest list — 2026-12-05 09:22 UTC
 
-New charts added between 2026-12-04 23:20 UTC and 2026-12-05 00:19 UTC.
+New charts added between 2026-12-05 08:20 UTC and 2026-12-05 09:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-05T00-19-10-428427Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-05T09-22-04-917509Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-05 00:03:50 | [polylane-k8s](https://artifacthub.io/packages/helm/polylane/polylane-k8s) | polylane | 0.3.1 | Polylane's in-cluster Kubernetes agent: a read-only kube-API shim behind an out… |
+| 2026-12-05 08:27:13 | [pomerium](https://artifacthub.io/packages/helm/helmforge/pomerium) | helmforge | 1.0.0 | Pomerium identity-aware access proxy for Kubernetes applications and services |
 
 ## Data source
 
