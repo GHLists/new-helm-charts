@@ -1,0 +1,6 @@
+created_at,chart,repository,version,description
+2026-12-05T12:25:30Z,advanced-fabric,advanced-fabric,1.0.0-rc.10,"Public, observe-first Cilium and FRR fabric control and network evidence API"
+2026-12-05T12:32:20Z,olo,olo,2.0.0,"Cloud-neutral OLO orchestration with Control, Gateway, LangGraph and optional separately deployable Linux devices"
+2026-12-05T12:32:25Z,olo-toolgate,olo-toolgate,0.10.0-dev.40685675…,OLO ToolGate foundation chart; intentionally contains no workloads
+2026-12-05T12:38:15Z,connectool,connectool,0.1.4,"ConnecTool packages Dex authentication, ToolHive MCP/Skill distribution, and Codex plugin registration."
+2026-12-05T13:03:44Z,connectool,pillars-connectool,0.6.8,"ConnecTool packages identity, ToolHive MCP/Skill publication, and cross-platform AI plugin distribution contracts."
