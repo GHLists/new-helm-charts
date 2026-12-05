@@ -14,19 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 13:21 UTC
+## Latest list — 2026-12-05 15:19 UTC
 
-New charts added between 2026-12-05 12:19 UTC and 2026-12-05 13:21 UTC.
+New charts added between 2026-12-05 14:19 UTC and 2026-12-05 15:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-05T13-21-32-827388Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-05T15-19-18-329803Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-05 12:25:30 | [advanced-fabric](https://artifacthub.io/packages/helm/advanced-fabric/advanced-fabric) | advanced-fabric | 1.0.0-rc.10 | Public, observe-first Cilium and FRR fabric control and network evidence API |
-| 2026-12-05 12:32:20 | [olo](https://artifacthub.io/packages/helm/olo/olo) | olo | 2.0.0 | Cloud-neutral OLO orchestration with Control, Gateway, LangGraph and optional s… |
-| 2026-12-05 12:32:25 | [olo-toolgate](https://artifacthub.io/packages/helm/olo-toolgate/olo-toolgate) | olo-toolgate | 0.10.0-dev.40685675… | OLO ToolGate foundation chart; intentionally contains no workloads |
-| 2026-12-05 12:38:15 | [connectool](https://artifacthub.io/packages/helm/connectool/connectool) | connectool | 0.1.4 | ConnecTool packages Dex authentication, ToolHive MCP/Skill distribution, and Co… |
-| 2026-12-05 13:03:44 | [connectool](https://artifacthub.io/packages/helm/pillars-connectool/connectool) | pillars-connectool | 0.6.8 | ConnecTool packages identity, ToolHive MCP/Skill publication, and cross-platfor… |
+| 2026-12-05 15:02:50 | [looking-glass](https://artifacthub.io/packages/helm/m0nsterrr-looking-glass/looking-glass) | m0nsterrr-looking-glass | 1.4.0 | looking-glass helm chart for Kubernetes |
+| 2026-12-05 15:02:50 | [qui](https://artifacthub.io/packages/helm/m0nsterrr-qui/qui) | m0nsterrr-qui | 1.4.0 | qui helm chart for Kubernetes |
 
 ## Data source
 
