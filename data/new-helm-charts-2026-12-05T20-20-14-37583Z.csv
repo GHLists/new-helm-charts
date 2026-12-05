@@ -1,0 +1,9 @@
+created_at,chart,repository,version,description
+2026-12-05T20:06:55Z,tech-radar,tech-radar,0.1.11,"Tech Radar (self-hosted) — the web app with its own PostgreSQL, no Supabase or Vercel"
+2026-12-05T20:08:19Z,fleet-management-operator,fleet-management-operator,0.0.0-main.t1788049…,A Kubernetes operator for managing Grafana Cloud Fleet Management Pipelines
+2026-12-05T20:08:32Z,genai-otel-bridge,genai-otel-bridge,0.0.0-main.t1796298…,AI Platform Observability Integrator — polls AI platform APIs (Portkey/LangSmith) and pushes OTLP metrics to Grafana Cloud.
+2026-12-05T20:08:41Z,graph2otel,graph2otel,0.0.0-main.t1795451…,"Export Entra ID, Intune, Defender, M365, and Purview telemetry from Microsoft Graph, Azure Storage blobs, and the O365 Management Activity API as OpenTelemetry-native metrics and logs over OTLP."
+2026-12-05T20:09:58Z,meraki-dashboard-exporter,meraki-dashboard-exporter,0.0.0-main.t1795558…,Prometheus exporter for Cisco Meraki Dashboard API metrics
+2026-12-05T20:10:52Z,opnsense2otel,opnsense2otel,5.3.0,Secure single-firewall OpenTelemetry and Prometheus observability for OPNsense
+2026-12-05T20:11:41Z,sf2loki,sf2loki,0.0.0-main.t1796497…,"Stream Salesforce Event Monitoring data (Pub/Sub, SOQL-polled objects, EventLogFile, ApexLog) into Grafana Loki — cardinality-disciplined, active-passive HA."
+2026-12-05T20:13:15Z,tailscale2otel,tailscale2otel,0.3.0-main.f81975c,"Tailscale exporter for OpenTelemetry and Prometheus — device fleet, network flow logs and audit logs over OTLP. Grafana Cloud ready. Headscale supported."
