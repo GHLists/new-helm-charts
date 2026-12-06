@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 11:20 UTC
+## Latest list — 2026-12-06 13:22 UTC
 
-New charts added between 2026-12-06 10:19 UTC and 2026-12-06 11:20 UTC.
+New charts added between 2026-12-06 12:19 UTC and 2026-12-06 13:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-06T11-20-39-822684Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-06T13-22-34-145139Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-06 10:30:52 | [f](https://artifacthub.io/packages/helm/einheit-f/f) | einheit-f | 0.12.0 | f as the cluster's CNI: pod networking, NetworkPolicy, Services without kube-pr… |
+| 2026-12-06 13:05:12 | [vllm-coldstart-operator](https://artifacthub.io/packages/helm/vllm-coldstart-operator/vllm-coldstart-operator) | vllm-coldstart-operator | 0.22.0 | Kubernetes operator that treats LLM cold-start as a first-class lifecycle signa… |
 
 ## Data source
 
