@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-06T09:21:08Z,paymos-mcp,paymos,1.0.0,"Official Paymos MCP server Helm chart for stablecoin payment automation (USDT, USDC, USD1, DAI, XAUT across 13 networks)"
