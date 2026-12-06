@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-06T23:01:28Z,k8s-image-availability-exporter,bilkoua,0.20.0,Application for monitoring the cluster workloads image presence in a container registry.
+2026-12-06T23:01:33Z,boring-registry,boring-registry,0.12.0,Boring Registry Helm chart
