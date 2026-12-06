@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 21:22 UTC
+## Latest list — 2026-12-06 02:19 UTC
 
-New charts added between 2026-12-05 20:20 UTC and 2026-12-05 21:22 UTC.
+New charts added between 2026-12-06 01:20 UTC and 2026-12-06 02:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-05T21-22-48-1821Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-06T02-19-23-466119Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-05 21:02:01 | [deaconguard](https://artifacthub.io/packages/helm/deaconguard/deaconguard) | deaconguard | 1.23.0-rc.1 | DeaconGuard finds what's vulnerable, misconfigured or compromised across Linux… |
+| 2026-12-06 01:21:31 | [sops-secrets-operator](https://artifacthub.io/packages/helm/komailo-helm-charts/sops-secrets-operator) | komailo-helm-charts | 0.1.0 | A Helm chart with SOPS Secrets Operator as a subchart |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-06T01:21:31Z,sops-secrets-operator,komailo-helm-charts,0.1.0,A Helm chart with SOPS Secrets Operator as a subchart
