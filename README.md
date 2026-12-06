@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 13:22 UTC
+## Latest list — 2026-12-06 15:21 UTC
 
-New charts added between 2026-12-06 12:19 UTC and 2026-12-06 13:22 UTC.
+New charts added between 2026-12-06 14:20 UTC and 2026-12-06 15:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-06T13-22-34-145139Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-06T15-21-17-27438Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-06 13:05:12 | [vllm-coldstart-operator](https://artifacthub.io/packages/helm/vllm-coldstart-operator/vllm-coldstart-operator) | vllm-coldstart-operator | 0.22.0 | Kubernetes operator that treats LLM cold-start as a first-class lifecycle signa… |
+| 2026-12-06 14:50:50 | [accugate](https://artifacthub.io/packages/helm/thangmai-charts/accugate) | thangmai-charts | 0.1.0 | Deploy AccuGate, an in-memory Prometheus metrics gateway that aggregates pushes… |
 
 ## Data source
 
