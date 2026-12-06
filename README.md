@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 17:22 UTC
+## Latest list — 2026-12-06 20:19 UTC
 
-New charts added between 2026-12-06 16:19 UTC and 2026-12-06 17:22 UTC.
+New charts added between 2026-12-06 19:20 UTC and 2026-12-06 20:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-06T17-22-25-388213Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-06T20-19-42-33723Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-06 16:31:13 | [gmountie-server](https://artifacthub.io/packages/helm/gmountie-server/gmountie-server) | gmountie-server | 0.34.0-alpha.0 | gMountie network filesystem server (FUSE-over-gRPC). |
+| 2026-12-06 20:04:32 | [sindri](https://artifacthub.io/packages/helm/sindri/sindri) | sindri | 1.7.1 | A registry for container images, Python packages, and npm packages, running as… |
 
 ## Data source
 

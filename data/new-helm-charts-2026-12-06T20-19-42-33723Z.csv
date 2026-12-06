@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-06T20:04:32Z,sindri,sindri,1.7.1,"A registry for container images, Python packages, and npm packages, running as one replica."
