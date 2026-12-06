@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 10:19 UTC
+## Latest list — 2026-12-06 11:20 UTC
 
-New charts added between 2026-12-06 09:19 UTC and 2026-12-06 10:19 UTC.
+New charts added between 2026-12-06 10:19 UTC and 2026-12-06 11:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-06T10-19-10-26698Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-06T11-20-39-822684Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-06 09:21:08 | [paymos-mcp](https://artifacthub.io/packages/helm/paymos/paymos-mcp) | paymos | 1.0.0 | Official Paymos MCP server Helm chart for stablecoin payment automation (USDT,… |
+| 2026-12-06 10:30:52 | [f](https://artifacthub.io/packages/helm/einheit-f/f) | einheit-f | 0.12.0 | f as the cluster's CNI: pod networking, NetworkPolicy, Services without kube-pr… |
 
 ## Data source
 
