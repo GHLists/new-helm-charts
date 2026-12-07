@@ -1,0 +1,28 @@
+created_at,chart,repository,version,description
+2026-12-07T11:21:22Z,bazarr,lbenicio-community,0.1.0,"Bazarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.)"
+2026-12-07T11:21:22Z,glance,lbenicio-community,0.1.3,A Helm chart for glance
+2026-12-07T11:21:22Z,helm-pilot,lbenicio-community,0.2.4,AI-powered Helm management dashboard for Kubernetes clusters
+2026-12-07T11:21:22Z,homebridge,lbenicio-community,0.1.22,"Homebridge with managed or existing persistent storage, including NFS and local recovery volumes"
+2026-12-07T11:21:22Z,jellyfin,lbenicio-community,0.1.0,"Jellyfin (Sonarr, Radarr, Prowlarr, Bazarr, etc.)"
+2026-12-07T11:21:22Z,jellyseerr,lbenicio-community,0.1.0,"Jellyseerr (Sonarr, Radarr, Prowlarr, Bazarr, etc.)"
+2026-12-07T11:21:22Z,kubernetes-dashboard,lbenicio-community,7.14.12,General-purpose web UI for Kubernetes clusters
+2026-12-07T11:21:22Z,listmonk,lbenicio-community,0.1.0,Self-hosted newsletter and mailing list manager
+2026-12-07T11:21:22Z,minio-storage,lbenicio-community,0.1.2,"Single-instance MinIO with S3-only credentials, TLS, and the storage-node data path"
+2026-12-07T11:21:22Z,ping,lbenicio-community,0.1.1,Blackbox exporter for probing endpoints
+2026-12-07T11:21:22Z,pod-cleaner,lbenicio-community,0.1.1,CronJob that periodically cleans up completed pods
+2026-12-07T11:21:22Z,postgres-cnpg,lbenicio-community,0.1.1,CloudNativePG single-instance cluster and stable service for the local storage node
+2026-12-07T11:21:22Z,prowlarr,lbenicio-community,0.1.0,"Prowlarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.)"
+2026-12-07T11:21:22Z,qbittorrent,lbenicio-community,0.1.0,"Qbittorrent (Sonarr, Radarr, Prowlarr, Bazarr, etc.)"
+2026-12-07T11:21:22Z,radarr,lbenicio-community,0.1.0,"Radarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.)"
+2026-12-07T11:21:22Z,rke2-multus,lbenicio-community,4.3.118-lbenicio.1,Multus Helm chart for Kubernetes
+2026-12-07T11:21:22Z,rpi4-v4l2-device-plugin,lbenicio-community,0.1.0,Allocate Raspberry Pi 4 V4L2 H.264 decoder and encoder devices to Kubernetes workloads.
+2026-12-07T11:21:22Z,searxng,lbenicio-community,0.1.3,"Privacy-respecting metasearch engine with managed or existing PVCs, including NFS-backed storage"
+2026-12-07T11:21:22Z,smtp,lbenicio-community,0.1.4,A Helm chart for smtp
+2026-12-07T11:21:22Z,sonarr,lbenicio-community,0.1.0,"Sonarr (Sonarr, Radarr, Prowlarr, Bazarr, etc.)"
+2026-12-07T11:21:22Z,speedtest,lbenicio-community,0.1.0,"Internet performance exporter (speedtest, fast.com)"
+2026-12-07T11:21:22Z,stremio,lbenicio-community,0.1.11,"Helm chart for Stremio server, web client, metadata worker, Torrentio addon, and torrent indexer"
+2026-12-07T11:21:22Z,timemachine,lbenicio-community,0.1.6,"Time Machine Samba backup server with managed named local PVs, PVCs, and StorageClass support"
+2026-12-07T11:21:22Z,uptime-kuma,lbenicio-community,0.1.4,A self-hosted monitoring tool like Uptime Robot
+2026-12-07T11:21:22Z,whoami,lbenicio-community,0.1.2,A Helm chart for whoami
+2026-12-07T12:04:00Z,pq-doctor,pq-doctor,0.17.0,"Post-quantum readiness audit for Kubernetes: a read-only CronJob that probes every Service, Ingress and OpenShift Route for hybrid ML-KEM key exchange, a service-mesh audit, or a DaemonSet that scans each node. Optionally pushes the reports to a fleet server."
+2026-12-07T12:04:12Z,goatcounter,quench-goatcounter,1.0.0,"GoatCounter: privacy-friendly web analytics with no cookies and no personal data, on SQLite or PostgreSQL, with the site and superuser created at install and native TLS. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."
