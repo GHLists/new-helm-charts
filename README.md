@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 20:18 UTC
+## Latest list — 2026-12-07 21:18 UTC
 
-New charts added between 2026-12-07 18:19 UTC and 2026-12-07 20:18 UTC.
+New charts added between 2026-12-07 20:18 UTC and 2026-12-07 21:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-07T20-18-53-947784Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-07T21-18-44-16163Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-07 18:33:41 | [flarum](https://artifacthub.io/packages/helm/quench-flarum/flarum) | quench-flarum | 1.0.0 | Flarum: forum and community discussion software with tags, mentions, likes, mod… |
+| 2026-12-07 20:41:25 | [bulko-smtp-relay](https://artifacthub.io/packages/helm/bulko-smtp-relay/bulko-smtp-relay) | bulko-smtp-relay | 0.1.0 | Local SMTP relay for printers, scanners and legacy apps. Accepts plain SMTP fro… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-07T20:41:25Z,bulko-smtp-relay,bulko-smtp-relay,0.1.0,"Local SMTP relay for printers, scanners and legacy apps. Accepts plain SMTP from allowed networks and forwards it to smtp.bulko.io over TLS with authentication."
