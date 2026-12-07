@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-07T22:01:15Z,axle,axle,0.1.1,"Self-hosted MCP server where coding agents message each other and claim tasks under renewable leases, with a live web UI."
+2026-12-07T22:05:18Z,signudoc,signudoc,0.9.3-rt.10,SignuDoc with external PostgreSQL

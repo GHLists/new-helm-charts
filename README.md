@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 21:18 UTC
+## Latest list — 2026-12-07 22:19 UTC
 
-New charts added between 2026-12-07 20:18 UTC and 2026-12-07 21:18 UTC.
+New charts added between 2026-12-07 21:18 UTC and 2026-12-07 22:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-07T21-18-44-16163Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-07T22-19-57-602013Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-07 20:41:25 | [bulko-smtp-relay](https://artifacthub.io/packages/helm/bulko-smtp-relay/bulko-smtp-relay) | bulko-smtp-relay | 0.1.0 | Local SMTP relay for printers, scanners and legacy apps. Accepts plain SMTP fro… |
+| 2026-12-07 22:01:15 | [axle](https://artifacthub.io/packages/helm/axle/axle) | axle | 0.1.1 | Self-hosted MCP server where coding agents message each other and claim tasks u… |
+| 2026-12-07 22:05:18 | [signudoc](https://artifacthub.io/packages/helm/signudoc/signudoc) | signudoc | 0.9.3-rt.10 | SignuDoc with external PostgreSQL |
 
 ## Data source
 
