@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-07T14:33:24Z,node-red,quench-node-red,1.0.0,"Node-RED: a low-code flow editor that wires APIs, devices and services together, with an admin login generated at install, encrypted credentials and native TLS. Hardened by QuenchWorks: CVE-gated, nonroot, cosign-signed and pinned by digest."
