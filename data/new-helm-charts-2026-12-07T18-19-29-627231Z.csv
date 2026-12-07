@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-07T17:23:58Z,workload-generic,paxtecnologia,0.2.0,Generic workload (Deployment or CronJob) with one pod definition; replaces ms-generic and cron-job
+2026-12-07T17:35:22Z,unifi-operator,unifi-operator,0.1.0,Manage UniFi Network configuration as Kubernetes custom resources
+2026-12-07T18:04:08Z,koillection,quench-koillection,1.0.0,"Koillection: a collection manager for books, records, figures or anything else you collect, with custom fields, tags, wishlists and statistics, on a bundled PostgreSQL (or your own PostgreSQL or MySQL), with the admin created at install. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed an…"
