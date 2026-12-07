@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 18:19 UTC
+## Latest list — 2026-12-07 20:18 UTC
 
-New charts added between 2026-12-07 17:19 UTC and 2026-12-07 18:19 UTC.
+New charts added between 2026-12-07 18:19 UTC and 2026-12-07 20:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-07T18-19-29-627231Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-07T20-18-53-947784Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-07 17:23:58 | [workload-generic](https://artifacthub.io/packages/helm/paxtecnologia/workload-generic) | paxtecnologia | 0.2.0 | Generic workload (Deployment or CronJob) with one pod definition; replaces ms-g… |
-| 2026-12-07 17:35:22 | [unifi-operator](https://artifacthub.io/packages/helm/unifi-operator/unifi-operator) | unifi-operator | 0.1.0 | Manage UniFi Network configuration as Kubernetes custom resources |
-| 2026-12-07 18:04:08 | [koillection](https://artifacthub.io/packages/helm/quench-koillection/koillection) | quench-koillection | 1.0.0 | Koillection: a collection manager for books, records, figures or anything else… |
+| 2026-12-07 18:33:41 | [flarum](https://artifacthub.io/packages/helm/quench-flarum/flarum) | quench-flarum | 1.0.0 | Flarum: forum and community discussion software with tags, mentions, likes, mod… |
 
 ## Data source
 
