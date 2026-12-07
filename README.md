@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 15:19 UTC
+## Latest list — 2026-12-07 16:20 UTC
 
-New charts added between 2026-12-07 14:18 UTC and 2026-12-07 15:19 UTC.
+New charts added between 2026-12-07 15:19 UTC and 2026-12-07 16:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-07T15-19-11-39296Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-07T16-20-52-037262Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-07 14:33:24 | [node-red](https://artifacthub.io/packages/helm/quench-node-red/node-red) | quench-node-red | 1.0.0 | Node-RED: a low-code flow editor that wires APIs, devices and services together… |
+| 2026-12-07 15:33:21 | [dokuwiki](https://artifacthub.io/packages/helm/quench-dokuwiki/dokuwiki) | quench-dokuwiki | 1.0.0 | DokuWiki: a wiki that keeps pages as plain text files, no database, with the fi… |
+| 2026-12-07 16:04:58 | [davis](https://artifacthub.io/packages/helm/quench-davis/davis) | quench-davis | 1.0.0 | Davis: a CalDAV and CardDAV server on sabre/dav with a web admin for users, cal… |
 
 ## Data source
 

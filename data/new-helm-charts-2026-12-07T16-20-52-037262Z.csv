@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-07T15:33:21Z,dokuwiki,quench-dokuwiki,1.0.0,"DokuWiki: a wiki that keeps pages as plain text files, no database, with the first admin created at install and the wiki on a volume. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."
+2026-12-07T16:04:58Z,davis,quench-davis,1.0.0,"Davis: a CalDAV and CardDAV server on sabre/dav with a web admin for users, calendars and address books, on SQLite by default or an external MySQL, MariaDB or PostgreSQL. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."
