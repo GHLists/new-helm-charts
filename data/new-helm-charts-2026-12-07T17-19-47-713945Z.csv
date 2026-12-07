@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-07T17:04:21Z,heimdall,quench-heimdall,1.0.0,"Heimdall: an application dashboard, a start page of links and live tiles for the services you run, with APP_KEY and the admin password generated at install and SQLite on a volume. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."
