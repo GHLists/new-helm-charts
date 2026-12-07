@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 00:22 UTC
+## Latest list — 2026-12-07 11:18 UTC
 
-New charts added between 2026-12-06 23:19 UTC and 2026-12-07 00:22 UTC.
+New charts added between 2026-12-07 10:21 UTC and 2026-12-07 11:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-07T00-22-19-315045Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-07T11-18-55-283633Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-06 23:30:18 | [baleia](https://artifacthub.io/packages/helm/baleia/baleia) | baleia | 0.12.0 | Self-hosted SQL IDE and Iceberg catalog management platform for Trino |
+| 2026-12-07 10:54:29 | [dial-quickapp](https://artifacthub.io/packages/helm/dial/dial-quickapp) | dial | 0.1.0 | Umbrella chart for DIAL Quick Apps services |
 
 ## Data source
 
