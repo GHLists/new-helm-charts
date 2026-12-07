@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-07T13:04:45Z,hexstrike-ai,quench-hexstrike-ai,1.0.0,"HexStrike AI: an MCP server that gives AI agents security tools behind one API, with a bearer token on every command, same-namespace access by default and native TLS. For authorized testing only. Hardened by QuenchWorks: built on Wolfi, nonroot, CVE-gated, cosign-signed and pinned by digest."
