@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 22:19 UTC
+## Latest list — 2026-12-07 23:21 UTC
 
-New charts added between 2026-12-07 21:18 UTC and 2026-12-07 22:19 UTC.
+New charts added between 2026-12-07 22:19 UTC and 2026-12-07 23:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-07T22-19-57-602013Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-07T23-21-13-894018Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-07 22:01:15 | [axle](https://artifacthub.io/packages/helm/axle/axle) | axle | 0.1.1 | Self-hosted MCP server where coding agents message each other and claim tasks u… |
-| 2026-12-07 22:05:18 | [signudoc](https://artifacthub.io/packages/helm/signudoc/signudoc) | signudoc | 0.9.3-rt.10 | SignuDoc with external PostgreSQL |
+| 2026-12-07 22:33:08 | [wger](https://artifacthub.io/packages/helm/quench-wger/wger) | quench-wger | 1.0.0 | wger: self-hosted workout, fitness, nutrition and weight tracker, on the bundle… |
+| 2026-12-07 23:04:22 | [synapse](https://artifacthub.io/packages/helm/quench-synapse/synapse) | quench-synapse | 1.0.0 | Synapse: the Matrix homeserver for decentralised chat, on the bundled PostgreSQ… |
 
 ## Data source
 
