@@ -1,0 +1,8 @@
+created_at,chart,repository,version,description
+2026-12-07T13:33:55Z,rreading-glasses-proxy,rreading-glasses-proxy,0.1.1,Reverse proxy for rreading-glasses metadata servers with a public-instance fallback and optional caching.
+2026-12-07T13:42:19Z,emuplane,emuplane,0.14.0,"Emuplane - the console, control API and gateway in front of MiniStack"
+2026-12-07T13:42:19Z,emuplane-bootstrap,emuplane,0.14.0,The first-setup Job that creates Emuplane's own tables
+2026-12-07T13:42:19Z,emuplane-gateway,emuplane,0.14.0,The Emuplane gateway that fronts MiniStack
+2026-12-07T13:42:19Z,emuplane-web,emuplane,0.14.0,The Emuplane console
+2026-12-07T13:42:19Z,ministack,emuplane,0.14.0,"MiniStack, the local AWS emulator Emuplane fronts"
+2026-12-07T14:04:34Z,tracee,quench-tracee,1.0.0,"Tracee eBPF runtime security: an agent on every node that traces syscalls and kernel events and runs behavioral signatures over them, enriched with container names. Hardened by QuenchWorks, image built from source, CVE-gated, cosign-signed and pinned by digest."

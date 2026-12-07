@@ -14,15 +14,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 13:21 UTC
+## Latest list — 2026-12-07 14:18 UTC
 
-New charts added between 2026-12-07 12:19 UTC and 2026-12-07 13:21 UTC.
+New charts added between 2026-12-07 13:21 UTC and 2026-12-07 14:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-07T13-21-43-523832Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-07T14-18-52-261443Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-07 13:04:45 | [hexstrike-ai](https://artifacthub.io/packages/helm/quench-hexstrike-ai/hexstrike-ai) | quench-hexstrike-ai | 1.0.0 | HexStrike AI: an MCP server that gives AI agents security tools behind one API,… |
+| 2026-12-07 13:33:55 | [rreading-glasses-proxy](https://artifacthub.io/packages/helm/rreading-glasses-proxy/rreading-glasses-proxy) | rreading-glasses-proxy | 0.1.1 | Reverse proxy for rreading-glasses metadata servers with a public-instance fall… |
+| 2026-12-07 13:42:19 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
+| 2026-12-07 13:42:19 | [emuplane-bootstrap](https://artifacthub.io/packages/helm/emuplane/emuplane-bootstrap) | emuplane | 0.14.0 | The first-setup Job that creates Emuplane's own tables |
+| 2026-12-07 13:42:19 | [emuplane-gateway](https://artifacthub.io/packages/helm/emuplane/emuplane-gateway) | emuplane | 0.14.0 | The Emuplane gateway that fronts MiniStack |
+| 2026-12-07 13:42:19 | [emuplane-web](https://artifacthub.io/packages/helm/emuplane/emuplane-web) | emuplane | 0.14.0 | The Emuplane console |
+| 2026-12-07 13:42:19 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
+| 2026-12-07 14:04:34 | [tracee](https://artifacthub.io/packages/helm/quench-tracee/tracee) | quench-tracee | 1.0.0 | Tracee eBPF runtime security: an agent on every node that traces syscalls and k… |
 
 ## Data source
 
