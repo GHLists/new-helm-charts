@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 09:22 UTC
+## Latest list — 2026-12-08 10:21 UTC
 
-New charts added between 2026-12-08 08:21 UTC and 2026-12-08 09:22 UTC.
+New charts added between 2026-12-08 09:22 UTC and 2026-12-08 10:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T09-22-26-346427Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T10-21-48-044215Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 08:33:00 | [fleetbase](https://artifacthub.io/packages/helm/quench-fleetbase/fleetbase) | quench-fleetbase | 1.0.0 | Fleetbase: open-source logistics and supply-chain platform (orders, fleets, dri… |
+| 2026-12-08 09:26:01 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 
