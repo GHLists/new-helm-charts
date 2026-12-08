@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-08T08:33:00Z,fleetbase,quench-fleetbase,1.0.0,"Fleetbase: open-source logistics and supply-chain platform (orders, fleets, drivers, routing, storefronts). Hardened by QuenchWorks: API, console and socket server built from source, nonroot, CVE-gated, cosign-signed and pinned by digest. Bundles MySQL and Valkey, or uses external ones."
