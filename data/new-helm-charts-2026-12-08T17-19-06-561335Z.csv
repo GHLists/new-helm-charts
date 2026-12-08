@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-08T16:22:44Z,emuplane,emuplane,0.14.0,"Emuplane - the console, control API and gateway in front of MiniStack"
+2026-12-08T16:22:44Z,ministack,emuplane,0.14.0,"MiniStack, the local AWS emulator Emuplane fronts"
+2026-12-08T16:48:55Z,iam-data-access,gitlab,1.172.0,Helm chart for iam-data-access.
+2026-12-08T17:05:43Z,scanvento,scanvento,0.0.27,"Scanvento – Unified Asset Hub: on-premises IT asset management, discovery, CMDB, vulnerability and compliance platform"

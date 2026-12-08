@@ -14,15 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 16:21 UTC
+## Latest list — 2026-12-08 17:19 UTC
 
-New charts added between 2026-12-08 15:19 UTC and 2026-12-08 16:21 UTC.
+New charts added between 2026-12-08 16:21 UTC and 2026-12-08 17:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T16-21-06-678094Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T17-19-06-561335Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 16:03:29 | [hello-world](https://artifacthub.io/packages/helm/navtestwebhooks/hello-world) | navtestwebhooks | 0.1.0 | A Helm chart for Kubernetes |
+| 2026-12-08 16:22:44 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
+| 2026-12-08 16:22:44 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
+| 2026-12-08 16:48:55 | [iam-data-access](https://artifacthub.io/packages/helm/gitlab/iam-data-access) | gitlab | 1.172.0 | Helm chart for iam-data-access. |
+| 2026-12-08 17:05:43 | [scanvento](https://artifacthub.io/packages/helm/scanvento/scanvento) | scanvento | 0.0.27 | Scanvento – Unified Asset Hub: on-premises IT asset management, discovery, CMDB… |
 
 ## Data source
 
