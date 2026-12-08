@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 13:21 UTC
+## Latest list — 2026-12-08 14:19 UTC
 
-New charts added between 2026-12-08 12:22 UTC and 2026-12-08 13:21 UTC.
+New charts added between 2026-12-08 13:21 UTC and 2026-12-08 14:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T13-21-30-935049Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T14-19-22-062451Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 12:33:31 | [arcane](https://artifacthub.io/packages/helm/quench-arcane/arcane) | quench-arcane | 1.0.0 | Arcane: web UI for Docker hosts (containers, compose projects, images, volumes,… |
+| 2026-12-08 14:04:20 | [glitchtip](https://artifacthub.io/packages/helm/quench-glitchtip/glitchtip) | quench-glitchtip | 1.0.0 | GlitchTip: error tracking that accepts the Sentry SDKs (errors, performance, up… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-08T14:04:20Z,glitchtip,quench-glitchtip,1.0.0,"GlitchTip: error tracking that accepts the Sentry SDKs (errors, performance, uptime checks, logs), on the bundled PostgreSQL and Valkey. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
