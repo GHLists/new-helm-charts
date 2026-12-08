@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-08T03:04:09Z,portainer,quench-portainer,1.0.0,"Portainer CE: web UI and API for managing Docker, Swarm and Kubernetes environments. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."

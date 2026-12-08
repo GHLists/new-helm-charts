@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 02:21 UTC
+## Latest list — 2026-12-08 03:20 UTC
 
-New charts added between 2026-12-08 01:18 UTC and 2026-12-08 02:21 UTC.
+New charts added between 2026-12-08 02:21 UTC and 2026-12-08 03:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T02-21-48-461607Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T03-20-03-670542Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 02:04:11 | [homarr](https://artifacthub.io/packages/helm/quench-homarr/homarr) | quench-homarr | 1.0.0 | Homarr: a dashboard for the services you run, with boards, widgets, integration… |
+| 2026-12-08 03:04:09 | [portainer](https://artifacthub.io/packages/helm/quench-portainer/portainer) | quench-portainer | 1.0.0 | Portainer CE: web UI and API for managing Docker, Swarm and Kubernetes environm… |
 
 ## Data source
 
