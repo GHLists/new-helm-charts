@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-08T12:33:31Z,arcane,quench-arcane,1.0.0,"Arcane: web UI for Docker hosts (containers, compose projects, images, volumes, networks), managing a Podman Docker API sidecar or your own Docker host. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
