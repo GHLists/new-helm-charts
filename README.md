@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 00:21 UTC
+## Latest list — 2026-12-08 02:21 UTC
 
-New charts added between 2026-12-07 23:21 UTC and 2026-12-08 00:21 UTC.
+New charts added between 2026-12-08 01:18 UTC and 2026-12-08 02:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T00-21-27-245747Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T02-21-48-461607Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-07 23:26:12 | [leidex](https://artifacthub.io/packages/helm/trisacrypto/leidex) | trisacrypto | 1.0.0 | Provides an MCP server interface to the GLEIF database for counterparty resolut… |
+| 2026-12-08 02:04:11 | [homarr](https://artifacthub.io/packages/helm/quench-homarr/homarr) | quench-homarr | 1.0.0 | Homarr: a dashboard for the services you run, with boards, widgets, integration… |
 
 ## Data source
 
