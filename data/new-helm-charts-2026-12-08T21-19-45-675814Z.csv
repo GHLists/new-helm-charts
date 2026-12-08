@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-08T20:35:23Z,kamaji-crds,clastix,0.0.0+latest,Kamaji is the Hosted Control Plane Manager for Kubernetes.
+2026-12-08T21:04:18Z,dockge,quench-dockge,1.0.0,"Dockge: a web UI to manage docker compose stacks: write compose files, start, stop, update and follow logs. Drives the node Docker socket or a remote daemon. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."

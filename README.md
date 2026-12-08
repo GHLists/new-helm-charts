@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 20:20 UTC
+## Latest list — 2026-12-08 21:19 UTC
 
-New charts added between 2026-12-08 19:22 UTC and 2026-12-08 20:20 UTC.
+New charts added between 2026-12-08 20:20 UTC and 2026-12-08 21:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T20-20-59-290878Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T21-19-45-675814Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 19:33:49 | [ryot](https://artifacthub.io/packages/helm/quench-ryot/ryot) | quench-ryot | 1.0.0 | Ryot: tracks books, films, shows, games, podcasts, music and workouts in one pl… |
+| 2026-12-08 20:35:23 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-08 21:04:18 | [dockge](https://artifacthub.io/packages/helm/quench-dockge/dockge) | quench-dockge | 1.0.0 | Dockge: a web UI to manage docker compose stacks: write compose files, start, s… |
 
 ## Data source
 
