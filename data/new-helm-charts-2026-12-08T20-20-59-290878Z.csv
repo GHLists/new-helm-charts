@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-08T19:33:49Z,ryot,quench-ryot,1.0.0,"Ryot: tracks books, films, shows, games, podcasts, music and workouts in one place, on the bundled PostgreSQL. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
