@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-08T18:04:16Z,enclosed,quench-enclosed,1.0.0,"Enclosed: end-to-end encrypted notes with expiry, passwords and burn-after-reading; the server only stores ciphertext. Notes on a volume, the token secret generated at install, optional sign-in for creating notes. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pin…"
