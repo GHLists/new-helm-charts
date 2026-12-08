@@ -14,15 +14,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 14:19 UTC
+## Latest list — 2026-12-08 15:19 UTC
 
-New charts added between 2026-12-08 13:21 UTC and 2026-12-08 14:19 UTC.
+New charts added between 2026-12-08 14:19 UTC and 2026-12-08 15:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T14-19-22-062451Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T15-19-52-908659Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 14:04:20 | [glitchtip](https://artifacthub.io/packages/helm/quench-glitchtip/glitchtip) | quench-glitchtip | 1.0.0 | GlitchTip: error tracking that accepts the Sentry SDKs (errors, performance, up… |
+| 2026-12-08 14:35:36 | [lago-data-agent](https://artifacthub.io/packages/helm/lago/lago-data-agent) | lago | 0.5.7 | A Helm chart for Kubernetes |
+| 2026-12-08 14:47:53 | [semantic-router](https://artifacthub.io/packages/helm/danchev/semantic-router) | danchev | 0.0.1 | A Helm chart for deploying Semantic Router - an intelligent routing system for… |
+| 2026-12-08 14:56:46 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
+| 2026-12-08 14:56:46 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
+| 2026-12-08 15:04:20 | [komodo](https://artifacthub.io/packages/helm/quench-komodo/komodo) | quench-komodo | 1.0.0 | Komodo Core: build and deploy software across many Docker hosts (stacks, deploy… |
 
 ## Data source
 

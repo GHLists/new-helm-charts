@@ -1,0 +1,6 @@
+created_at,chart,repository,version,description
+2026-12-08T14:35:36Z,lago-data-agent,lago,0.5.7,A Helm chart for Kubernetes
+2026-12-08T14:47:53Z,semantic-router,danchev,0.0.1,A Helm chart for deploying Semantic Router - an intelligent routing system for LLM applications
+2026-12-08T14:56:46Z,emuplane,emuplane,0.14.0,"Emuplane - the console, control API and gateway in front of MiniStack"
+2026-12-08T14:56:46Z,ministack,emuplane,0.14.0,"MiniStack, the local AWS emulator Emuplane fronts"
+2026-12-08T15:04:20Z,komodo,quench-komodo,1.0.0,"Komodo Core: build and deploy software across many Docker hosts (stacks, deployments, builds, procedures, Git syncs), on a bundled MongoDB or your own. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."
