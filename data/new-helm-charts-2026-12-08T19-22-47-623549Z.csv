@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-08T18:33:22Z,lubelogger,quench-lubelogger,1.0.0,"LubeLogger: vehicle maintenance, fuel, tax and reminder records for a household, with attachments and an API. Data on a volume (LiteDB) or an external PostgreSQL. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."
+2026-12-08T19:04:54Z,smtp4dev,quench-smtp4dev,1.0.0,"smtp4dev: a fake SMTP server for development and testing that captures every message, with a web UI, an API, IMAP and POP3 to read the mail back. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."

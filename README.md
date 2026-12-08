@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 18:21 UTC
+## Latest list — 2026-12-08 19:22 UTC
 
-New charts added between 2026-12-08 17:19 UTC and 2026-12-08 18:21 UTC.
+New charts added between 2026-12-08 18:21 UTC and 2026-12-08 19:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T18-21-08-053271Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T19-22-47-623549Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 18:04:16 | [enclosed](https://artifacthub.io/packages/helm/quench-enclosed/enclosed) | quench-enclosed | 1.0.0 | Enclosed: end-to-end encrypted notes with expiry, passwords and burn-after-read… |
+| 2026-12-08 18:33:22 | [lubelogger](https://artifacthub.io/packages/helm/quench-lubelogger/lubelogger) | quench-lubelogger | 1.0.0 | LubeLogger: vehicle maintenance, fuel, tax and reminder records for a household… |
+| 2026-12-08 19:04:54 | [smtp4dev](https://artifacthub.io/packages/helm/quench-smtp4dev/smtp4dev) | quench-smtp4dev | 1.0.0 | smtp4dev: a fake SMTP server for development and testing that captures every me… |
 
 ## Data source
 
