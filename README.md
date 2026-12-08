@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 23:21 UTC
+## Latest list — 2026-12-08 00:21 UTC
 
-New charts added between 2026-12-07 22:19 UTC and 2026-12-07 23:21 UTC.
+New charts added between 2026-12-07 23:21 UTC and 2026-12-08 00:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-07T23-21-13-894018Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T00-21-27-245747Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-07 22:33:08 | [wger](https://artifacthub.io/packages/helm/quench-wger/wger) | quench-wger | 1.0.0 | wger: self-hosted workout, fitness, nutrition and weight tracker, on the bundle… |
-| 2026-12-07 23:04:22 | [synapse](https://artifacthub.io/packages/helm/quench-synapse/synapse) | quench-synapse | 1.0.0 | Synapse: the Matrix homeserver for decentralised chat, on the bundled PostgreSQ… |
+| 2026-12-07 23:26:12 | [leidex](https://artifacthub.io/packages/helm/trisacrypto/leidex) | trisacrypto | 1.0.0 | Provides an MCP server interface to the GLEIF database for counterparty resolut… |
 
 ## Data source
 
