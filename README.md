@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 22:19 UTC
+## Latest list — 2026-12-08 23:21 UTC
 
-New charts added between 2026-12-08 21:19 UTC and 2026-12-08 22:19 UTC.
+New charts added between 2026-12-08 22:19 UTC and 2026-12-08 23:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T22-19-19-268203Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T23-21-59-205525Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 21:30:55 | [app](https://artifacthub.io/packages/helm/devopscoop/app) | devopscoop | 0.8.0 | A generic, reusable application chart for Kubernetes — extends the default helm… |
-| 2026-12-08 21:33:38 | [spoolman](https://artifacthub.io/packages/helm/quench-spoolman/spoolman) | quench-spoolman | 1.0.0 | Spoolman: keeps track of 3D-printer filament spools, filaments and vendors, wit… |
+| 2026-12-08 22:29:24 | [laravel-go-app](https://artifacthub.io/packages/helm/oli-the-dev/laravel-go-app) | oli-the-dev | 0.1.0 | A Helm chart for running Laravel for Go applications (one binary for web, migra… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-08T22:29:24Z,laravel-go-app,oli-the-dev,0.1.0,"A Helm chart for running Laravel for Go applications (one binary for web, migrations, scheduler, and queue)"
