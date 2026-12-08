@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-08T21:30:55Z,app,devopscoop,0.8.0,"A generic, reusable application chart for Kubernetes — extends the default helm create with StatefulSet, Gateway API, multiple env injection patterns, and more."
+2026-12-08T21:33:38Z,spoolman,quench-spoolman,1.0.0,"Spoolman: keeps track of 3D-printer filament spools, filaments and vendors, with a web UI and a REST and websocket API for Moonraker, OctoPrint and Home Assistant, on SQLite, PostgreSQL, MySQL or CockroachDB. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned b…"
