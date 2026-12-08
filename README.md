@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 03:20 UTC
+## Latest list — 2026-12-08 06:19 UTC
 
-New charts added between 2026-12-08 02:21 UTC and 2026-12-08 03:20 UTC.
+New charts added between 2026-12-08 05:18 UTC and 2026-12-08 06:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T03-20-03-670542Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T06-19-54-62824Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 03:04:09 | [portainer](https://artifacthub.io/packages/helm/quench-portainer/portainer) | quench-portainer | 1.0.0 | Portainer CE: web UI and API for managing Docker, Swarm and Kubernetes environm… |
+| 2026-12-08 05:32:46 | [appsmith](https://artifacthub.io/packages/helm/quench-appsmith/appsmith) | quench-appsmith | 1.0.0 | Appsmith CE: low-code builder for internal tools over databases and APIs. Harde… |
+| 2026-12-08 05:33:14 | [skyportalai-agent](https://artifacthub.io/packages/helm/skyportalai-agent/skyportalai-agent) | skyportalai-agent | 0.6.0 | SkyPortal observability agent. Ships Weights & Biases and MLflow run metadata t… |
 
 ## Data source
 
