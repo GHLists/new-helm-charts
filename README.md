@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 10:21 UTC
+## Latest list — 2026-12-08 12:22 UTC
 
-New charts added between 2026-12-08 09:22 UTC and 2026-12-08 10:21 UTC.
+New charts added between 2026-12-08 11:20 UTC and 2026-12-08 12:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T10-21-48-044215Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-08T12-22-20-362865Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 09:26:01 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-08 12:05:47 | [wiki-hub](https://artifacthub.io/packages/helm/wiki-hub/wiki-hub) | wiki-hub | 0.1.0 | Self-hosted internal documentation platform (Confluence/Notion alternative) wit… |
 
 ## Data source
 
