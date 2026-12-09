@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 04:19 UTC
+## Latest list — 2026-12-09 07:22 UTC
 
-New charts added between 2026-12-09 03:20 UTC and 2026-12-09 04:19 UTC.
+New charts added between 2026-12-09 06:20 UTC and 2026-12-09 07:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-09T04-19-45-638631Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-09T07-22-11-654116Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-09 03:33:16 | [sftpgo](https://artifacthub.io/packages/helm/quench-sftpgo/sftpgo) | quench-sftpgo | 0.0.1 | SFTPGo: an SFTP, FTP/S, HTTP/S and WebDAV server with a web admin and web clien… |
+| 2026-12-09 07:04:16 | [hortusfox](https://artifacthub.io/packages/helm/quench-hortusfox/hortusfox) | quench-hortusfox | 1.0.0 | HortusFox: a self-hosted plant care manager (plants, locations, care tasks, cal… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-09T07:04:16Z,hortusfox,quench-hortusfox,1.0.0,"HortusFox: a self-hosted plant care manager (plants, locations, care tasks, calendar, inventory, photos), with the admin generated at install and a bundled MariaDB. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."
