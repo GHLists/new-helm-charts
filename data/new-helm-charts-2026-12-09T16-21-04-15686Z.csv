@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-09T15:30:37Z,capi-console,capi-console,0.1.0-beta.2,"Web console for Cluster API: every management cluster and its workload clusters in one place (health, creation, scaling, upgrades, etcd, backups, kubectl, troubleshooting, alerts, audit)."
+2026-12-09T15:39:40Z,cosmotech-babylon-api,cosmotech-api,0.1.0,Cosmo Tech Babylon API
