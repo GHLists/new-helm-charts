@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 23:21 UTC
+## Latest list — 2026-12-09 04:19 UTC
 
-New charts added between 2026-12-08 22:19 UTC and 2026-12-08 23:21 UTC.
+New charts added between 2026-12-09 03:20 UTC and 2026-12-09 04:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-08T23-21-59-205525Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-09T04-19-45-638631Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-08 22:29:24 | [laravel-go-app](https://artifacthub.io/packages/helm/oli-the-dev/laravel-go-app) | oli-the-dev | 0.1.0 | A Helm chart for running Laravel for Go applications (one binary for web, migra… |
+| 2026-12-09 03:33:16 | [sftpgo](https://artifacthub.io/packages/helm/quench-sftpgo/sftpgo) | quench-sftpgo | 0.0.1 | SFTPGo: an SFTP, FTP/S, HTTP/S and WebDAV server with a web admin and web clien… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-09T03:33:16Z,sftpgo,quench-sftpgo,0.0.1,"SFTPGo: an SFTP, FTP/S, HTTP/S and WebDAV server with a web admin and web client, virtual users and local or cloud storage, with the admin generated at install. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."
