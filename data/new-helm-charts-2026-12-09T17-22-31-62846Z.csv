@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-09T16:48:15Z,emuplane,emuplane,0.14.0,"Emuplane - the console, control API and gateway in front of MiniStack"
+2026-12-09T16:48:15Z,ministack,emuplane,0.14.0,"MiniStack, the local AWS emulator Emuplane fronts"
+2026-12-09T17:01:55Z,clusterdeck,clusterdeck,0.1.0-beta.3,"Web console for Cluster API: every management cluster and its workload clusters in one place (health, creation, scaling, upgrades, etcd, backups, kubectl, troubleshooting, alerts, audit)."
