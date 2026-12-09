@@ -14,15 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 11:21 UTC
+## Latest list — 2026-12-09 12:20 UTC
 
-New charts added between 2026-12-09 10:22 UTC and 2026-12-09 11:21 UTC.
+New charts added between 2026-12-09 11:21 UTC and 2026-12-09 12:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-09T11-21-46-835078Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-09T12-20-42-977377Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-09 10:49:13 | [research-tools](https://artifacthub.io/packages/helm/wikimedia/research-tools) | wikimedia | 0.0.1 | Read API and web tools of the Research team (articles, traffic patterns), on th… |
+| 2026-12-09 11:37:44 | [radar-graylog](https://artifacthub.io/packages/helm/radar-base/radar-graylog) | radar-base | 0.1.0 | A Graylog Helm chart for RADAR-base. Graylog is the centralized log management… |
+| 2026-12-09 11:37:45 | [radar-minio](https://artifacthub.io/packages/helm/radar-base/radar-minio) | radar-base | 0.1.0 | A MinIO(R) Helm chart for RADAR-base. MinIO is an object storage server, compat… |
+| 2026-12-09 11:48:15 | [jupyter-imagepuller](https://artifacthub.io/packages/helm/jupyter-jsc/jupyter-imagepuller) | jupyter-jsc | 1.0.0 | A Helm chart for Kubernetes |
+| 2026-12-09 12:04:46 | [yamtrack](https://artifacthub.io/packages/helm/quench-yamtrack/yamtrack) | quench-yamtrack | 1.0.0 | Yamtrack: track the movies, shows, anime, manga, games and books you watch and… |
 
 ## Data source
 

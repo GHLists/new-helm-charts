@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-09T11:37:44Z,radar-graylog,radar-base,0.1.0,"A Graylog Helm chart for RADAR-base. Graylog is the centralized log management solution built to open standards for capturing, storing, and enabling real-time analysis of terabytes of machine data."
+2026-12-09T11:37:45Z,radar-minio,radar-base,0.1.0,"A MinIO(R) Helm chart for RADAR-base. MinIO is an object storage server, compatible with Amazon S3 cloud storage service, mainly used for storing unstructured data (such as photos, videos, log files, etc.)."
+2026-12-09T11:48:15Z,jupyter-imagepuller,jupyter-jsc,1.0.0,A Helm chart for Kubernetes
+2026-12-09T12:04:46Z,yamtrack,quench-yamtrack,1.0.0,"Yamtrack: track the movies, shows, anime, manga, games and books you watch and read, on the bundled PostgreSQL and Valkey. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
