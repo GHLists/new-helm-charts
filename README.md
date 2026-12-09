@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 19:19 UTC
+## Latest list — 2026-12-09 20:21 UTC
 
-New charts added between 2026-12-09 18:21 UTC and 2026-12-09 19:19 UTC.
+New charts added between 2026-12-09 19:19 UTC and 2026-12-09 20:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-09T19-19-25-746901Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-09T20-21-11-438963Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-09 18:34:15 | [tududi](https://artifacthub.io/packages/helm/quench-tududi/tududi) | quench-tududi | 1.0.2026120900 | tududi: tasks, projects, areas and notes with recurring tasks and a Telegram bo… |
+| 2026-12-09 19:32:04 | [omni-connect](https://artifacthub.io/packages/helm/castai/omni-connect) | castai | 0.0.1-rc.1 | A Helm chart for OMNI connect |
 
 ## Data source
 
