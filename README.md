@@ -14,15 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 14:19 UTC
+## Latest list — 2026-12-09 15:18 UTC
 
-New charts added between 2026-12-09 13:18 UTC and 2026-12-09 14:19 UTC.
+New charts added between 2026-12-09 14:19 UTC and 2026-12-09 15:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-09T14-19-18-908281Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-09T15-18-50-249397Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-09 14:07:12 | [truenas-operator](https://artifacthub.io/packages/helm/truenas-operator/truenas-operator) | truenas-operator | 0.1.0 | Manage TrueNAS configuration as Kubernetes custom resources |
+| 2026-12-09 14:34:50 | [suppline](https://artifacthub.io/packages/helm/suppline/suppline) | suppline | 0.6.1 | Self-hosted gate for the third-party images your clusters run — mirror, rescan… |
+| 2026-12-09 14:37:12 | [jupyter-imagepuller](https://artifacthub.io/packages/helm/jupyter-jsc/jupyter-imagepuller) | jupyter-jsc | 1.0.0 | A Helm chart for Kubernetes |
+| 2026-12-09 14:39:40 | [langbot](https://artifacthub.io/packages/helm/cacotopia/langbot) | cacotopia | 0.1.0 | LangBot AI chatbot and agent platform on Kubernetes |
+| 2026-12-09 14:44:44 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 

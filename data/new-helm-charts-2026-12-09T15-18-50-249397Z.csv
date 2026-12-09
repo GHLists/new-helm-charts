@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-09T14:34:50Z,suppline,suppline,0.6.1,"Self-hosted gate for the third-party images your clusters run — mirror, rescan with Trivy, block known-exploited (CISA KEV) CVEs and malicious packages, enforce signed verdicts with Kyverno"
+2026-12-09T14:37:12Z,jupyter-imagepuller,jupyter-jsc,1.0.0,A Helm chart for Kubernetes
+2026-12-09T14:39:40Z,langbot,cacotopia,0.1.0,LangBot AI chatbot and agent platform on Kubernetes
+2026-12-09T14:44:44Z,kamaji-crds,clastix,0.0.0+latest,Kamaji is the Hosted Control Plane Manager for Kubernetes.
