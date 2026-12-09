@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-09T18:34:15Z,tududi,quench-tududi,1.0.2026120900,"tududi: tasks, projects, areas and notes with recurring tasks and a Telegram bot, on the bundled PostgreSQL. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."

@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 18:21 UTC
+## Latest list — 2026-12-09 19:19 UTC
 
-New charts added between 2026-12-09 17:22 UTC and 2026-12-09 18:21 UTC.
+New charts added between 2026-12-09 18:21 UTC and 2026-12-09 19:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-09T18-21-46-475197Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-09T19-19-25-746901Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-09 17:47:02 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
-| 2026-12-09 17:47:02 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
+| 2026-12-09 18:34:15 | [tududi](https://artifacthub.io/packages/helm/quench-tududi/tududi) | quench-tududi | 1.0.2026120900 | tududi: tasks, projects, areas and notes with recurring tasks and a Telegram bo… |
 
 ## Data source
 
