@@ -14,17 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 17:22 UTC
+## Latest list — 2026-12-09 18:21 UTC
 
-New charts added between 2026-12-09 16:21 UTC and 2026-12-09 17:22 UTC.
+New charts added between 2026-12-09 17:22 UTC and 2026-12-09 18:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-09T17-22-31-62846Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-09T18-21-46-475197Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-09 16:48:15 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
-| 2026-12-09 16:48:15 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
-| 2026-12-09 17:01:55 | [clusterdeck](https://artifacthub.io/packages/helm/clusterdeck/clusterdeck) | clusterdeck | 0.1.0-beta.3 | Web console for Cluster API: every management cluster and its workload clusters… |
+| 2026-12-09 17:47:02 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
+| 2026-12-09 17:47:02 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
 
 ## Data source
 
