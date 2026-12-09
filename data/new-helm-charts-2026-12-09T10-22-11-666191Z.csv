@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-09T09:33:23Z,jotty,quench-jotty,1.0.0,"Jotty: self-hosted checklists, Kanban boards and Markdown notes stored as plain files, with sharing, an API and optional OIDC sign-in. Hardened by QuenchWorks: nonroot, read-only root, CVE-gated, cosign-signed and pinned by digest."
