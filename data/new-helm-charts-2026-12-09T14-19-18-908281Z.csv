@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-09T14:07:12Z,truenas-operator,truenas-operator,0.1.0,Manage TrueNAS configuration as Kubernetes custom resources
