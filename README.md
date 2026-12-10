@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 21:20 UTC
+## Latest list — 2026-12-10 22:19 UTC
 
-New charts added between 2026-12-10 20:21 UTC and 2026-12-10 21:20 UTC.
+New charts added between 2026-12-10 21:20 UTC and 2026-12-10 22:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T21-20-53-213662Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T22-19-35-911272Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 20:38:54 | [cluster-lasuite](https://artifacthub.io/packages/helm/startx/cluster-lasuite) | startx | 21.3.430 | Helm chart used to install the La Suite numerique operator (lsn-operator) and t… |
-| 2026-12-10 20:38:57 | [cluster-opensearch](https://artifacthub.io/packages/helm/startx/cluster-opensearch) | startx | 21.3.430 | Helm chart used to deploy the OpenSearch operator and the cluster prerequisites… |
+| 2026-12-10 21:28:42 | [kaiju](https://artifacthub.io/packages/helm/kaiju/kaiju) | kaiju | 0.3.1 | Distributed k6 load testing platform — plans as data, OpenAPI import, multi-age… |
 
 ## Data source
 
