@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 17:21 UTC
+## Latest list — 2026-12-10 21:20 UTC
 
-New charts added between 2026-12-10 16:22 UTC and 2026-12-10 17:21 UTC.
+New charts added between 2026-12-10 20:21 UTC and 2026-12-10 21:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T17-21-51-258152Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T21-20-53-213662Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 16:40:01 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
-| 2026-12-10 16:40:01 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
+| 2026-12-10 20:38:54 | [cluster-lasuite](https://artifacthub.io/packages/helm/startx/cluster-lasuite) | startx | 21.3.430 | Helm chart used to install the La Suite numerique operator (lsn-operator) and t… |
+| 2026-12-10 20:38:57 | [cluster-opensearch](https://artifacthub.io/packages/helm/startx/cluster-opensearch) | startx | 21.3.430 | Helm chart used to deploy the OpenSearch operator and the cluster prerequisites… |
 
 ## Data source
 
