@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 16:22 UTC
+## Latest list — 2026-12-10 17:21 UTC
 
-New charts added between 2026-12-10 15:21 UTC and 2026-12-10 16:22 UTC.
+New charts added between 2026-12-10 16:22 UTC and 2026-12-10 17:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T16-22-44-105402Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T17-21-51-258152Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 16:11:05 | [ruvox](https://artifacthub.io/packages/helm/ruvox/ruvox) | ruvox | 0.1.0-rc.2 | ruvox, the permission-aware knowledge layer for AI agents and employees |
-| 2026-12-10 16:14:31 | [workadventure-mas](https://artifacthub.io/packages/helm/work-adventure/workadventure-mas) | work-adventure | 0.1.0 | Matrix Authentication Service (MAS) for the WorkAdventure Synapse |
+| 2026-12-10 16:40:01 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
+| 2026-12-10 16:40:01 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
 
 ## Data source
 
