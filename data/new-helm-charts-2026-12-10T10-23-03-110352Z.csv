@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-10T09:33:28Z,karakeep,quench-karakeep,1.0.2026121000,"Karakeep: bookmark-everything app for links, notes and images, with full-text search, optional AI tagging and page archiving, on SQLite with the bundled Meilisearch. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-10T09:45:51Z,emuplane,emuplane,0.14.0,"Emuplane - the console, control API and gateway in front of MiniStack"
+2026-12-10T09:45:51Z,ministack,emuplane,0.14.0,"MiniStack, the local AWS emulator Emuplane fronts"
+2026-12-10T10:04:34Z,tautulli,quench-tautulli,1.0.2026121000,"Tautulli: monitoring, history, statistics and notifications for a Plex Media Server, on SQLite. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."

@@ -14,15 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 09:20 UTC
+## Latest list — 2026-12-10 10:23 UTC
 
-New charts added between 2026-12-10 08:20 UTC and 2026-12-10 09:20 UTC.
+New charts added between 2026-12-10 09:20 UTC and 2026-12-10 10:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T09-20-14-091594Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T10-23-03-110352Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 08:33:39 | [scrutiny](https://artifacthub.io/packages/helm/quench-scrutiny/scrutiny) | quench-scrutiny | 1.0.2026121000 | Scrutiny: hard-drive health dashboard on S.M.A.R.T. data, with a web UI and an… |
+| 2026-12-10 09:33:28 | [karakeep](https://artifacthub.io/packages/helm/quench-karakeep/karakeep) | quench-karakeep | 1.0.2026121000 | Karakeep: bookmark-everything app for links, notes and images, with full-text s… |
+| 2026-12-10 09:45:51 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
+| 2026-12-10 09:45:51 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
+| 2026-12-10 10:04:34 | [tautulli](https://artifacthub.io/packages/helm/quench-tautulli/tautulli) | quench-tautulli | 1.0.2026121000 | Tautulli: monitoring, history, statistics and notifications for a Plex Media Se… |
 
 ## Data source
 
