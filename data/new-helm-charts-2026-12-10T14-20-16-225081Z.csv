@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-10T13:36:40Z,cross-seed,quench-cross-seed,1.0.2026121000,"cross-seed: finds torrents on your indexers that match data you already seed and injects them into your torrent client. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-10T13:37:19Z,recyclarr,quench-recyclarr,1.0.2026121000,"Recyclarr: syncs TRaSH Guides quality profiles, custom formats and naming into Sonarr and Radarr on a schedule. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-10T13:37:27Z,transmission,quench-transmission,1.0.2026121000,"Transmission: BitTorrent client with a web UI and the RPC API Sonarr, Radarr and Prowlarr use as a download client. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-10T13:41:57Z,firecrawl,empathyco,0.1.0,"A Helm chart for self-hosted Firecrawl (API, workers, Playwright, Redis, RabbitMQ and the NuQ queue schema)"
