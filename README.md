@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 15:21 UTC
+## Latest list — 2026-12-10 16:22 UTC
 
-New charts added between 2026-12-10 14:20 UTC and 2026-12-10 15:21 UTC.
+New charts added between 2026-12-10 15:21 UTC and 2026-12-10 16:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T15-21-12-702335Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T16-22-44-105402Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 14:28:43 | [cleanuparr](https://artifacthub.io/packages/helm/quench-cleanuparr/cleanuparr) | quench-cleanuparr | 1.0.2026121000 | Cleanuparr: removes stalled, slow and malicious downloads from the Sonarr, Rada… |
+| 2026-12-10 16:11:05 | [ruvox](https://artifacthub.io/packages/helm/ruvox/ruvox) | ruvox | 0.1.0-rc.2 | ruvox, the permission-aware knowledge layer for AI agents and employees |
+| 2026-12-10 16:14:31 | [workadventure-mas](https://artifacthub.io/packages/helm/work-adventure/workadventure-mas) | work-adventure | 0.1.0 | Matrix Authentication Service (MAS) for the WorkAdventure Synapse |
 
 ## Data source
 
