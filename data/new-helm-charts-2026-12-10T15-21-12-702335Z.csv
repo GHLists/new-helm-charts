@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-10T14:28:43Z,cleanuparr,quench-cleanuparr,1.0.2026121000,"Cleanuparr: removes stalled, slow and malicious downloads from the Sonarr, Radarr, Lidarr and Readarr queues and cleans up the download client. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."

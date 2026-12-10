@@ -14,18 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 14:20 UTC
+## Latest list — 2026-12-10 15:21 UTC
 
-New charts added between 2026-12-10 13:19 UTC and 2026-12-10 14:20 UTC.
+New charts added between 2026-12-10 14:20 UTC and 2026-12-10 15:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T14-20-16-225081Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T15-21-12-702335Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 13:36:40 | [cross-seed](https://artifacthub.io/packages/helm/quench-cross-seed/cross-seed) | quench-cross-seed | 1.0.2026121000 | cross-seed: finds torrents on your indexers that match data you already seed an… |
-| 2026-12-10 13:37:19 | [recyclarr](https://artifacthub.io/packages/helm/quench-recyclarr/recyclarr) | quench-recyclarr | 1.0.2026121000 | Recyclarr: syncs TRaSH Guides quality profiles, custom formats and naming into… |
-| 2026-12-10 13:37:27 | [transmission](https://artifacthub.io/packages/helm/quench-transmission/transmission) | quench-transmission | 1.0.2026121000 | Transmission: BitTorrent client with a web UI and the RPC API Sonarr, Radarr an… |
-| 2026-12-10 13:41:57 | [firecrawl](https://artifacthub.io/packages/helm/empathyco/firecrawl) | empathyco | 0.1.0 | A Helm chart for self-hosted Firecrawl (API, workers, Playwright, Redis, Rabbit… |
+| 2026-12-10 14:28:43 | [cleanuparr](https://artifacthub.io/packages/helm/quench-cleanuparr/cleanuparr) | quench-cleanuparr | 1.0.2026121000 | Cleanuparr: removes stalled, slow and malicious downloads from the Sonarr, Rada… |
 
 ## Data source
 
