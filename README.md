@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 11:21 UTC
+## Latest list — 2026-12-10 12:21 UTC
 
-New charts added between 2026-12-10 10:23 UTC and 2026-12-10 11:21 UTC.
+New charts added between 2026-12-10 11:21 UTC and 2026-12-10 12:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T11-21-32-009775Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T12-21-27-346723Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 10:33:38 | [prowlarr](https://artifacthub.io/packages/helm/quench-prowlarr/prowlarr) | quench-prowlarr | 1.0.2026121000 | Prowlarr: indexer manager and proxy for Sonarr, Radarr and the other *arr apps,… |
-| 2026-12-10 11:05:10 | [jackett](https://artifacthub.io/packages/helm/quench-jackett/jackett) | quench-jackett | 1.0.2026121000 | Jackett: Torznab and TorrentPotato API proxy for Sonarr, Radarr, Lidarr and dow… |
+| 2026-12-10 12:04:53 | [autobrr](https://artifacthub.io/packages/helm/quench-autobrr/autobrr) | quench-autobrr | 1.0.2026121000 | autobrr: release automation from IRC announces and RSS feeds to download client… |
+| 2026-12-10 12:04:56 | [bazarr](https://artifacthub.io/packages/helm/quench-bazarr/bazarr) | quench-bazarr | 1.0.2026121000 | Bazarr: subtitle manager for Sonarr and Radarr libraries, on SQLite. Hardened b… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-10T12:04:53Z,autobrr,quench-autobrr,1.0.2026121000,"autobrr: release automation from IRC announces and RSS feeds to download clients and the *arr apps, on SQLite. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-10T12:04:56Z,bazarr,quench-bazarr,1.0.2026121000,"Bazarr: subtitle manager for Sonarr and Radarr libraries, on SQLite. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
