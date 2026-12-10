@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-10T08:33:39Z,scrutiny,quench-scrutiny,1.0.2026121000,"Scrutiny: hard-drive health dashboard on S.M.A.R.T. data, with a web UI and an API, on the bundled InfluxDB 2. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
