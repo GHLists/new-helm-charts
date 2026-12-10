@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-10T12:33:16Z,unpackerr,quench-unpackerr,1.0.2026121000,"Unpackerr: extracts completed downloads for Sonarr, Radarr, Lidarr and Readarr, or from watched folders. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."

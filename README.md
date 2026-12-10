@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 12:21 UTC
+## Latest list — 2026-12-10 13:19 UTC
 
-New charts added between 2026-12-10 11:21 UTC and 2026-12-10 12:21 UTC.
+New charts added between 2026-12-10 12:21 UTC and 2026-12-10 13:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T12-21-27-346723Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T13-19-37-30581Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 12:04:53 | [autobrr](https://artifacthub.io/packages/helm/quench-autobrr/autobrr) | quench-autobrr | 1.0.2026121000 | autobrr: release automation from IRC announces and RSS feeds to download client… |
-| 2026-12-10 12:04:56 | [bazarr](https://artifacthub.io/packages/helm/quench-bazarr/bazarr) | quench-bazarr | 1.0.2026121000 | Bazarr: subtitle manager for Sonarr and Radarr libraries, on SQLite. Hardened b… |
+| 2026-12-10 12:33:16 | [unpackerr](https://artifacthub.io/packages/helm/quench-unpackerr/unpackerr) | quench-unpackerr | 1.0.2026121000 | Unpackerr: extracts completed downloads for Sonarr, Radarr, Lidarr and Readarr,… |
 
 ## Data source
 
