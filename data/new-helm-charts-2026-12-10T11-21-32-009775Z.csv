@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-10T10:33:38Z,prowlarr,quench-prowlarr,1.0.2026121000,"Prowlarr: indexer manager and proxy for Sonarr, Radarr and the other *arr apps, on SQLite. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-10T11:05:10Z,jackett,quench-jackett,1.0.2026121000,"Jackett: Torznab and TorrentPotato API proxy for Sonarr, Radarr, Lidarr and download clients. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."

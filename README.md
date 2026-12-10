@@ -14,18 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 10:23 UTC
+## Latest list — 2026-12-10 11:21 UTC
 
-New charts added between 2026-12-10 09:20 UTC and 2026-12-10 10:23 UTC.
+New charts added between 2026-12-10 10:23 UTC and 2026-12-10 11:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T10-23-03-110352Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T11-21-32-009775Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 09:33:28 | [karakeep](https://artifacthub.io/packages/helm/quench-karakeep/karakeep) | quench-karakeep | 1.0.2026121000 | Karakeep: bookmark-everything app for links, notes and images, with full-text s… |
-| 2026-12-10 09:45:51 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
-| 2026-12-10 09:45:51 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
-| 2026-12-10 10:04:34 | [tautulli](https://artifacthub.io/packages/helm/quench-tautulli/tautulli) | quench-tautulli | 1.0.2026121000 | Tautulli: monitoring, history, statistics and notifications for a Plex Media Se… |
+| 2026-12-10 10:33:38 | [prowlarr](https://artifacthub.io/packages/helm/quench-prowlarr/prowlarr) | quench-prowlarr | 1.0.2026121000 | Prowlarr: indexer manager and proxy for Sonarr, Radarr and the other *arr apps,… |
+| 2026-12-10 11:05:10 | [jackett](https://artifacthub.io/packages/helm/quench-jackett/jackett) | quench-jackett | 1.0.2026121000 | Jackett: Torznab and TorrentPotato API proxy for Sonarr, Radarr, Lidarr and dow… |
 
 ## Data source
 
