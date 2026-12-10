@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-10T01:33:42Z,ergo,quench-ergo,1.0.2026121000,"Ergo: a modern IRC server with integrated NickServ and ChanServ, bouncer features, history and IRCv3, with a generated operator password and native TLS. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."

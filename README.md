@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 01:19 UTC
+## Latest list — 2026-12-10 02:19 UTC
 
-New charts added between 2026-12-10 00:21 UTC and 2026-12-10 01:19 UTC.
+New charts added between 2026-12-10 01:19 UTC and 2026-12-10 02:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T01-19-18-419151Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T02-19-37-030273Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 01:01:45 | [cert-manager-alidns-webhook](https://artifacthub.io/packages/helm/cert-manager-alidns-webhook/cert-manager-alidns-webhook) | cert-manager-alidns-web… | 0.1.5 | AliDNS Webhook for cert-manager - A cert-manager webhook solver for Alibaba Clo… |
-| 2026-12-10 01:05:24 | [rest-server](https://artifacthub.io/packages/helm/quench-rest-server/rest-server) | quench-rest-server | 0.0.2 | Restic REST Server: an HTTP backup target for restic with a generated htpasswd… |
+| 2026-12-10 01:33:42 | [ergo](https://artifacthub.io/packages/helm/quench-ergo/ergo) | quench-ergo | 1.0.2026121000 | Ergo: a modern IRC server with integrated NickServ and ChanServ, bouncer featur… |
 
 ## Data source
 
