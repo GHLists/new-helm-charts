@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 22:18 UTC
+## Latest list — 2026-12-10 01:19 UTC
 
-New charts added between 2026-12-09 21:21 UTC and 2026-12-09 22:18 UTC.
+New charts added between 2026-12-10 00:21 UTC and 2026-12-10 01:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-09T22-18-53-519339Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-10T01-19-18-419151Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-09 21:33:21 | [pykmip](https://artifacthub.io/packages/helm/pykmip-oci/pykmip) | pykmip-oci | 0.1.0 | PyKMIP KMIP server for lab and test use |
-| 2026-12-09 21:38:19 | [bosshorn-lineup-reference](https://artifacthub.io/packages/helm/bosshorn-charts/bosshorn-lineup-reference) | bosshorn-charts | 0.1.0 | A small read-only web page listing the BossHorn portable train horn lineup (tru… |
+| 2026-12-10 01:01:45 | [cert-manager-alidns-webhook](https://artifacthub.io/packages/helm/cert-manager-alidns-webhook/cert-manager-alidns-webhook) | cert-manager-alidns-web… | 0.1.5 | AliDNS Webhook for cert-manager - A cert-manager webhook solver for Alibaba Clo… |
+| 2026-12-10 01:05:24 | [rest-server](https://artifacthub.io/packages/helm/quench-rest-server/rest-server) | quench-rest-server | 0.0.2 | Restic REST Server: an HTTP backup target for restic with a generated htpasswd… |
 
 ## Data source
 

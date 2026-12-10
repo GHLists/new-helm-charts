@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-10T01:01:45Z,cert-manager-alidns-webhook,cert-manager-alidns-webhook,0.1.5,"AliDNS Webhook for cert-manager - A cert-manager webhook solver for Alibaba Cloud DNS. This webhook enables cert-manager to solve DNS-01 challenges using Alibaba Cloud DNS (AliDNS). It supports multiple authentication methods including RRSA (recommended for production), AccessKey, ECS instance RAM…"
+2026-12-10T01:05:24Z,rest-server,quench-rest-server,0.0.2,"Restic REST Server: an HTTP backup target for restic with a generated htpasswd account, append-only and private-repos modes and native TLS. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."
