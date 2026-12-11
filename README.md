@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 12:21 UTC
+## Latest list — 2026-12-11 14:18 UTC
 
-New charts added between 2026-12-11 11:20 UTC and 2026-12-11 12:21 UTC.
+New charts added between 2026-12-11 13:22 UTC and 2026-12-11 14:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T12-21-36-939436Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T14-18-58-984038Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 11:48:19 | [classifyre-core](https://artifacthub.io/packages/helm/classifyre/classifyre-core) | classifyre | 0.4.102 | Production-ready Helm chart for Classifyre, the sovereign data governance platf… |
+| 2026-12-11 13:31:20 | [gorules-agent](https://artifacthub.io/packages/helm/gorules-agent/gorules-agent) | gorules-agent | 1.0.0 | GoRules Agent, an open-source rules engine over REST that pulls releases from o… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-11T13:31:20Z,gorules-agent,gorules-agent,1.0.0,"GoRules Agent, an open-source rules engine over REST that pulls releases from object storage and reloads them at runtime."
