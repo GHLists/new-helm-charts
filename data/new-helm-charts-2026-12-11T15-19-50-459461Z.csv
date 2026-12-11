@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-11T14:23:19Z,sealed-secrets,komailo-helm-charts,0.1.0,A Helm chart with Bitnami Sealed Secrets as a subchart
+2026-12-11T14:59:02Z,freeimagetovideo-mcp-gateway,freeimagetovideo,0.1.0,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Every video comes with sound and no watermark. Lightweight Kubernetes Streamable HTTP MCP gateway."

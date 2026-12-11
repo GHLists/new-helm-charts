@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 14:18 UTC
+## Latest list — 2026-12-11 15:19 UTC
 
-New charts added between 2026-12-11 13:22 UTC and 2026-12-11 14:18 UTC.
+New charts added between 2026-12-11 14:18 UTC and 2026-12-11 15:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T14-18-58-984038Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T15-19-50-459461Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 13:31:20 | [gorules-agent](https://artifacthub.io/packages/helm/gorules-agent/gorules-agent) | gorules-agent | 1.0.0 | GoRules Agent, an open-source rules engine over REST that pulls releases from o… |
+| 2026-12-11 14:23:19 | [sealed-secrets](https://artifacthub.io/packages/helm/komailo-helm-charts/sealed-secrets) | komailo-helm-charts | 0.1.0 | A Helm chart with Bitnami Sealed Secrets as a subchart |
+| 2026-12-11 14:59:02 | [freeimagetovideo-mcp-gateway](https://artifacthub.io/packages/helm/freeimagetovideo/freeimagetovideo-mcp-gateway) | freeimagetovideo | 0.1.0 | Free image to video AI with no daily cap: start with no sign-up, keep going on… |
 
 ## Data source
 
