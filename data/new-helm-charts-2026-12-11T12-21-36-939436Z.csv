@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-11T11:48:19Z,classifyre-core,classifyre,0.4.102,"Production-ready Helm chart for Classifyre, the sovereign data governance platform — web, api, SQL gateway, and Kubernetes CLI jobs"
