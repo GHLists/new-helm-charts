@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 22:19 UTC
+## Latest list — 2026-12-11 08:21 UTC
 
-New charts added between 2026-12-10 21:20 UTC and 2026-12-10 22:19 UTC.
+New charts added between 2026-12-11 07:20 UTC and 2026-12-11 08:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-10T22-19-35-911272Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T08-21-48-080761Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-10 21:28:42 | [kaiju](https://artifacthub.io/packages/helm/kaiju/kaiju) | kaiju | 0.3.1 | Distributed k6 load testing platform — plans as data, OpenAPI import, multi-age… |
+| 2026-12-11 07:21:02 | [nudgebee-agent](https://artifacthub.io/packages/helm/openshift/nudgebee-agent) | openshift | 0.1.33 | NudgeBee Kubernetes agent — connects your cluster to the NudgeBee backend for o… |
 
 ## Data source
 

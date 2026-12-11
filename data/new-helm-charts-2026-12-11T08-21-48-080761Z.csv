@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-11T07:21:02Z,nudgebee-agent,openshift,0.1.33,"NudgeBee Kubernetes agent — connects your cluster to the NudgeBee backend for observability, cost, and incident automation."
