@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 16:21 UTC
+## Latest list — 2026-12-11 18:21 UTC
 
-New charts added between 2026-12-11 15:19 UTC and 2026-12-11 16:21 UTC.
+New charts added between 2026-12-11 17:19 UTC and 2026-12-11 18:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T16-21-31-867123Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T18-21-46-931784Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 15:33:44 | [ibm-integration-monitoring](https://artifacthub.io/packages/helm/ibm-helm/ibm-integration-monitoring) | ibm-helm | 1.0.3 | Helm chart for the IBM Integration end-to-end monitoring operator, for non-Open… |
-| 2026-12-11 15:41:09 | [dps-dsx-agent](https://artifacthub.io/packages/helm/gpu-operator/dps-dsx-agent) | gpu-operator | 0.10.1 | NVIDIA DPS DSX Exchange integration agent |
+| 2026-12-11 17:22:04 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-11 17:26:13 | [luroa-mcp-bridge](https://artifacthub.io/packages/helm/luroa-studio/luroa-mcp-bridge) | luroa-studio | 1.0.0 | Unlimited AI video & image generator on paid plans: print-sharp pictures and vi… |
 
 ## Data source
 
