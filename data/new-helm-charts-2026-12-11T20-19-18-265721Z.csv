@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-11T19:38:45Z,emuplane,emuplane,0.14.0,"Emuplane - the console, control API and gateway in front of MiniStack"
+2026-12-11T19:38:45Z,ministack,emuplane,0.14.0,"MiniStack, the local AWS emulator Emuplane fronts"
+2026-12-11T19:53:45Z,opengeocoding,opengeocoding,0.5.1,"Address geocoding over an index built from Overture Maps, OpenStreetMap, OpenAddresses and GeoNames"

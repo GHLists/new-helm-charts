@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 19:21 UTC
+## Latest list — 2026-12-11 20:19 UTC
 
-New charts added between 2026-12-11 18:21 UTC and 2026-12-11 19:21 UTC.
+New charts added between 2026-12-11 19:21 UTC and 2026-12-11 20:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T19-21-35-670973Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T20-19-18-265721Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 18:57:21 | [sealed-secrets-manager](https://artifacthub.io/packages/helm/komailo-helm-charts/sealed-secrets-manager) | komailo-helm-charts | 0.1.0 | A Helm chart to create Bitnami SealedSecret resources |
+| 2026-12-11 19:38:45 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
+| 2026-12-11 19:38:45 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
+| 2026-12-11 19:53:45 | [opengeocoding](https://artifacthub.io/packages/helm/opengeocoding/opengeocoding) | opengeocoding | 0.5.1 | Address geocoding over an index built from Overture Maps, OpenStreetMap, OpenAd… |
 
 ## Data source
 
