@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 08:21 UTC
+## Latest list — 2026-12-11 09:21 UTC
 
-New charts added between 2026-12-11 07:20 UTC and 2026-12-11 08:21 UTC.
+New charts added between 2026-12-11 08:21 UTC and 2026-12-11 09:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T08-21-48-080761Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T09-21-52-522315Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 07:21:02 | [nudgebee-agent](https://artifacthub.io/packages/helm/openshift/nudgebee-agent) | openshift | 0.1.33 | NudgeBee Kubernetes agent — connects your cluster to the NudgeBee backend for o… |
+| 2026-12-11 09:18:17 | [majordome](https://artifacthub.io/packages/helm/majordome/majordome) | majordome | 0.15.0 | Production-grade Helm chart for Majordome - Autonomous AI pair-programming plat… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-11T09:18:17Z,majordome,majordome,0.15.0,"Production-grade Helm chart for Majordome - Autonomous AI pair-programming platform with isolated Kubernetes sandboxes, WebSocket flight telemetry, and BYOK LLM gateway"
