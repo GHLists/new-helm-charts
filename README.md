@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 15:19 UTC
+## Latest list — 2026-12-11 16:21 UTC
 
-New charts added between 2026-12-11 14:18 UTC and 2026-12-11 15:19 UTC.
+New charts added between 2026-12-11 15:19 UTC and 2026-12-11 16:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T15-19-50-459461Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T16-21-31-867123Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 14:23:19 | [sealed-secrets](https://artifacthub.io/packages/helm/komailo-helm-charts/sealed-secrets) | komailo-helm-charts | 0.1.0 | A Helm chart with Bitnami Sealed Secrets as a subchart |
-| 2026-12-11 14:59:02 | [freeimagetovideo-mcp-gateway](https://artifacthub.io/packages/helm/freeimagetovideo/freeimagetovideo-mcp-gateway) | freeimagetovideo | 0.1.0 | Free image to video AI with no daily cap: start with no sign-up, keep going on… |
+| 2026-12-11 15:33:44 | [ibm-integration-monitoring](https://artifacthub.io/packages/helm/ibm-helm/ibm-integration-monitoring) | ibm-helm | 1.0.3 | Helm chart for the IBM Integration end-to-end monitoring operator, for non-Open… |
+| 2026-12-11 15:41:09 | [dps-dsx-agent](https://artifacthub.io/packages/helm/gpu-operator/dps-dsx-agent) | gpu-operator | 0.10.1 | NVIDIA DPS DSX Exchange integration agent |
 
 ## Data source
 
