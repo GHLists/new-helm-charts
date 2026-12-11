@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-11T18:57:21Z,sealed-secrets-manager,komailo-helm-charts,0.1.0,A Helm chart to create Bitnami SealedSecret resources

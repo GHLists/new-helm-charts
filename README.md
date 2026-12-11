@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 18:21 UTC
+## Latest list — 2026-12-11 19:21 UTC
 
-New charts added between 2026-12-11 17:19 UTC and 2026-12-11 18:21 UTC.
+New charts added between 2026-12-11 18:21 UTC and 2026-12-11 19:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T18-21-46-931784Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T19-21-35-670973Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 17:22:04 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
-| 2026-12-11 17:26:13 | [luroa-mcp-bridge](https://artifacthub.io/packages/helm/luroa-studio/luroa-mcp-bridge) | luroa-studio | 1.0.0 | Unlimited AI video & image generator on paid plans: print-sharp pictures and vi… |
+| 2026-12-11 18:57:21 | [sealed-secrets-manager](https://artifacthub.io/packages/helm/komailo-helm-charts/sealed-secrets-manager) | komailo-helm-charts | 0.1.0 | A Helm chart to create Bitnami SealedSecret resources |
 
 ## Data source
 
