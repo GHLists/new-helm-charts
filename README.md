@@ -14,17 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 20:19 UTC
+## Latest list — 2026-12-11 21:19 UTC
 
-New charts added between 2026-12-11 19:21 UTC and 2026-12-11 20:19 UTC.
+New charts added between 2026-12-11 20:19 UTC and 2026-12-11 21:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T20-19-18-265721Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-11T21-19-59-032773Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 19:38:45 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
-| 2026-12-11 19:38:45 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
-| 2026-12-11 19:53:45 | [opengeocoding](https://artifacthub.io/packages/helm/opengeocoding/opengeocoding) | opengeocoding | 0.5.1 | Address geocoding over an index built from Overture Maps, OpenStreetMap, OpenAd… |
+| 2026-12-11 20:58:31 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
+| 2026-12-11 20:58:31 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-11T20:58:31Z,emuplane,emuplane,0.14.0,"Emuplane - the console, control API and gateway in front of MiniStack"
+2026-12-11T20:58:31Z,ministack,emuplane,0.14.0,"MiniStack, the local AWS emulator Emuplane fronts"
