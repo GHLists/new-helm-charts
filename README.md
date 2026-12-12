@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 10:21 UTC
+## Latest list — 2026-12-12 12:20 UTC
 
-New charts added between 2026-12-12 09:18 UTC and 2026-12-12 10:21 UTC.
+New charts added between 2026-12-12 11:21 UTC and 2026-12-12 12:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-12T10-21-57-702263Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-12T12-20-53-13486Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-12 09:47:19 | [cnpg-mint](https://artifacthub.io/packages/helm/cnpg-mint/cnpg-mint) | cnpg-mint | 0.1.0 | Automated disaster recovery verification operator for CloudNativePG |
+| 2026-12-12 12:19:43 | [cnmsql](https://artifacthub.io/packages/helm/cnmsql/cnmsql) | cnmsql | 0.3.0 | A Helm chart for the CNMSQL - CloudNative for MySQL operator |
 
 ## Data source
 
