@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 12:20 UTC
+## Latest list — 2026-12-12 15:18 UTC
 
-New charts added between 2026-12-12 11:21 UTC and 2026-12-12 12:20 UTC.
+New charts added between 2026-12-12 14:21 UTC and 2026-12-12 15:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-12T12-20-53-13486Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-12T15-18-52-721406Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-12 12:19:43 | [cnmsql](https://artifacthub.io/packages/helm/cnmsql/cnmsql) | cnmsql | 0.3.0 | A Helm chart for the CNMSQL - CloudNative for MySQL operator |
+| 2026-12-12 14:21:21 | [business-central](https://artifacthub.io/packages/helm/bc-helm-charts/business-central) | bc-helm-charts | 27.0.0 | An unofficial Helm chart for Microsoft Dynamics 365 Business Central on Kuberne… |
+| 2026-12-12 14:42:53 | [secureconnect](https://artifacthub.io/packages/helm/secureconnect/secureconnect) | secureconnect | 0.1.0 | Docker-Service secureconnect - connector for pentests and continuous security t… |
 
 ## Data source
 
