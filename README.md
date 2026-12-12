@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 15:18 UTC
+## Latest list — 2026-12-12 18:23 UTC
 
-New charts added between 2026-12-12 14:21 UTC and 2026-12-12 15:18 UTC.
+New charts added between 2026-12-12 17:18 UTC and 2026-12-12 18:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-12T15-18-52-721406Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-12T18-23-09-579579Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-12 14:21:21 | [business-central](https://artifacthub.io/packages/helm/bc-helm-charts/business-central) | bc-helm-charts | 27.0.0 | An unofficial Helm chart for Microsoft Dynamics 365 Business Central on Kuberne… |
-| 2026-12-12 14:42:53 | [secureconnect](https://artifacthub.io/packages/helm/secureconnect/secureconnect) | secureconnect | 0.1.0 | Docker-Service secureconnect - connector for pentests and continuous security t… |
+| 2026-12-12 17:25:11 | [ledger-lite](https://artifacthub.io/packages/helm/ledger-lite/ledger-lite) | ledger-lite | 0.1.0 | LedgerLite, a small invoice and receipt application (web, api, worker, migratio… |
 
 ## Data source
 

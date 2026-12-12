@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-12T17:25:11Z,ledger-lite,ledger-lite,0.1.0,"LedgerLite, a small invoice and receipt application (web, api, worker, migrations, nightly report) with optional bundled PostgreSQL, Valkey and MinIO."
