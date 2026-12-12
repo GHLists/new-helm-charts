@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 22:20 UTC
+## Latest list — 2026-12-12 05:19 UTC
 
-New charts added between 2026-12-11 21:19 UTC and 2026-12-11 22:20 UTC.
+New charts added between 2026-12-12 04:21 UTC and 2026-12-12 05:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-11T22-20-07-22517Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-12T05-19-10-673747Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-11 21:56:32 | [emuplane](https://artifacthub.io/packages/helm/emuplane/emuplane) | emuplane | 0.14.0 | Emuplane - the console, control API and gateway in front of MiniStack |
-| 2026-12-11 21:56:32 | [ministack](https://artifacthub.io/packages/helm/emuplane/ministack) | emuplane | 0.14.0 | MiniStack, the local AWS emulator Emuplane fronts |
+| 2026-12-12 04:32:39 | [weirkey](https://artifacthub.io/packages/helm/weirkey/weirkey) | weirkey | 0.1.1 | Weirkey control plane - policy-checked, human-approved, short-lived access for… |
 
 ## Data source
 
