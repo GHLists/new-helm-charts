@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 05:19 UTC
+## Latest list — 2026-12-12 06:19 UTC
 
-New charts added between 2026-12-12 04:21 UTC and 2026-12-12 05:19 UTC.
+New charts added between 2026-12-12 05:19 UTC and 2026-12-12 06:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-12T05-19-10-673747Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-12T06-19-53-64142Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-12 04:32:39 | [weirkey](https://artifacthub.io/packages/helm/weirkey/weirkey) | weirkey | 0.1.1 | Weirkey control plane - policy-checked, human-approved, short-lived access for… |
+| 2026-12-12 05:26:54 | [student-directory](https://artifacthub.io/packages/helm/student-directory/student-directory) | student-directory | 0.1.0 | Student Directory frontend, API, and internal web gateway |
 
 ## Data source
 
