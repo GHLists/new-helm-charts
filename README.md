@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 17:20 UTC
+## Latest list — 2026-12-13 23:21 UTC
 
-New charts added between 2026-12-13 16:22 UTC and 2026-12-13 17:20 UTC.
+New charts added between 2026-12-13 22:20 UTC and 2026-12-13 23:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-13T17-20-43-048389Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-13T23-21-43-928239Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-13 16:35:41 | [miru](https://artifacthub.io/packages/helm/miru/miru) | miru | 2.5.0-rc.5 | Lightweight, security-hardened media server telemetry, live stream monitor, pla… |
+| 2026-12-13 22:35:46 | [mo-backup](https://artifacthub.io/packages/helm/mogenius/mo-backup) | mogenius | 1.0.29 | This is the mogenius backup script. |
+| 2026-12-13 22:37:56 | [mo-backup-mysql](https://artifacthub.io/packages/helm/mogenius/mo-backup-mysql) | mogenius | 1.0.29 | This is the mogenius backup script. |
 
 ## Data source
 
