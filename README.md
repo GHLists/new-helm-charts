@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 21:20 UTC
+## Latest list — 2026-12-13 14:20 UTC
 
-New charts added between 2026-12-12 20:21 UTC and 2026-12-12 21:20 UTC.
+New charts added between 2026-12-13 13:19 UTC and 2026-12-13 14:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-12T21-20-37-867401Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-13T14-20-24-359516Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-12 20:26:52 | [treeclicker-api](https://artifacthub.io/packages/helm/tumogroup/treeclicker-api) | tumogroup | 0.1.0 | A Helm chart for Kubernetes |
-| 2026-12-12 20:45:48 | [kindling-operator](https://artifacthub.io/packages/helm/kindling-operator/kindling-operator) | kindling-operator | 0.2.2 | Run AI models on Kubernetes GPU nodes, cache weights across nodes, and serve re… |
+| 2026-12-13 13:47:16 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-13 13:50:26 | [relayguard](https://artifacthub.io/packages/helm/relayguard/relayguard) | relayguard | 0.3.2 | Docker-Service RelayGuard - connector for pentests and continuous security test… |
 
 ## Data source
 
