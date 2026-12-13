@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 14:20 UTC
+## Latest list — 2026-12-13 16:22 UTC
 
-New charts added between 2026-12-13 13:19 UTC and 2026-12-13 14:20 UTC.
+New charts added between 2026-12-13 15:21 UTC and 2026-12-13 16:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-13T14-20-24-359516Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-13T16-22-25-246278Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-13 13:47:16 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
-| 2026-12-13 13:50:26 | [relayguard](https://artifacthub.io/packages/helm/relayguard/relayguard) | relayguard | 0.3.2 | Docker-Service RelayGuard - connector for pentests and continuous security test… |
+| 2026-12-13 15:43:31 | [cronwitness](https://artifacthub.io/packages/helm/cronwitness/cronwitness) | cronwitness | 1.0.0 | Verify the output of scheduled Kubernetes jobs |
 
 ## Data source
 
