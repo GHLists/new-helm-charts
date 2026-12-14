@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 21:22 UTC
+## Latest list — 2026-12-14 22:21 UTC
 
-New charts added between 2026-12-14 20:22 UTC and 2026-12-14 21:22 UTC.
+New charts added between 2026-12-14 21:22 UTC and 2026-12-14 22:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T21-22-31-004656Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T22-21-36-044722Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-14 20:34:43 | [kubewaf-crowdsec](https://artifacthub.io/packages/helm/kubewaf-crowdsec/kubewaf-crowdsec) | kubewaf-crowdsec | 0.0.0-79a77dd271d9 | CrowdSec hub AppSec rules as CrowdSecCollection objects for kubeWAF. |
+| 2026-12-14 21:39:07 | [uchiyomi](https://artifacthub.io/packages/helm/alekc/uchiyomi) | alekc | 0.1.0 | Self-hosted manga and webtoon reader with automatic downloads, scanlator prefer… |
+| 2026-12-14 21:54:50 | [autotouch-cli](https://artifacthub.io/packages/helm/autotouch/autotouch-cli) | autotouch | 0.1.0 | Official Helm chart for running the Autotouch AI CLI in Kubernetes as a CronJob… |
+| 2026-12-14 22:02:42 | [tubearchivist](https://artifacthub.io/packages/helm/quench-tubearchivist/tubearchivist) | quench-tubearchivist | 1.0.2026121400 | TubeArchivist: a self-hosted YouTube archive that subscribes to channels and pl… |
 
 ## Data source
 

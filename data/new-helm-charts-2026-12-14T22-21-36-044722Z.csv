@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-14T21:39:07Z,uchiyomi,alekc,0.1.0,"Self-hosted manga and webtoon reader with automatic downloads, scanlator preferences and optional Tachiyomi extensions."
+2026-12-14T21:54:50Z,autotouch-cli,autotouch,0.1.0,"Official Helm chart for running the Autotouch AI CLI in Kubernetes as a CronJob or Job for automated B2B outbound syncs, lead and company queries, and API health checks."
+2026-12-14T22:02:42Z,tubearchivist,quench-tubearchivist,1.0.2026121400,"TubeArchivist: a self-hosted YouTube archive that subscribes to channels and playlists, downloads with yt-dlp, and indexes videos, comments and subtitles for search, with the bundled Elasticsearch and Valkey. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
