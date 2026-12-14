@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 14:22 UTC
+## Latest list — 2026-12-14 15:20 UTC
 
-New charts added between 2026-12-14 13:20 UTC and 2026-12-14 14:22 UTC.
+New charts added between 2026-12-14 14:22 UTC and 2026-12-14 15:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T14-22-41-858754Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T15-20-24-538842Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-14 13:30:49 | [platforma-backend](https://artifacthub.io/packages/helm/platforma/platforma-backend) | platforma | 5.1.3 | Platforma backend service. One instance in one namespace, on an infrastructure… |
+| 2026-12-14 15:14:31 | [element-web](https://artifacthub.io/packages/helm/quench-element-web/element-web) | quench-element-web | 1.0.2026121400 | Element Web, the Matrix web client, served as static files by nginx. Point it a… |
+| 2026-12-14 15:15:27 | [unthrottle](https://artifacthub.io/packages/helm/quench-unthrottle/unthrottle) | quench-unthrottle | 1.0.2026121401 | unthrottle: finds Kubernetes containers throttled by their CPU limits. An agent… |
 
 ## Data source
 

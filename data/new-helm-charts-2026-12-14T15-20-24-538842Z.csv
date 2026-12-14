@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-14T15:14:31Z,element-web,quench-element-web,1.0.2026121400,"Element Web, the Matrix web client, served as static files by nginx. Point it at your homeserver (such as the Synapse chart) through config. Hardened by QuenchWorks as a minimal, nonroot, CVE-gated image, cosign-signed and pinned by digest."
+2026-12-14T15:15:27Z,unthrottle,quench-unthrottle,1.0.2026121401,"unthrottle: finds Kubernetes containers throttled by their CPU limits. An agent DaemonSet reads cgroup v2 cpu.stat on every node; the operator writes a ThrottleReport per workload, records Events, alerts through Alertmanager, exports Prometheus and OTLP metrics, and removes limits.cpu from workload…"
