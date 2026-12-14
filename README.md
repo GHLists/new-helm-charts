@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 18:21 UTC
+## Latest list — 2026-12-14 20:22 UTC
 
-New charts added between 2026-12-14 17:20 UTC and 2026-12-14 18:21 UTC.
+New charts added between 2026-12-14 19:18 UTC and 2026-12-14 20:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T18-21-34-548472Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T20-22-51-56092Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-14 17:26:55 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-14 19:30:42 | [video-dl-bot](https://artifacthub.io/packages/helm/video-dl-bot/video-dl-bot) | video-dl-bot | 2.0.0-alpha1 | Telegram bot that downloads videos via yt-dlp |
+| 2026-12-14 20:20:13 | [qbittorrent](https://artifacthub.io/packages/helm/quench-qbittorrent/qbittorrent) | quench-qbittorrent | 1.0.2026121400 | qBittorrent: headless BitTorrent client (qbittorrent-nox) with its web UI and W… |
 
 ## Data source
 
