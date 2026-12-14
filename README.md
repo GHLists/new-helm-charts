@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 13:20 UTC
+## Latest list — 2026-12-14 14:22 UTC
 
-New charts added between 2026-12-14 12:19 UTC and 2026-12-14 13:20 UTC.
+New charts added between 2026-12-14 13:20 UTC and 2026-12-14 14:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T13-20-54-012584Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T14-22-41-858754Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-14 12:42:05 | [sched](https://artifacthub.io/packages/helm/seqera/sched) | seqera | 1.0.0 | Seqera Intelligent Compute scheduler (sched), which places Nextflow tasks on cl… |
-| 2026-12-14 12:42:51 | [docmost](https://artifacthub.io/packages/helm/quench-docmost/docmost) | quench-docmost | 1.0.2026121400 | Docmost: collaborative wiki and documentation with real-time editing, on the bu… |
+| 2026-12-14 13:30:49 | [platforma-backend](https://artifacthub.io/packages/helm/platforma/platforma-backend) | platforma | 5.1.3 | Platforma backend service. One instance in one namespace, on an infrastructure… |
 
 ## Data source
 
