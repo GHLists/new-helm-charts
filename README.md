@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 23:21 UTC
+## Latest list — 2026-12-14 00:20 UTC
 
-New charts added between 2026-12-13 22:20 UTC and 2026-12-13 23:21 UTC.
+New charts added between 2026-12-13 23:21 UTC and 2026-12-14 00:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-13T23-21-43-928239Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T00-20-52-811872Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-13 22:35:46 | [mo-backup](https://artifacthub.io/packages/helm/mogenius/mo-backup) | mogenius | 1.0.29 | This is the mogenius backup script. |
-| 2026-12-13 22:37:56 | [mo-backup-mysql](https://artifacthub.io/packages/helm/mogenius/mo-backup-mysql) | mogenius | 1.0.29 | This is the mogenius backup script. |
+| 2026-12-13 23:36:03 | [cilium-stack](https://artifacthub.io/packages/helm/quench-cilium-stack/cilium-stack) | quench-cilium-stack | 1.0.2026121300 | Cilium with flow visibility in one install: the eBPF agent and operator (CNI, n… |
 
 ## Data source
 
