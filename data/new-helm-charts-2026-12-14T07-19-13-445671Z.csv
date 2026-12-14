@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-14T07:08:09Z,linkerd-stack,quench-linkerd-stack,1.0.2026121400,"The Linkerd service mesh in one install: its CRDs, the CNI plugin that sets up each meshed pod's traffic redirection (no privileged init container), and the control plane (destination, identity, proxy injector, policy controller) with mutual TLS between every meshed pod. All QuenchWorks images are…"
