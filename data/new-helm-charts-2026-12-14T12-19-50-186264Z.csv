@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-14T11:52:18Z,immich,quench-immich,1.0.2026121400,"Immich: self-hosted photo and video library with mobile backup, on the bundled PostgreSQL (pgvector) and Valkey. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
