@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-14T00:27:38Z,sigilo,sigilo,0.2.0,Compartilhamento de segredos de uso único no Kubernetes e OpenShift

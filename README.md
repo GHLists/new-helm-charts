@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 00:20 UTC
+## Latest list — 2026-12-14 01:20 UTC
 
-New charts added between 2026-12-13 23:21 UTC and 2026-12-14 00:20 UTC.
+New charts added between 2026-12-14 00:20 UTC and 2026-12-14 01:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T00-20-52-811872Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T01-20-23-423653Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-13 23:36:03 | [cilium-stack](https://artifacthub.io/packages/helm/quench-cilium-stack/cilium-stack) | quench-cilium-stack | 1.0.2026121300 | Cilium with flow visibility in one install: the eBPF agent and operator (CNI, n… |
+| 2026-12-14 00:27:38 | [sigilo](https://artifacthub.io/packages/helm/sigilo/sigilo) | sigilo | 0.2.0 | Compartilhamento de segredos de uso único no Kubernetes e OpenShift |
 
 ## Data source
 
