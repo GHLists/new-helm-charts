@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 20:22 UTC
+## Latest list — 2026-12-14 21:22 UTC
 
-New charts added between 2026-12-14 19:18 UTC and 2026-12-14 20:22 UTC.
+New charts added between 2026-12-14 20:22 UTC and 2026-12-14 21:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T20-22-51-56092Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T21-22-31-004656Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-14 19:30:42 | [video-dl-bot](https://artifacthub.io/packages/helm/video-dl-bot/video-dl-bot) | video-dl-bot | 2.0.0-alpha1 | Telegram bot that downloads videos via yt-dlp |
-| 2026-12-14 20:20:13 | [qbittorrent](https://artifacthub.io/packages/helm/quench-qbittorrent/qbittorrent) | quench-qbittorrent | 1.0.2026121400 | qBittorrent: headless BitTorrent client (qbittorrent-nox) with its web UI and W… |
+| 2026-12-14 20:34:43 | [kubewaf-crowdsec](https://artifacthub.io/packages/helm/kubewaf-crowdsec/kubewaf-crowdsec) | kubewaf-crowdsec | 0.0.0-79a77dd271d9 | CrowdSec hub AppSec rules as CrowdSecCollection objects for kubeWAF. |
 
 ## Data source
 

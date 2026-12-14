@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-14T20:34:43Z,kubewaf-crowdsec,kubewaf-crowdsec,0.0.0-79a77dd271d9,CrowdSec hub AppSec rules as CrowdSecCollection objects for kubeWAF.
