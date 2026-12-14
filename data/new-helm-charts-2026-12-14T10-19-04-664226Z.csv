@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-14T09:19:42Z,thanos-stack,quench-thanos-stack,1.0.2026121400,"Long-term metrics in one install: Prometheus scraping and remote-writing to Thanos Receive, Thanos Query serving one PromQL view over everything received, and Grafana with Thanos as its datasource. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
+2026-12-14T09:33:23Z,grpc-streams-checker,grpc-streams-checker,0.2.1,"Synthetic monitoring for gRPC streams, with Prometheus metrics and ready-made alert rules."
+2026-12-14T10:09:58Z,iot-stack,quench-iot-stack,1.0.2026121400,"IoT data in one install: Mosquitto as the MQTT broker, Node-RED for flows that turn messages into data, InfluxDB for time series, and Grafana with InfluxDB as its datasource. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
+2026-12-14T10:11:11Z,kratix,syntasso,0.0.1,A Helm chart for installing Kratix (https://kratix.io)
