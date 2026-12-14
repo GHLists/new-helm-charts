@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 01:20 UTC
+## Latest list — 2026-12-14 06:20 UTC
 
-New charts added between 2026-12-14 00:20 UTC and 2026-12-14 01:20 UTC.
+New charts added between 2026-12-14 05:18 UTC and 2026-12-14 06:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T01-20-23-423653Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T06-20-04-107157Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-14 00:27:38 | [sigilo](https://artifacthub.io/packages/helm/sigilo/sigilo) | sigilo | 0.2.0 | Compartilhamento de segredos de uso único no Kubernetes e OpenShift |
+| 2026-12-14 05:43:46 | [kuberight](https://artifacthub.io/packages/helm/kuberight/kuberight) | kuberight | 0.1.0-rc.13.1 | Kubernetes-native resource recommendation platform |
 
 ## Data source
 
