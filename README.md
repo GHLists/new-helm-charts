@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 15:20 UTC
+## Latest list — 2026-12-14 18:21 UTC
 
-New charts added between 2026-12-14 14:22 UTC and 2026-12-14 15:20 UTC.
+New charts added between 2026-12-14 17:20 UTC and 2026-12-14 18:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T15-20-24-538842Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-14T18-21-34-548472Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-14 15:14:31 | [element-web](https://artifacthub.io/packages/helm/quench-element-web/element-web) | quench-element-web | 1.0.2026121400 | Element Web, the Matrix web client, served as static files by nginx. Point it a… |
-| 2026-12-14 15:15:27 | [unthrottle](https://artifacthub.io/packages/helm/quench-unthrottle/unthrottle) | quench-unthrottle | 1.0.2026121401 | unthrottle: finds Kubernetes containers throttled by their CPU limits. An agent… |
+| 2026-12-14 17:26:55 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 
