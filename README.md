@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 21:19 UTC
+## Latest list — 2026-12-15 23:22 UTC
 
-New charts added between 2026-12-15 20:19 UTC and 2026-12-15 21:19 UTC.
+New charts added between 2026-12-15 22:19 UTC and 2026-12-15 23:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T21-19-29-901103Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T23-22-47-498152Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 20:44:31 | [wekan](https://artifacthub.io/packages/helm/quench-wekan/wekan) | quench-wekan | 1.0.2026121600 | Wekan: open source kanban boards with swimlanes, checklists, labels, attachment… |
+| 2026-12-15 23:17:47 | [ocis](https://artifacthub.io/packages/helm/quench-ocis/ocis) | quench-ocis | 1.0.2026121700 | ownCloud Infinite Scale (oCIS): file sync and sharing with spaces, versions, We… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-15T23:17:47Z,ocis,quench-ocis,1.0.2026121700,"ownCloud Infinite Scale (oCIS): file sync and sharing with spaces, versions, WebDAV and a web UI, needing no external database or identity provider. Hardened by QuenchWorks: nonroot, read-only root, CVE-gated, cosign-signed and pinned by digest."
