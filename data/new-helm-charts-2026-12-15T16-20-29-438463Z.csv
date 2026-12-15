@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-15T15:32:06Z,atuin,quench-atuin,1.0.2026121500,"Atuin sync server: self-hosted sync for Atuin shell history across machines. Clients encrypt history before upload, so the server stores only ciphertext; SQLite on a volume by default, PostgreSQL or MySQL through a Secret. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signe…"
+2026-12-15T15:35:01Z,kratix,syntasso,0.0.1,A Helm chart for installing Kratix (https://kratix.io)

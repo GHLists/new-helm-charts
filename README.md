@@ -14,17 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 15:22 UTC
+## Latest list — 2026-12-15 16:20 UTC
 
-New charts added between 2026-12-15 14:20 UTC and 2026-12-15 15:22 UTC.
+New charts added between 2026-12-15 15:22 UTC and 2026-12-15 16:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T15-22-22-91091Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T16-20-29-438463Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 14:25:25 | [headlamp-gui](https://artifacthub.io/packages/helm/syntasso/headlamp-gui) | syntasso | 0.39.0 | SKE GUI based on Headlamp. The new SKE GUI installs through the ske-operator ch… |
-| 2026-12-15 14:39:13 | [unoom](https://artifacthub.io/packages/helm/quench-unoom/unoom) | quench-unoom | 1.0.2026121500 | unoom: finds Kubernetes containers OOM killed by, or living at, their memory li… |
-| 2026-12-15 14:55:25 | [deletesense](https://artifacthub.io/packages/helm/deletesense-helm/deletesense) | deletesense-helm | 1.0.0 | Preview and guard Kubernetes resource deletions |
+| 2026-12-15 15:32:06 | [atuin](https://artifacthub.io/packages/helm/quench-atuin/atuin) | quench-atuin | 1.0.2026121500 | Atuin sync server: self-hosted sync for Atuin shell history across machines. Cl… |
+| 2026-12-15 15:35:01 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 
