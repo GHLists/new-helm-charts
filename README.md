@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 16:20 UTC
+## Latest list — 2026-12-15 17:19 UTC
 
-New charts added between 2026-12-15 15:22 UTC and 2026-12-15 16:20 UTC.
+New charts added between 2026-12-15 16:20 UTC and 2026-12-15 17:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T16-20-29-438463Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T17-19-03-401852Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 15:32:06 | [atuin](https://artifacthub.io/packages/helm/quench-atuin/atuin) | quench-atuin | 1.0.2026121500 | Atuin sync server: self-hosted sync for Atuin shell history across machines. Cl… |
-| 2026-12-15 15:35:01 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-15 16:59:58 | [grafana](https://artifacthub.io/packages/helm/wikimedia/grafana) | wikimedia | 0.0.1 | Grafana is an open-source analytics and visualization web application |
+| 2026-12-15 17:15:59 | [passbolt](https://artifacthub.io/packages/helm/quench-passbolt/passbolt) | quench-passbolt | 1.0.2026121500 | Passbolt CE: the open source password manager for teams, end-to-end encrypted w… |
 
 ## Data source
 
