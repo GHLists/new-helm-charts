@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 18:23 UTC
+## Latest list — 2026-12-15 19:19 UTC
 
-New charts added between 2026-12-15 17:19 UTC and 2026-12-15 18:23 UTC.
+New charts added between 2026-12-15 18:23 UTC and 2026-12-15 19:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T18-23-00-39215Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T19-19-06-887294Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 17:33:27 | [kuvasz-uptime](https://artifacthub.io/packages/helm/kuvasz-uptime/kuvasz-uptime) | kuvasz-uptime | 3.6.0 | A Helm chart for Kubernetes to install Kuvasz Uptime - An open-source, self-hos… |
+| 2026-12-15 19:02:37 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 
