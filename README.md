@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 03:18 UTC
+## Latest list — 2026-12-15 04:22 UTC
 
-New charts added between 2026-12-15 02:20 UTC and 2026-12-15 03:18 UTC.
+New charts added between 2026-12-15 03:18 UTC and 2026-12-15 04:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T03-18-55-23551Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T04-22-22-520834Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 03:02:25 | [csi-driver-nfs](https://artifacthub.io/packages/helm/quench-csi-driver-nfs/csi-driver-nfs) | quench-csi-driver-nfs | 1.0.2026121500 | Kubernetes CSI driver for NFS: provisions PersistentVolumes as subdirectories o… |
-| 2026-12-15 03:02:42 | [local-path-provisioner](https://artifacthub.io/packages/helm/quench-local-path-provisioner/local-path-provisioner) | quench-local-path-provi… | 1.0.2026121500 | Rancher local-path-provisioner: dynamic hostPath PersistentVolumes on each node… |
+| 2026-12-15 03:46:50 | [panopticum](https://artifacthub.io/packages/helm/panopticum/panopticum) | panopticum | 1.0.17 | A tool for developers and QA — web interface for viewing and managing database… |
+| 2026-12-15 03:57:01 | [snapshot-controller](https://artifacthub.io/packages/helm/quench-snapshot-controller/snapshot-controller) | quench-snapshot-control… | 1.0.2026121500 | Kubernetes CSI snapshot controller with the VolumeSnapshot CRDs: lets CSI drive… |
 
 ## Data source
 
