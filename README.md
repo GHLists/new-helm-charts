@@ -14,16 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 07:19 UTC
+## Latest list — 2026-12-15 09:19 UTC
 
-New charts added between 2026-12-15 06:20 UTC and 2026-12-15 07:19 UTC.
+New charts added between 2026-12-15 08:22 UTC and 2026-12-15 09:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T07-19-50-753905Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T09-19-34-065005Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 06:25:12 | [juicefs-csi-driver](https://artifacthub.io/packages/helm/quench-juicefs-csi-driver/juicefs-csi-driver) | quench-juicefs-csi-driv… | 1.0.2026121500 | JuiceFS CSI driver: ReadWriteMany volumes from JuiceFS, a POSIX file system ove… |
-| 2026-12-15 07:16:36 | [pihole](https://artifacthub.io/packages/helm/quench-pihole/pihole) | quench-pihole | 1.0.2026121500 | Pi-hole: network-wide DNS ad blocking with a web UI and API, blocklists (gravit… |
+| 2026-12-15 08:25:22 | [nats-oidc-callout](https://artifacthub.io/packages/helm/nats-oidc-callout/nats-oidc-callout) | nats-oidc-callout | 0.6.1 | NATS authorization callout service for OIDC access tokens |
+| 2026-12-15 08:51:44 | [git-http](https://artifacthub.io/packages/helm/svtech/git-http) | svtech | 0.2.0 | Lightweight Git Smart HTTP backend for Grafana Git Sync |
+| 2026-12-15 09:01:45 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 

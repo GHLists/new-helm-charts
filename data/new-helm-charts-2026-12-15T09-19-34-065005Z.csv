@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-15T08:25:22Z,nats-oidc-callout,nats-oidc-callout,0.6.1,NATS authorization callout service for OIDC access tokens
+2026-12-15T08:51:44Z,git-http,svtech,0.2.0,Lightweight Git Smart HTTP backend for Grafana Git Sync
+2026-12-15T09:01:45Z,kamaji-crds,clastix,0.0.0+latest,Kamaji is the Hosted Control Plane Manager for Kubernetes.
