@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 22:21 UTC
+## Latest list — 2026-12-15 00:19 UTC
 
-New charts added between 2026-12-14 21:22 UTC and 2026-12-14 22:21 UTC.
+New charts added between 2026-12-14 23:20 UTC and 2026-12-15 00:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-14T22-21-36-044722Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T00-19-18-625163Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-14 21:39:07 | [uchiyomi](https://artifacthub.io/packages/helm/alekc/uchiyomi) | alekc | 0.1.0 | Self-hosted manga and webtoon reader with automatic downloads, scanlator prefer… |
-| 2026-12-14 21:54:50 | [autotouch-cli](https://artifacthub.io/packages/helm/autotouch/autotouch-cli) | autotouch | 0.1.0 | Official Helm chart for running the Autotouch AI CLI in Kubernetes as a CronJob… |
-| 2026-12-14 22:02:42 | [tubearchivist](https://artifacthub.io/packages/helm/quench-tubearchivist/tubearchivist) | quench-tubearchivist | 1.0.2026121400 | TubeArchivist: a self-hosted YouTube archive that subscribes to channels and pl… |
+| 2026-12-14 23:39:47 | [dawarich](https://artifacthub.io/packages/helm/quench-dawarich/dawarich) | quench-dawarich | 1.0.2026121500 | Dawarich, self-hosted location history (a Google Timeline replacement): web and… |
 
 ## Data source
 

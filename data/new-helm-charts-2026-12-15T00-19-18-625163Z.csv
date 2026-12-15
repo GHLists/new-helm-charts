@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-14T23:39:47Z,dawarich,quench-dawarich,1.0.2026121500,"Dawarich, self-hosted location history (a Google Timeline replacement): web and sidekiq on the QuenchWorks image, with the bundled PostgreSQL on the postgis image and Valkey (or external ones), migrations and seeds on every start, uploads on a PVC, the first admin and the Rails secret generated onc…"
