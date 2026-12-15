@@ -14,17 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 02:20 UTC
+## Latest list — 2026-12-15 03:18 UTC
 
-New charts added between 2026-12-15 01:20 UTC and 2026-12-15 02:20 UTC.
+New charts added between 2026-12-15 02:20 UTC and 2026-12-15 03:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T02-20-12-831507Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T03-18-55-23551Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 01:21:49 | [k8up](https://artifacthub.io/packages/helm/quench-k8up/k8up) | quench-k8up | 1.0.2026121500 | K8up, the Kubernetes backup operator: Schedule, Backup, Restore, Check and Prun… |
-| 2026-12-15 02:10:44 | [capsule](https://artifacthub.io/packages/helm/quench-capsule/capsule) | quench-capsule | 1.0.2026121500 | Capsule, the Kubernetes multi-tenancy operator: a Tenant groups namespaces unde… |
-| 2026-12-15 02:11:10 | [node-problem-detector](https://artifacthub.io/packages/helm/quench-node-problem-detector/node-problem-detector) | quench-node-problem-det… | 1.0.2026121500 | Kubernetes node-problem-detector as a DaemonSet: watches each node's kernel log… |
+| 2026-12-15 03:02:25 | [csi-driver-nfs](https://artifacthub.io/packages/helm/quench-csi-driver-nfs/csi-driver-nfs) | quench-csi-driver-nfs | 1.0.2026121500 | Kubernetes CSI driver for NFS: provisions PersistentVolumes as subdirectories o… |
+| 2026-12-15 03:02:42 | [local-path-provisioner](https://artifacthub.io/packages/helm/quench-local-path-provisioner/local-path-provisioner) | quench-local-path-provi… | 1.0.2026121500 | Rancher local-path-provisioner: dynamic hostPath PersistentVolumes on each node… |
 
 ## Data source
 

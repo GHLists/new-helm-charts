@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-15T03:02:25Z,csi-driver-nfs,quench-csi-driver-nfs,1.0.2026121500,"Kubernetes CSI driver for NFS: provisions PersistentVolumes as subdirectories of an existing NFS export and mounts them into pods. Hardened by QuenchWorks: built from source on Wolfi, CVE-gated, cosign-signed and pinned by digest."
+2026-12-15T03:02:42Z,local-path-provisioner,quench-local-path-provisioner,1.0.2026121500,"Rancher local-path-provisioner: dynamic hostPath PersistentVolumes on each node's local disk, with its StorageClass. The provisioner runs nonroot with no host access; a short-lived helper pod creates and removes each volume's directory. Hardened by QuenchWorks, built from source, CVE-gated, cosign-…"
