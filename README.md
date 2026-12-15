@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 05:19 UTC
+## Latest list — 2026-12-15 06:20 UTC
 
-New charts added between 2026-12-15 04:22 UTC and 2026-12-15 05:19 UTC.
+New charts added between 2026-12-15 05:19 UTC and 2026-12-15 06:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T05-19-43-579195Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T06-20-24-823197Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 04:42:34 | [csi-driver-smb](https://artifacthub.io/packages/helm/quench-csi-driver-smb/csi-driver-smb) | quench-csi-driver-smb | 1.0.2026121500 | Kubernetes CSI driver for SMB/CIFS: provisions PersistentVolumes as subdirector… |
-| 2026-12-15 04:42:43 | [samba](https://artifacthub.io/packages/helm/quench-samba/samba) | quench-samba | 1.0.2026121500 | Samba's smbd as a standalone SMB file server: one share on a PersistentVolume f… |
-| 2026-12-15 04:42:47 | [volsync](https://artifacthub.io/packages/helm/quench-volsync/volsync) | quench-volsync | 1.0.2026121500 | VolSync: asynchronous replication and backup of PersistentVolumeClaims through… |
+| 2026-12-15 05:34:40 | [backrest](https://artifacthub.io/packages/helm/quench-backrest/backrest) | quench-backrest | 1.0.2026121500 | Backrest: a web UI and scheduler for restic backups to local, S3, SFTP, B2 or r… |
 
 ## Data source
 

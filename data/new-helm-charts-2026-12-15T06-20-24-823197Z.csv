@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-15T05:34:40Z,backrest,quench-backrest,1.0.2026121500,"Backrest: a web UI and scheduler for restic backups to local, S3, SFTP, B2 or rclone repositories, with prune, check and restore from the browser. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
