@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 20:19 UTC
+## Latest list — 2026-12-15 21:19 UTC
 
-New charts added between 2026-12-15 19:19 UTC and 2026-12-15 20:19 UTC.
+New charts added between 2026-12-15 20:19 UTC and 2026-12-15 21:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T20-19-29-444074Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T21-19-29-901103Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 20:08:19 | [cellcast-agent](https://artifacthub.io/packages/helm/cellcast-agent/cellcast-agent) | cellcast-agent | 0.1.0 | In-cluster capacity reporter for a cellcast cell |
+| 2026-12-15 20:44:31 | [wekan](https://artifacthub.io/packages/helm/quench-wekan/wekan) | quench-wekan | 1.0.2026121600 | Wekan: open source kanban boards with swimlanes, checklists, labels, attachment… |
 
 ## Data source
 

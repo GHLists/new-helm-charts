@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-15T20:44:31Z,wekan,quench-wekan,1.0.2026121600,"Wekan: open source kanban boards with swimlanes, checklists, labels, attachments and a REST API, on a bundled MongoDB or your own. Hardened by QuenchWorks: nonroot, read-only root, CVE-gated, cosign-signed and pinned by digest."
