@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-15T20:08:19Z,cellcast-agent,cellcast-agent,0.1.0,In-cluster capacity reporter for a cellcast cell
