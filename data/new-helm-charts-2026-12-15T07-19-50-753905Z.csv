@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-15T06:25:12Z,juicefs-csi-driver,quench-juicefs-csi-driver,1.0.2026121500,"JuiceFS CSI driver: ReadWriteMany volumes from JuiceFS, a POSIX file system over object storage with metadata in Redis, PostgreSQL, MySQL or TiKV. Community edition. Hardened by QuenchWorks: built from source on Wolfi, CVE-gated, cosign-signed and pinned by digest."
+2026-12-15T07:16:36Z,pihole,quench-pihole,1.0.2026121500,"Pi-hole: network-wide DNS ad blocking with a web UI and API, blocklists (gravity), groups, local DNS records and a query log. Hardened by QuenchWorks: built from source on Wolfi, CVE-gated, cosign-signed and pinned by digest."

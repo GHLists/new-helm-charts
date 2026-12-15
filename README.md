@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 06:20 UTC
+## Latest list — 2026-12-15 07:19 UTC
 
-New charts added between 2026-12-15 05:19 UTC and 2026-12-15 06:20 UTC.
+New charts added between 2026-12-15 06:20 UTC and 2026-12-15 07:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T06-20-24-823197Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T07-19-50-753905Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 05:34:40 | [backrest](https://artifacthub.io/packages/helm/quench-backrest/backrest) | quench-backrest | 1.0.2026121500 | Backrest: a web UI and scheduler for restic backups to local, S3, SFTP, B2 or r… |
+| 2026-12-15 06:25:12 | [juicefs-csi-driver](https://artifacthub.io/packages/helm/quench-juicefs-csi-driver/juicefs-csi-driver) | quench-juicefs-csi-driv… | 1.0.2026121500 | JuiceFS CSI driver: ReadWriteMany volumes from JuiceFS, a POSIX file system ove… |
+| 2026-12-15 07:16:36 | [pihole](https://artifacthub.io/packages/helm/quench-pihole/pihole) | quench-pihole | 1.0.2026121500 | Pi-hole: network-wide DNS ad blocking with a web UI and API, blocklists (gravit… |
 
 ## Data source
 
