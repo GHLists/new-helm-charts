@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-15T04:42:34Z,csi-driver-smb,quench-csi-driver-smb,1.0.2026121500,"Kubernetes CSI driver for SMB/CIFS: provisions PersistentVolumes as subdirectories of an existing SMB share and mounts them into pods. Hardened by QuenchWorks: built from source on Wolfi, CVE-gated, cosign-signed and pinned by digest."
+2026-12-15T04:42:43Z,samba,quench-samba,1.0.2026121500,"Samba's smbd as a standalone SMB file server: one share on a PersistentVolume for the built-in smb account. Hardened by QuenchWorks: from Wolfi's samba-server packages, CVE-gated, cosign-signed and pinned by digest."
+2026-12-15T04:42:47Z,volsync,quench-volsync,1.0.2026121500,"VolSync: asynchronous replication and backup of PersistentVolumeClaims through CSI snapshots or clones, with rclone, restic, rsync and syncthing movers. Hardened by QuenchWorks: built from source on Wolfi, CVE-gated, cosign-signed and pinned by digest."

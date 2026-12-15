@@ -14,16 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 04:22 UTC
+## Latest list — 2026-12-15 05:19 UTC
 
-New charts added between 2026-12-15 03:18 UTC and 2026-12-15 04:22 UTC.
+New charts added between 2026-12-15 04:22 UTC and 2026-12-15 05:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T04-22-22-520834Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T05-19-43-579195Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 03:46:50 | [panopticum](https://artifacthub.io/packages/helm/panopticum/panopticum) | panopticum | 1.0.17 | A tool for developers and QA — web interface for viewing and managing database… |
-| 2026-12-15 03:57:01 | [snapshot-controller](https://artifacthub.io/packages/helm/quench-snapshot-controller/snapshot-controller) | quench-snapshot-control… | 1.0.2026121500 | Kubernetes CSI snapshot controller with the VolumeSnapshot CRDs: lets CSI drive… |
+| 2026-12-15 04:42:34 | [csi-driver-smb](https://artifacthub.io/packages/helm/quench-csi-driver-smb/csi-driver-smb) | quench-csi-driver-smb | 1.0.2026121500 | Kubernetes CSI driver for SMB/CIFS: provisions PersistentVolumes as subdirector… |
+| 2026-12-15 04:42:43 | [samba](https://artifacthub.io/packages/helm/quench-samba/samba) | quench-samba | 1.0.2026121500 | Samba's smbd as a standalone SMB file server: one share on a PersistentVolume f… |
+| 2026-12-15 04:42:47 | [volsync](https://artifacthub.io/packages/helm/quench-volsync/volsync) | quench-volsync | 1.0.2026121500 | VolSync: asynchronous replication and backup of PersistentVolumeClaims through… |
 
 ## Data source
 
