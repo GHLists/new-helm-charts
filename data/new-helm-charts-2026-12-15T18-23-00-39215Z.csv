@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-15T17:33:27Z,kuvasz-uptime,kuvasz-uptime,3.6.0,"A Helm chart for Kubernetes to install Kuvasz Uptime - An open-source, self-hosted uptime & SSL monitoring service with status pages"

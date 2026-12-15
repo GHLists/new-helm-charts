@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 17:19 UTC
+## Latest list — 2026-12-15 18:23 UTC
 
-New charts added between 2026-12-15 16:20 UTC and 2026-12-15 17:19 UTC.
+New charts added between 2026-12-15 17:19 UTC and 2026-12-15 18:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T17-19-03-401852Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T18-23-00-39215Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 16:59:58 | [grafana](https://artifacthub.io/packages/helm/wikimedia/grafana) | wikimedia | 0.0.1 | Grafana is an open-source analytics and visualization web application |
-| 2026-12-15 17:15:59 | [passbolt](https://artifacthub.io/packages/helm/quench-passbolt/passbolt) | quench-passbolt | 1.0.2026121500 | Passbolt CE: the open source password manager for teams, end-to-end encrypted w… |
+| 2026-12-15 17:33:27 | [kuvasz-uptime](https://artifacthub.io/packages/helm/kuvasz-uptime/kuvasz-uptime) | kuvasz-uptime | 3.6.0 | A Helm chart for Kubernetes to install Kuvasz Uptime - An open-source, self-hos… |
 
 ## Data source
 
