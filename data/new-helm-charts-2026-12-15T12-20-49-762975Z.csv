@@ -1,0 +1,12 @@
+created_at,chart,repository,version,description
+2026-12-15T11:35:29Z,akp-prereqs,appscode,2026.11.15,"What the ace chart does not make for AKP v2 (ProductLine AKP, v2_only) on a cluster without KubeDB, cert-manager or lib-selfhost - Postgres 18, Casdoor, the NATS operator-mode identities and a self-signed gateway certificate"
+2026-12-15T11:35:29Z,casdoor,appscode,2026.11.15,"Casdoor, the identity provider behind AKP, the Trust Console and the patch console"
+2026-12-15T11:35:29Z,kubepatch,appscode,2026.11.15,"Kubepatch, the patch console and AKP v2 (identity mode v2_only) with Casdoor, behind one host"
+2026-12-15T11:35:29Z,learn-ui,appscode,2026.11.15,A Helm chart for Kubernetes
+2026-12-15T11:35:29Z,patch-console-api,appscode,2026.11.15,Patch console hub: the API and the event ingest of the patch console
+2026-12-15T11:35:29Z,patch-console-ui,appscode,2026.11.15,Patch console UI
+2026-12-15T11:35:29Z,selfhost-api,appscode,2026.11.15,ACE selfhost installer API server
+2026-12-15T11:35:29Z,trust-console-api,appscode,2026.11.15,Trust Console hub: the API of the Trust Console
+2026-12-15T11:35:29Z,trust-console-ui,appscode,2026.11.15,Trust Console UI
+2026-12-15T11:35:29Z,trustconsole,appscode,2026.11.15,"Trust Console next to AKP v2 (identity mode v2_only), with iam on one Casdoor, OpenFGA, Valkey and the platform UIs"
+2026-12-15T12:15:49Z,goldilocks,quench-goldilocks,1.0.2026121500,"Goldilocks: creates recommendation-only VerticalPodAutoscalers per namespace and shows the CPU and memory requests they recommend in a dashboard. Hardened by QuenchWorks: built from source, nonroot, read-only rootfs, CVE-gated, cosign-signed and pinned by digest."
