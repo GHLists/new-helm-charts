@@ -14,25 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 12:20 UTC
+## Latest list — 2026-12-15 13:20 UTC
 
-New charts added between 2026-12-15 11:19 UTC and 2026-12-15 12:20 UTC.
+New charts added between 2026-12-15 12:20 UTC and 2026-12-15 13:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T12-20-49-762975Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-15T13-20-44-426631Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 11:35:29 | [akp-prereqs](https://artifacthub.io/packages/helm/appscode/akp-prereqs) | appscode | 2026.11.15 | What the ace chart does not make for AKP v2 (ProductLine AKP, v2_only) on a clu… |
-| 2026-12-15 11:35:29 | [casdoor](https://artifacthub.io/packages/helm/appscode/casdoor) | appscode | 2026.11.15 | Casdoor, the identity provider behind AKP, the Trust Console and the patch cons… |
-| 2026-12-15 11:35:29 | [kubepatch](https://artifacthub.io/packages/helm/appscode/kubepatch) | appscode | 2026.11.15 | Kubepatch, the patch console and AKP v2 (identity mode v2_only) with Casdoor, b… |
-| 2026-12-15 11:35:29 | [learn-ui](https://artifacthub.io/packages/helm/appscode/learn-ui) | appscode | 2026.11.15 | A Helm chart for Kubernetes |
-| 2026-12-15 11:35:29 | [patch-console-api](https://artifacthub.io/packages/helm/appscode/patch-console-api) | appscode | 2026.11.15 | Patch console hub: the API and the event ingest of the patch console |
-| 2026-12-15 11:35:29 | [patch-console-ui](https://artifacthub.io/packages/helm/appscode/patch-console-ui) | appscode | 2026.11.15 | Patch console UI |
-| 2026-12-15 11:35:29 | [selfhost-api](https://artifacthub.io/packages/helm/appscode/selfhost-api) | appscode | 2026.11.15 | ACE selfhost installer API server |
-| 2026-12-15 11:35:29 | [trust-console-api](https://artifacthub.io/packages/helm/appscode/trust-console-api) | appscode | 2026.11.15 | Trust Console hub: the API of the Trust Console |
-| 2026-12-15 11:35:29 | [trust-console-ui](https://artifacthub.io/packages/helm/appscode/trust-console-ui) | appscode | 2026.11.15 | Trust Console UI |
-| 2026-12-15 11:35:29 | [trustconsole](https://artifacthub.io/packages/helm/appscode/trustconsole) | appscode | 2026.11.15 | Trust Console next to AKP v2 (identity mode v2_only), with iam on one Casdoor,… |
-| 2026-12-15 12:15:49 | [goldilocks](https://artifacthub.io/packages/helm/quench-goldilocks/goldilocks) | quench-goldilocks | 1.0.2026121500 | Goldilocks: creates recommendation-only VerticalPodAutoscalers per namespace an… |
+| 2026-12-15 12:31:24 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-15 12:55:50 | [stalwart](https://artifacthub.io/packages/helm/quench-stalwart/stalwart) | quench-stalwart | 1.0.2026121500 | Stalwart: an all-in-one mail and collaboration server (SMTP, IMAP, JMAP, POP3,… |
 
 ## Data source
 
