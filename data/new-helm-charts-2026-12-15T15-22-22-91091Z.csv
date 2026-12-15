@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-15T14:25:25Z,headlamp-gui,syntasso,0.39.0,SKE GUI based on Headlamp. The new SKE GUI installs through the ske-operator chart (guiIntegration).
+2026-12-15T14:39:13Z,unoom,quench-unoom,1.0.2026121500,"unoom: finds Kubernetes containers OOM killed by, or living at, their memory limits. An agent DaemonSet reads cgroup memory, peaks and OOM kills (v2 or v1) on every node; the operator writes a MemoryReport per workload, records Events, alerts through Alertmanager, exports Prometheus and OTLP metric…"
+2026-12-15T14:55:25Z,deletesense,deletesense-helm,1.0.0,Preview and guard Kubernetes resource deletions
