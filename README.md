@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 03:21 UTC
+## Latest list — 2026-12-16 04:22 UTC
 
-New charts added between 2026-12-16 02:22 UTC and 2026-12-16 03:21 UTC.
+New charts added between 2026-12-16 03:21 UTC and 2026-12-16 04:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T03-21-51-531258Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T04-22-08-978228Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 02:39:34 | [verdaccio](https://artifacthub.io/packages/helm/quench-verdaccio/verdaccio) | quench-verdaccio | 1.0.2026121700 | Verdaccio: a private npm registry and caching proxy for npmjs, with users from… |
+| 2026-12-16 03:30:01 | [pypiserver](https://artifacthub.io/packages/helm/quench-pypiserver/pypiserver) | quench-pypiserver | 1.0.2026121700 | pypiserver: a minimal PyPI-compatible index for private Python packages, with u… |
+| 2026-12-16 04:20:24 | [reposilite](https://artifacthub.io/packages/helm/quench-reposilite/reposilite) | quench-reposilite | 1.0.2026121700 | Reposilite: a lightweight Maven repository manager that hosts and proxies Maven… |
 
 ## Data source
 
