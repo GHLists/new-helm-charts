@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-16T19:29:05Z,nudgebee-oss,openshift,1.16.0,Nudgebee control plane and the agent that connects the cluster hosting it.
