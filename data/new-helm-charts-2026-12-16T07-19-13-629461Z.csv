@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-16T06:42:00Z,druid,quench-druid,1.0.2026121700,"Apache Druid: a real-time analytics database for fast OLAP queries over event data. Single-server layout: coordinator (as overlord), broker, historical, indexer, router and ZooKeeper in one pod. Hardened by QuenchWorks: nonroot, read-only root, no shell, CVE-gated, cosign-signed and pinned by diges…"

@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 06:20 UTC
+## Latest list — 2026-12-16 07:19 UTC
 
-New charts added between 2026-12-16 05:21 UTC and 2026-12-16 06:20 UTC.
+New charts added between 2026-12-16 06:20 UTC and 2026-12-16 07:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T06-20-21-942147Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T07-19-13-629461Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 05:52:13 | [kellnr](https://artifacthub.io/packages/helm/quench-kellnr/kellnr) | quench-kellnr | 1.0.2026121700 | Kellnr: a private crate registry for Rust (cargo publish, sparse index, crates.… |
+| 2026-12-16 06:42:00 | [druid](https://artifacthub.io/packages/helm/quench-druid/druid) | quench-druid | 1.0.2026121700 | Apache Druid: a real-time analytics database for fast OLAP queries over event d… |
 
 ## Data source
 
