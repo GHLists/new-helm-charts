@@ -14,16 +14,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 09:21 UTC
+## Latest list — 2026-12-16 12:20 UTC
 
-New charts added between 2026-12-16 08:20 UTC and 2026-12-16 09:21 UTC.
+New charts added between 2026-12-16 11:19 UTC and 2026-12-16 12:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T09-21-32-382195Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T12-20-38-682581Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 08:26:25 | [apicurio-registry](https://artifacthub.io/packages/helm/quench-apicurio-registry/apicurio-registry) | quench-apicurio-registry | 1.0.2026121800 | Apicurio Registry, the API and schema registry: Avro, Protobuf, JSON Schema, Op… |
-| 2026-12-16 09:17:11 | [janusgraph](https://artifacthub.io/packages/helm/quench-janusgraph/janusgraph) | quench-janusgraph | 1.0.2026121800 | JanusGraph Server, the distributed graph database queried with Apache TinkerPop… |
+| 2026-12-16 11:28:40 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-16 11:40:44 | [hlo-allocator](https://artifacthub.io/packages/helm/eclipse-aerios/hlo-allocator) | eclipse-aerios | 3.0.0 | A Helm chart for Kubernetes |
+| 2026-12-16 11:40:44 | [hlo-data-aggregator](https://artifacthub.io/packages/helm/eclipse-aerios/hlo-data-aggregator) | eclipse-aerios | 3.0.0 | A Helm chart for Kubernetes |
+| 2026-12-16 11:40:44 | [hlo-deployment-engine](https://artifacthub.io/packages/helm/eclipse-aerios/hlo-deployment-engine) | eclipse-aerios | 3.0.0 | A Helm chart for Kubernetes |
+| 2026-12-16 11:40:44 | [hlo-fe-engine](https://artifacthub.io/packages/helm/eclipse-aerios/hlo-fe-engine) | eclipse-aerios | 3.0.0 | A Helm chart for Kubernetes |
 
 ## Data source
 
