@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 20:20 UTC
+## Latest list — 2026-12-16 21:19 UTC
 
-New charts added between 2026-12-16 19:19 UTC and 2026-12-16 20:20 UTC.
+New charts added between 2026-12-16 20:20 UTC and 2026-12-16 21:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T20-20-09-932002Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T21-19-04-309221Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 19:29:05 | [nudgebee-oss](https://artifacthub.io/packages/helm/openshift/nudgebee-oss) | openshift | 1.16.0 | Nudgebee control plane and the agent that connects the cluster hosting it. |
+| 2026-12-16 20:21:08 | [otel-swissknife](https://artifacthub.io/packages/helm/otel-swissknife/otel-swissknife) | otel-swissknife | 0.0.1 | An OTLP proxy you put in the middle of a telemetry flow; it forwards to one or… |
+| 2026-12-16 20:37:02 | [clont](https://artifacthub.io/packages/helm/clont/clont) | clont | 0.6.0 | Read-only monitoring and FinOps agent for AWS, VMware and Kubernetes |
 
 ## Data source
 
