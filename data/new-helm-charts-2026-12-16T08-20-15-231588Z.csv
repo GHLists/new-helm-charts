@@ -1,0 +1,7 @@
+created_at,chart,repository,version,description
+2026-12-16T07:45:10Z,cloudnative-pg-crds,foomo,0.1.0,CloudNativePG Custom Resource Definitions
+2026-12-16T07:45:10Z,envoy-gateway-crds,foomo,0.1.0,"Envoy Gateway core Custom Resource Definitions (Backend, EnvoyProxy, HTTPRouteFilter)"
+2026-12-16T07:45:10Z,envoy-gateway-policy-crds,foomo,0.1.0,"Envoy Gateway policy Custom Resource Definitions (BackendTrafficPolicy, ClientTrafficPolicy, EnvoyExtensionPolicy, EnvoyPatchPolicy, SecurityPolicy)"
+2026-12-16T07:45:10Z,external-secrets-crds,foomo,0.1.0,External Secrets Operator Custom Resource Definitions
+2026-12-16T07:45:11Z,gateway-api-crds,foomo,0.1.0,Gateway API Custom Resource Definitions (standard channel)
+2026-12-16T07:45:11Z,mongodb-kubernetes-crds,foomo,0.1.0,MongoDB Controllers for Kubernetes Custom Resource Definitions

@@ -14,15 +14,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 07:19 UTC
+## Latest list — 2026-12-16 08:20 UTC
 
-New charts added between 2026-12-16 06:20 UTC and 2026-12-16 07:19 UTC.
+New charts added between 2026-12-16 07:19 UTC and 2026-12-16 08:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T07-19-13-629461Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T08-20-15-231588Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 06:42:00 | [druid](https://artifacthub.io/packages/helm/quench-druid/druid) | quench-druid | 1.0.2026121700 | Apache Druid: a real-time analytics database for fast OLAP queries over event d… |
+| 2026-12-16 07:45:10 | [cloudnative-pg-crds](https://artifacthub.io/packages/helm/foomo/cloudnative-pg-crds) | foomo | 0.1.0 | CloudNativePG Custom Resource Definitions |
+| 2026-12-16 07:45:10 | [envoy-gateway-crds](https://artifacthub.io/packages/helm/foomo/envoy-gateway-crds) | foomo | 0.1.0 | Envoy Gateway core Custom Resource Definitions (Backend, EnvoyProxy, HTTPRouteF… |
+| 2026-12-16 07:45:10 | [envoy-gateway-policy-crds](https://artifacthub.io/packages/helm/foomo/envoy-gateway-policy-crds) | foomo | 0.1.0 | Envoy Gateway policy Custom Resource Definitions (BackendTrafficPolicy, ClientT… |
+| 2026-12-16 07:45:10 | [external-secrets-crds](https://artifacthub.io/packages/helm/foomo/external-secrets-crds) | foomo | 0.1.0 | External Secrets Operator Custom Resource Definitions |
+| 2026-12-16 07:45:11 | [gateway-api-crds](https://artifacthub.io/packages/helm/foomo/gateway-api-crds) | foomo | 0.1.0 | Gateway API Custom Resource Definitions (standard channel) |
+| 2026-12-16 07:45:11 | [mongodb-kubernetes-crds](https://artifacthub.io/packages/helm/foomo/mongodb-kubernetes-crds) | foomo | 0.1.0 | MongoDB Controllers for Kubernetes Custom Resource Definitions |
 
 ## Data source
 
