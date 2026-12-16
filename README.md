@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 02:22 UTC
+## Latest list — 2026-12-16 03:21 UTC
 
-New charts added between 2026-12-16 01:19 UTC and 2026-12-16 02:22 UTC.
+New charts added between 2026-12-16 02:22 UTC and 2026-12-16 03:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T02-22-04-231517Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T03-21-51-531258Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 01:48:23 | [athens](https://artifacthub.io/packages/helm/quench-athens/athens) | quench-athens | 1.0.2026121700 | Athens: a Go module proxy and cache (a GOPROXY server) on a disk volume, fetchi… |
+| 2026-12-16 02:39:34 | [verdaccio](https://artifacthub.io/packages/helm/quench-verdaccio/verdaccio) | quench-verdaccio | 1.0.2026121700 | Verdaccio: a private npm registry and caching proxy for npmjs, with users from… |
 
 ## Data source
 

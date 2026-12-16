@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-16T02:39:34Z,verdaccio,quench-verdaccio,1.0.2026121700,"Verdaccio: a private npm registry and caching proxy for npmjs, with users from an htpasswd Secret and self-registration off. Hardened by QuenchWorks: nonroot, read-only root, no shell, CVE-gated, cosign-signed and pinned by digest."
