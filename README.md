@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 14:22 UTC
+## Latest list — 2026-12-16 15:19 UTC
 
-New charts added between 2026-12-16 13:18 UTC and 2026-12-16 14:22 UTC.
+New charts added between 2026-12-16 14:22 UTC and 2026-12-16 15:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T14-22-35-854317Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T15-19-14-346154Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 13:33:24 | [wazuh](https://artifacthub.io/packages/helm/quench-wazuh/wazuh) | quench-wazuh | 1.0.2026121600 | Wazuh SIEM and XDR: the indexer and the manager (agent listener, analysis engin… |
-| 2026-12-16 13:35:49 | [tracegres-chart](https://artifacthub.io/packages/helm/tracegres/tracegres-chart) | tracegres | 0.1.0 | LLM tracing, scores, prompts and experiments on your own Postgres |
+| 2026-12-16 15:16:56 | [tracegres](https://artifacthub.io/packages/helm/tracegres/tracegres) | tracegres | 0.1.1 | LLM tracing, scores, prompts and experiments on your own Postgres |
 
 ## Data source
 
