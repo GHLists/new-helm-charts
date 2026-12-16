@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 04:22 UTC
+## Latest list — 2026-12-16 06:20 UTC
 
-New charts added between 2026-12-16 03:21 UTC and 2026-12-16 04:22 UTC.
+New charts added between 2026-12-16 05:21 UTC and 2026-12-16 06:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T04-22-08-978228Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T06-20-21-942147Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 03:30:01 | [pypiserver](https://artifacthub.io/packages/helm/quench-pypiserver/pypiserver) | quench-pypiserver | 1.0.2026121700 | pypiserver: a minimal PyPI-compatible index for private Python packages, with u… |
-| 2026-12-16 04:20:24 | [reposilite](https://artifacthub.io/packages/helm/quench-reposilite/reposilite) | quench-reposilite | 1.0.2026121700 | Reposilite: a lightweight Maven repository manager that hosts and proxies Maven… |
+| 2026-12-16 05:52:13 | [kellnr](https://artifacthub.io/packages/helm/quench-kellnr/kellnr) | quench-kellnr | 1.0.2026121700 | Kellnr: a private crate registry for Rust (cargo publish, sparse index, crates.… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-16T05:52:13Z,kellnr,quench-kellnr,1.0.2026121700,"Kellnr: a private crate registry for Rust (cargo publish, sparse index, crates.io proxy, web UI). Hardened by QuenchWorks: nonroot, read-only root, no shell, CVE-gated, cosign-signed and pinned by digest."
