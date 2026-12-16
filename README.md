@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 23:22 UTC
+## Latest list — 2026-12-16 01:19 UTC
 
-New charts added between 2026-12-15 22:19 UTC and 2026-12-15 23:22 UTC.
+New charts added between 2026-12-16 00:20 UTC and 2026-12-16 01:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-15T23-22-47-498152Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T01-19-46-296285Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-15 23:17:47 | [ocis](https://artifacthub.io/packages/helm/quench-ocis/ocis) | quench-ocis | 1.0.2026121700 | ownCloud Infinite Scale (oCIS): file sync and sharing with spaces, versions, We… |
+| 2026-12-16 00:57:34 | [karma](https://artifacthub.io/packages/helm/quench-karma/karma) | quench-karma | 1.0.2026121700 | karma: a dashboard for Prometheus Alertmanager that groups, filters and silence… |
 
 ## Data source
 

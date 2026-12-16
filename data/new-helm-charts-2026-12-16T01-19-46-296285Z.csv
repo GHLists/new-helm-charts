@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-16T00:57:34Z,karma,quench-karma,1.0.2026121700,"karma: a dashboard for Prometheus Alertmanager that groups, filters and silences alerts from one or many Alertmanagers, with an optional bundled Alertmanager. Hardened by QuenchWorks: nonroot, read-only root, no shell, CVE-gated, cosign-signed and pinned by digest."
