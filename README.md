@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 16:22 UTC
+## Latest list — 2026-12-16 17:22 UTC
 
-New charts added between 2026-12-16 15:19 UTC and 2026-12-16 16:22 UTC.
+New charts added between 2026-12-16 16:22 UTC and 2026-12-16 17:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T16-22-40-552689Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T17-22-16-182893Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 16:01:39 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-16 16:59:36 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-16 17:11:54 | [cerebra](https://artifacthub.io/packages/helm/cerebra/cerebra) | cerebra | 0.1.0 | Web administration for Elasticsearch and OpenSearch clusters |
 
 ## Data source
 
