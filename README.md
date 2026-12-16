@@ -14,20 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 08:20 UTC
+## Latest list — 2026-12-16 09:21 UTC
 
-New charts added between 2026-12-16 07:19 UTC and 2026-12-16 08:20 UTC.
+New charts added between 2026-12-16 08:20 UTC and 2026-12-16 09:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-16T08-20-15-231588Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-16T09-21-32-382195Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 07:45:10 | [cloudnative-pg-crds](https://artifacthub.io/packages/helm/foomo/cloudnative-pg-crds) | foomo | 0.1.0 | CloudNativePG Custom Resource Definitions |
-| 2026-12-16 07:45:10 | [envoy-gateway-crds](https://artifacthub.io/packages/helm/foomo/envoy-gateway-crds) | foomo | 0.1.0 | Envoy Gateway core Custom Resource Definitions (Backend, EnvoyProxy, HTTPRouteF… |
-| 2026-12-16 07:45:10 | [envoy-gateway-policy-crds](https://artifacthub.io/packages/helm/foomo/envoy-gateway-policy-crds) | foomo | 0.1.0 | Envoy Gateway policy Custom Resource Definitions (BackendTrafficPolicy, ClientT… |
-| 2026-12-16 07:45:10 | [external-secrets-crds](https://artifacthub.io/packages/helm/foomo/external-secrets-crds) | foomo | 0.1.0 | External Secrets Operator Custom Resource Definitions |
-| 2026-12-16 07:45:11 | [gateway-api-crds](https://artifacthub.io/packages/helm/foomo/gateway-api-crds) | foomo | 0.1.0 | Gateway API Custom Resource Definitions (standard channel) |
-| 2026-12-16 07:45:11 | [mongodb-kubernetes-crds](https://artifacthub.io/packages/helm/foomo/mongodb-kubernetes-crds) | foomo | 0.1.0 | MongoDB Controllers for Kubernetes Custom Resource Definitions |
+| 2026-12-16 08:26:25 | [apicurio-registry](https://artifacthub.io/packages/helm/quench-apicurio-registry/apicurio-registry) | quench-apicurio-registry | 1.0.2026121800 | Apicurio Registry, the API and schema registry: Avro, Protobuf, JSON Schema, Op… |
+| 2026-12-16 09:17:11 | [janusgraph](https://artifacthub.io/packages/helm/quench-janusgraph/janusgraph) | quench-janusgraph | 1.0.2026121800 | JanusGraph Server, the distributed graph database queried with Apache TinkerPop… |
 
 ## Data source
 
