@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-16T01:48:23Z,athens,quench-athens,1.0.2026121700,"Athens: a Go module proxy and cache (a GOPROXY server) on a disk volume, fetching modules from their origin with the go command and git. Hardened by QuenchWorks: nonroot, read-only root, CVE-gated, cosign-signed and pinned by digest."
