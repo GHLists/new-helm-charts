@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 12:20 UTC
+## Latest list — 2026-12-17 13:19 UTC
 
-New charts added between 2026-12-17 11:22 UTC and 2026-12-17 12:20 UTC.
+New charts added between 2026-12-17 12:20 UTC and 2026-12-17 13:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T12-20-52-140128Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T13-19-30-572447Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 11:31:24 | [unevict](https://artifacthub.io/packages/helm/quench-unevict/unevict) | quench-unevict | 1.0.2026121700 | unevict: finds Kubernetes pods the kubelet evicted for, or that live close to,… |
+| 2026-12-17 12:38:25 | [hangar](https://artifacthub.io/packages/helm/hangar-registry/hangar) | hangar-registry | 0.14.0 | Hangar, a self-hosted package registry: Docker/OCI, npm, Maven, PyPI, NuGet, Go… |
+| 2026-12-17 13:07:36 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 

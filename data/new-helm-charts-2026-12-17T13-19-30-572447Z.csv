@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-17T12:38:25Z,hangar,hangar-registry,0.14.0,"Hangar, a self-hosted package registry: Docker/OCI, npm, Maven, PyPI, NuGet, Go modules, Helm, Cargo, Composer, RubyGems, Conda, APT, RPM, Ansible collections, Terraform, Hugging Face models, MCP server registries and raw repositories behind one stateless, horizontally scalable server."
+2026-12-17T13:07:36Z,kratix,syntasso,0.0.1,A Helm chart for installing Kratix (https://kratix.io)
