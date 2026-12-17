@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-17T08:11:24Z,zammad,quench-zammad,1.0.2026121700,"Zammad helpdesk and ticketing system (email, chat, phone and social channels in one queue, with a knowledge base) on the QuenchWorks image: built from source, CVE-gated, cosign-signed and pinned by digest. Runs upstream's process split (init, rails server, websocket server, scheduler, nginx) with b…"

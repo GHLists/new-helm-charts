@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 05:20 UTC
+## Latest list — 2026-12-17 08:18 UTC
 
-New charts added between 2026-12-17 04:19 UTC and 2026-12-17 05:20 UTC.
+New charts added between 2026-12-17 07:22 UTC and 2026-12-17 08:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T05-20-57-389583Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T08-18-56-417786Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 04:48:34 | [ai-stack](https://artifacthub.io/packages/helm/quench-ai-stack/ai-stack) | quench-ai-stack | 1.0.2026121700 | Self-hosted AI stack: llm-stack (Ollama runs the models, LiteLLM serves them th… |
+| 2026-12-17 08:11:24 | [zammad](https://artifacthub.io/packages/helm/quench-zammad/zammad) | quench-zammad | 1.0.2026121700 | Zammad helpdesk and ticketing system (email, chat, phone and social channels in… |
 
 ## Data source
 
