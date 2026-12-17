@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-17T03:55:10Z,marimo,quench-marimo,1.0.2026121700,"marimo: a reactive Python notebook stored as plain .py files, run as an editing server behind a token. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-17T04:09:08Z,aster,aster,0.1.0-alpha.1,"Git-backed SQL notebooks: API server, browser UI, terminal client and the metadata reconcile controller."

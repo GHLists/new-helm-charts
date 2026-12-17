@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 00:22 UTC
+## Latest list — 2026-12-17 04:19 UTC
 
-New charts added between 2026-12-16 23:21 UTC and 2026-12-17 00:22 UTC.
+New charts added between 2026-12-17 03:20 UTC and 2026-12-17 04:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T00-22-59-247701Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T04-19-31-511021Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-16 23:57:42 | [kube-term](https://artifacthub.io/packages/helm/kube-term/kube-term) | kube-term | 1.0.0 | Runs a terminal in cluster with kubectl, helm, k9s, and useful shell utils. |
+| 2026-12-17 03:55:10 | [marimo](https://artifacthub.io/packages/helm/quench-marimo/marimo) | quench-marimo | 1.0.2026121700 | marimo: a reactive Python notebook stored as plain .py files, run as an editing… |
+| 2026-12-17 04:09:08 | [aster](https://artifacthub.io/packages/helm/aster/aster) | aster | 0.1.0-alpha.1 | Git-backed SQL notebooks: API server, browser UI, terminal client and the metad… |
 
 ## Data source
 
