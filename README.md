@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 09:21 UTC
+## Latest list — 2026-12-17 10:20 UTC
 
-New charts added between 2026-12-17 08:18 UTC and 2026-12-17 09:21 UTC.
+New charts added between 2026-12-17 09:21 UTC and 2026-12-17 10:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T09-21-10-896348Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T10-20-27-576231Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 08:23:59 | [ambit](https://artifacthub.io/packages/helm/ambit/ambit) | ambit | 0.6.0 | The enterprise control proxy for AI agents, built on agentgateway. |
-| 2026-12-17 08:24:00 | [ambit-crds](https://artifacthub.io/packages/helm/ambit-crds/ambit-crds) | ambit-crds | 0.2.1 | CRDs for Ambit. Install before the ambit chart. |
-| 2026-12-17 09:15:44 | [lodia](https://artifacthub.io/packages/helm/lodia/lodia) | lodia | 0.1.0-alpha.5 | Hosted Kubernetes control planes, as pods on a management cluster: one ControlP… |
+| 2026-12-17 10:02:01 | [marmot-kubernetes-tools](https://artifacthub.io/packages/helm/marmot/marmot-kubernetes-tools) | marmot | 0.1.0 | Grants a Marmot runner exactly the access the Kubernetes plugin's tools need, a… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-17T10:02:01Z,marmot-kubernetes-tools,marmot,0.1.0,"Grants a Marmot runner exactly the access the Kubernetes plugin's tools need, and an admission policy that holds it to those changes."
