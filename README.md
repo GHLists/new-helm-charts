@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 10:20 UTC
+## Latest list — 2026-12-17 12:20 UTC
 
-New charts added between 2026-12-17 09:21 UTC and 2026-12-17 10:20 UTC.
+New charts added between 2026-12-17 11:22 UTC and 2026-12-17 12:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T10-20-27-576231Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T12-20-52-140128Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 10:02:01 | [marmot-kubernetes-tools](https://artifacthub.io/packages/helm/marmot/marmot-kubernetes-tools) | marmot | 0.1.0 | Grants a Marmot runner exactly the access the Kubernetes plugin's tools need, a… |
+| 2026-12-17 11:31:24 | [unevict](https://artifacthub.io/packages/helm/quench-unevict/unevict) | quench-unevict | 1.0.2026121700 | unevict: finds Kubernetes pods the kubelet evicted for, or that live close to,… |
 
 ## Data source
 

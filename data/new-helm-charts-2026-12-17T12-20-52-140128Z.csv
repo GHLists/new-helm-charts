@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-17T11:31:24Z,unevict,quench-unevict,1.0.2026121700,"unevict: finds Kubernetes pods the kubelet evicted for, or that live close to, their ephemeral-storage limits. One operator Deployment, no node agent: it reads every node's kubelet stats through the API server, names the check behind each eviction (emptyDir sizeLimit, the pod's total, a container's…"
