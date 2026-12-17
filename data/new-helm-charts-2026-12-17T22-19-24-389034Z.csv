@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-17T21:37:05Z,bulwark,cfi2017,0.1.0,"A self-hosted webmail, calendar, contacts, and files client for the Stalwart mail server."
+2026-12-17T21:37:05Z,cliproxyapi,cfi2017,0.1.0,"OpenAI-compatible LLM gateway (CLIProxyAPI) with OAuth credential management, its management dashboard, and a bundled PostgreSQL database."
+2026-12-17T21:37:05Z,stalwart,cfi2017,0.1.0,"All-in-one secure mail & collaboration server (SMTP, IMAP, JMAP) with web administration."

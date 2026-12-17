@@ -14,16 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 21:21 UTC
+## Latest list — 2026-12-17 22:19 UTC
 
-New charts added between 2026-12-17 20:21 UTC and 2026-12-17 21:21 UTC.
+New charts added between 2026-12-17 21:21 UTC and 2026-12-17 22:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T21-21-37-738595Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T22-19-24-389034Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 20:45:30 | [cluster-gitlab-runner](https://artifacthub.io/packages/helm/startx/cluster-gitlab-runner) | startx | 12.45.0 | Helm chart used to configure Gitlab-runner at the cluster level |
-| 2026-12-17 20:45:31 | [cluster-ocs](https://artifacthub.io/packages/helm/startx/cluster-ocs) | startx | 11.7.97 | Helm chart used to configure Openshift Container Storage at the cluster level |
+| 2026-12-17 21:37:05 | [bulwark](https://artifacthub.io/packages/helm/cfi2017/bulwark) | cfi2017 | 0.1.0 | A self-hosted webmail, calendar, contacts, and files client for the Stalwart ma… |
+| 2026-12-17 21:37:05 | [cliproxyapi](https://artifacthub.io/packages/helm/cfi2017/cliproxyapi) | cfi2017 | 0.1.0 | OpenAI-compatible LLM gateway (CLIProxyAPI) with OAuth credential management, i… |
+| 2026-12-17 21:37:05 | [stalwart](https://artifacthub.io/packages/helm/cfi2017/stalwart) | cfi2017 | 0.1.0 | All-in-one secure mail & collaboration server (SMTP, IMAP, JMAP) with web admin… |
 
 ## Data source
 
