@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 04:19 UTC
+## Latest list — 2026-12-17 05:20 UTC
 
-New charts added between 2026-12-17 03:20 UTC and 2026-12-17 04:19 UTC.
+New charts added between 2026-12-17 04:19 UTC and 2026-12-17 05:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T04-19-31-511021Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T05-20-57-389583Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 03:55:10 | [marimo](https://artifacthub.io/packages/helm/quench-marimo/marimo) | quench-marimo | 1.0.2026121700 | marimo: a reactive Python notebook stored as plain .py files, run as an editing… |
-| 2026-12-17 04:09:08 | [aster](https://artifacthub.io/packages/helm/aster/aster) | aster | 0.1.0-alpha.1 | Git-backed SQL notebooks: API server, browser UI, terminal client and the metad… |
+| 2026-12-17 04:48:34 | [ai-stack](https://artifacthub.io/packages/helm/quench-ai-stack/ai-stack) | quench-ai-stack | 1.0.2026121700 | Self-hosted AI stack: llm-stack (Ollama runs the models, LiteLLM serves them th… |
 
 ## Data source
 
