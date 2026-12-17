@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 14:22 UTC
+## Latest list — 2026-12-17 15:19 UTC
 
-New charts added between 2026-12-17 13:19 UTC and 2026-12-17 14:22 UTC.
+New charts added between 2026-12-17 14:22 UTC and 2026-12-17 15:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T14-22-30-625689Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T15-19-22-015273Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 14:10:28 | [sdrangel](https://artifacthub.io/packages/helm/chrisfu/sdrangel) | chrisfu | 0.1.0 | Headless SDRangel (sdrangelsrv) software defined radio server for Kubernetes, w… |
-| 2026-12-17 14:22:02 | [mocklet](https://artifacthub.io/packages/helm/mocklet/mocklet) | mocklet | 1.0.0 | Self-hosted Mocklet server (HAR-based API mocking service) |
-| 2026-12-17 14:22:02 | [mocklet-runner](https://artifacthub.io/packages/helm/mocklet-runner/mocklet-runner) | mocklet-runner | 1.0.0 | Mocklet hybrid runner - serves a Mocklet Cloud workspace's mocks inside your ne… |
+| 2026-12-17 14:32:23 | [kure](https://artifacthub.io/packages/helm/kure-monitor/kure) | kure-monitor | 2.6.4 | Kubernetes AI observability platform with proactive AI Advice, security scannin… |
 
 ## Data source
 
