@@ -14,16 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 13:19 UTC
+## Latest list — 2026-12-17 14:22 UTC
 
-New charts added between 2026-12-17 12:20 UTC and 2026-12-17 13:19 UTC.
+New charts added between 2026-12-17 13:19 UTC and 2026-12-17 14:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T13-19-30-572447Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T14-22-30-625689Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 12:38:25 | [hangar](https://artifacthub.io/packages/helm/hangar-registry/hangar) | hangar-registry | 0.14.0 | Hangar, a self-hosted package registry: Docker/OCI, npm, Maven, PyPI, NuGet, Go… |
-| 2026-12-17 13:07:36 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-17 14:10:28 | [sdrangel](https://artifacthub.io/packages/helm/chrisfu/sdrangel) | chrisfu | 0.1.0 | Headless SDRangel (sdrangelsrv) software defined radio server for Kubernetes, w… |
+| 2026-12-17 14:22:02 | [mocklet](https://artifacthub.io/packages/helm/mocklet/mocklet) | mocklet | 1.0.0 | Self-hosted Mocklet server (HAR-based API mocking service) |
+| 2026-12-17 14:22:02 | [mocklet-runner](https://artifacthub.io/packages/helm/mocklet-runner/mocklet-runner) | mocklet-runner | 1.0.0 | Mocklet hybrid runner - serves a Mocklet Cloud workspace's mocks inside your ne… |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-17T14:10:28Z,sdrangel,chrisfu,0.1.0,"Headless SDRangel (sdrangelsrv) software defined radio server for Kubernetes, with the optional SDRangelCli web UI behind an authenticating gateway and the optional built-in MCP server for AI assistants such as Claude."
+2026-12-17T14:22:02Z,mocklet,mocklet,1.0.0,Self-hosted Mocklet server (HAR-based API mocking service)
+2026-12-17T14:22:02Z,mocklet-runner,mocklet-runner,1.0.0,Mocklet hybrid runner - serves a Mocklet Cloud workspace's mocks inside your network
