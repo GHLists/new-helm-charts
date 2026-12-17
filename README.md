@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 15:19 UTC
+## Latest list — 2026-12-17 17:19 UTC
 
-New charts added between 2026-12-17 14:22 UTC and 2026-12-17 15:19 UTC.
+New charts added between 2026-12-17 16:23 UTC and 2026-12-17 17:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T15-19-22-015273Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T17-19-17-958644Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 14:32:23 | [kure](https://artifacthub.io/packages/helm/kure-monitor/kure) | kure-monitor | 2.6.4 | Kubernetes AI observability platform with proactive AI Advice, security scannin… |
+| 2026-12-17 16:53:20 | [grantlapse](https://artifacthub.io/packages/helm/grantlapse/grantlapse) | grantlapse | 0.1.1 | Time-bound, approved database access with automatic removal |
 
 ## Data source
 
