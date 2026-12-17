@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 08:18 UTC
+## Latest list — 2026-12-17 09:21 UTC
 
-New charts added between 2026-12-17 07:22 UTC and 2026-12-17 08:18 UTC.
+New charts added between 2026-12-17 08:18 UTC and 2026-12-17 09:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T08-18-56-417786Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T09-21-10-896348Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 08:11:24 | [zammad](https://artifacthub.io/packages/helm/quench-zammad/zammad) | quench-zammad | 1.0.2026121700 | Zammad helpdesk and ticketing system (email, chat, phone and social channels in… |
+| 2026-12-17 08:23:59 | [ambit](https://artifacthub.io/packages/helm/ambit/ambit) | ambit | 0.6.0 | The enterprise control proxy for AI agents, built on agentgateway. |
+| 2026-12-17 08:24:00 | [ambit-crds](https://artifacthub.io/packages/helm/ambit-crds/ambit-crds) | ambit-crds | 0.2.1 | CRDs for Ambit. Install before the ambit chart. |
+| 2026-12-17 09:15:44 | [lodia](https://artifacthub.io/packages/helm/lodia/lodia) | lodia | 0.1.0-alpha.5 | Hosted Kubernetes control planes, as pods on a management cluster: one ControlP… |
 
 ## Data source
 

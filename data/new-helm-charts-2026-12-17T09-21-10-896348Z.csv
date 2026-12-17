@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-17T08:23:59Z,ambit,ambit,0.6.0,"The enterprise control proxy for AI agents, built on agentgateway."
+2026-12-17T08:24:00Z,ambit-crds,ambit-crds,0.2.1,CRDs for Ambit. Install before the ambit chart.
+2026-12-17T09:15:44Z,lodia,lodia,0.1.0-alpha.5,"Hosted Kubernetes control planes, as pods on a management cluster: one ControlPlane object per tenant cluster"
