@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 17:19 UTC
+## Latest list — 2026-12-17 18:20 UTC
 
-New charts added between 2026-12-17 16:23 UTC and 2026-12-17 17:19 UTC.
+New charts added between 2026-12-17 17:19 UTC and 2026-12-17 18:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T17-19-17-958644Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T18-20-00-252953Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 16:53:20 | [grantlapse](https://artifacthub.io/packages/helm/grantlapse/grantlapse) | grantlapse | 0.1.1 | Time-bound, approved database access with automatic removal |
+| 2026-12-17 17:29:29 | [sealbox](https://artifacthub.io/packages/helm/sealbox/sealbox) | sealbox | 0.1.0 | Self-hosted, end-to-end encrypted one-time secret sharing |
 
 ## Data source
 
