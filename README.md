@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 18:20 UTC
+## Latest list — 2026-12-17 21:21 UTC
 
-New charts added between 2026-12-17 17:19 UTC and 2026-12-17 18:20 UTC.
+New charts added between 2026-12-17 20:21 UTC and 2026-12-17 21:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T18-20-00-252953Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-17T21-21-37-738595Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 17:29:29 | [sealbox](https://artifacthub.io/packages/helm/sealbox/sealbox) | sealbox | 0.1.0 | Self-hosted, end-to-end encrypted one-time secret sharing |
+| 2026-12-17 20:45:30 | [cluster-gitlab-runner](https://artifacthub.io/packages/helm/startx/cluster-gitlab-runner) | startx | 12.45.0 | Helm chart used to configure Gitlab-runner at the cluster level |
+| 2026-12-17 20:45:31 | [cluster-ocs](https://artifacthub.io/packages/helm/startx/cluster-ocs) | startx | 11.7.97 | Helm chart used to configure Openshift Container Storage at the cluster level |
 
 ## Data source
 
