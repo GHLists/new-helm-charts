@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 00:19 UTC
+## Latest list — 2026-12-18 02:19 UTC
 
-New charts added between 2026-12-17 23:22 UTC and 2026-12-18 00:19 UTC.
+New charts added between 2026-12-18 01:22 UTC and 2026-12-18 02:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-18T00-19-04-813529Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-18T02-19-17-74226Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 23:26:41 | [stonksnitch](https://artifacthub.io/packages/helm/stonksnitch/stonksnitch) | stonksnitch | 0.15.1 | Read-only, self-hosted gateway to your broker accounts. |
+| 2026-12-18 02:11:16 | [kubevigie](https://artifacthub.io/packages/helm/kubevigie/kubevigie) | kubevigie | 0.1.1 | Tells which container images running in the cluster have a newer version availa… |
 
 ## Data source
 

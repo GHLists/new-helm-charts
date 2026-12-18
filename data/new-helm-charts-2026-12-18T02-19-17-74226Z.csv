@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-18T02:11:16Z,kubevigie,kubevigie,0.1.1,Tells which container images running in the cluster have a newer version available
