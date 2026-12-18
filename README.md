@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 17:19 UTC
+## Latest list — 2026-12-18 18:19 UTC
 
-New charts added between 2026-12-18 16:22 UTC and 2026-12-18 17:19 UTC.
+New charts added between 2026-12-18 17:19 UTC and 2026-12-18 18:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-18T17-19-31-485561Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-18T18-19-24-667151Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-18 16:29:39 | [inventory](https://artifacthub.io/packages/helm/inventory/inventory) | inventory | 0.2.2 | Inventory Management System - Frontend & Backend deployment |
-| 2026-12-18 16:37:26 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-18 17:21:03 | [kubenpu](https://artifacthub.io/packages/helm/kubenpu/kubenpu) | kubenpu | 0.1.2 | Per-pod visibility into NPU and accelerator usage on Kubernetes |
 
 ## Data source
 

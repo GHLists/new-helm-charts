@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-18T17:21:03Z,kubenpu,kubenpu,0.1.2,Per-pod visibility into NPU and accelerator usage on Kubernetes
