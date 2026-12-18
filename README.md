@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 07:19 UTC
+## Latest list — 2026-12-18 10:20 UTC
 
-New charts added between 2026-12-18 06:20 UTC and 2026-12-18 07:19 UTC.
+New charts added between 2026-12-18 09:19 UTC and 2026-12-18 10:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-18T07-19-13-299767Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-18T10-20-40-371956Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-18 06:51:48 | [aegis](https://artifacthub.io/packages/helm/svtech/aegis) | svtech | 0.2.0 | Aegis — TACACS+ and RADIUS AAA administration platform |
+| 2026-12-18 09:26:02 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 
