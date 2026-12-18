@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 02:19 UTC
+## Latest list — 2026-12-18 07:19 UTC
 
-New charts added between 2026-12-18 01:22 UTC and 2026-12-18 02:19 UTC.
+New charts added between 2026-12-18 06:20 UTC and 2026-12-18 07:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-18T02-19-17-74226Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-18T07-19-13-299767Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-18 02:11:16 | [kubevigie](https://artifacthub.io/packages/helm/kubevigie/kubevigie) | kubevigie | 0.1.1 | Tells which container images running in the cluster have a newer version availa… |
+| 2026-12-18 06:51:48 | [aegis](https://artifacthub.io/packages/helm/svtech/aegis) | svtech | 0.2.0 | Aegis — TACACS+ and RADIUS AAA administration platform |
 
 ## Data source
 
