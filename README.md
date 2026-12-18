@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 13:22 UTC
+## Latest list — 2026-12-18 17:19 UTC
 
-New charts added between 2026-12-18 12:22 UTC and 2026-12-18 13:22 UTC.
+New charts added between 2026-12-18 16:22 UTC and 2026-12-18 17:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-18T13-22-22-459648Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-18T17-19-31-485561Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-18 12:45:34 | [aerios-umbrella](https://artifacthub.io/packages/helm/eclipse-aerios/aerios-umbrella) | eclipse-aerios | 0.1.0 | Umbrella Helm chart for the meta-os aerios, bundling all main aeriOS services c… |
+| 2026-12-18 16:29:39 | [inventory](https://artifacthub.io/packages/helm/inventory/inventory) | inventory | 0.2.2 | Inventory Management System - Frontend & Backend deployment |
+| 2026-12-18 16:37:26 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 
