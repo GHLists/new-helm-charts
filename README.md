@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 22:19 UTC
+## Latest list — 2026-12-18 00:19 UTC
 
-New charts added between 2026-12-17 21:21 UTC and 2026-12-17 22:19 UTC.
+New charts added between 2026-12-17 23:22 UTC and 2026-12-18 00:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-17T22-19-24-389034Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-18T00-19-04-813529Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-17 21:37:05 | [bulwark](https://artifacthub.io/packages/helm/cfi2017/bulwark) | cfi2017 | 0.1.0 | A self-hosted webmail, calendar, contacts, and files client for the Stalwart ma… |
-| 2026-12-17 21:37:05 | [cliproxyapi](https://artifacthub.io/packages/helm/cfi2017/cliproxyapi) | cfi2017 | 0.1.0 | OpenAI-compatible LLM gateway (CLIProxyAPI) with OAuth credential management, i… |
-| 2026-12-17 21:37:05 | [stalwart](https://artifacthub.io/packages/helm/cfi2017/stalwart) | cfi2017 | 0.1.0 | All-in-one secure mail & collaboration server (SMTP, IMAP, JMAP) with web admin… |
+| 2026-12-17 23:26:41 | [stonksnitch](https://artifacthub.io/packages/helm/stonksnitch/stonksnitch) | stonksnitch | 0.15.1 | Read-only, self-hosted gateway to your broker accounts. |
 
 ## Data source
 
