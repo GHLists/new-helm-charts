@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 19:20 UTC
+## Latest list — 2026-12-19 20:22 UTC
 
-New charts added between 2026-12-19 18:19 UTC and 2026-12-19 19:20 UTC.
+New charts added between 2026-12-19 19:20 UTC and 2026-12-19 20:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-19T19-20-49-84373Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-19T20-22-48-372374Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-19 19:17:37 | [mailwoman](https://artifacthub.io/packages/helm/mailwoman/mailwoman) | mailwoman | 0.1.0 | Official Helm chart for Mailwoman — calibrated postal-address parser, geocoder,… |
+| 2026-12-19 19:27:51 | [atlassian](https://artifacthub.io/packages/helm/mcp-helm-charts/atlassian) | mcp-helm-charts | 0.1.2 | Helm chart for the Atlassian MCP server — Jira and Confluence access via Model… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-19T19:27:51Z,atlassian,mcp-helm-charts,0.1.2,Helm chart for the Atlassian MCP server — Jira and Confluence access via Model Context Protocol
