@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 21:22 UTC
+## Latest list — 2026-12-19 23:20 UTC
 
-New charts added between 2026-12-19 20:22 UTC and 2026-12-19 21:22 UTC.
+New charts added between 2026-12-19 22:22 UTC and 2026-12-19 23:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-19T21-22-06-658599Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-19T23-20-07-919725Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-19 20:39:13 | [kafka](https://artifacthub.io/packages/helm/jkroepke/kafka) | jkroepke | 1.0.0 | Apache Kafka in KRaft mode with dedicated controller and broker StatefulSets |
+| 2026-12-19 22:39:10 | [amphora](https://artifacthub.io/packages/helm/amphora/amphora) | amphora | 0.1.0-alpha.13 | Amphora operator and proxy, with TLS to model pods (the config/samples/podtls i… |
 
 ## Data source
 
