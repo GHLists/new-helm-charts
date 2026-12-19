@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 18:19 UTC
+## Latest list — 2026-12-19 03:20 UTC
 
-New charts added between 2026-12-18 17:19 UTC and 2026-12-18 18:19 UTC.
+New charts added between 2026-12-19 02:21 UTC and 2026-12-19 03:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-18T18-19-24-667151Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-19T03-20-23-244811Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-18 17:21:03 | [kubenpu](https://artifacthub.io/packages/helm/kubenpu/kubenpu) | kubenpu | 0.1.2 | Per-pod visibility into NPU and accelerator usage on Kubernetes |
+| 2026-12-19 02:51:42 | [loomagent](https://artifacthub.io/packages/helm/cacotopia/loomagent) | cacotopia | 0.1.0 | LoomAgent enterprise agent development and governance platform |
 
 ## Data source
 
