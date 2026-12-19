@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:20 UTC
+## Latest list — 2026-12-19 06:19 UTC
 
-New charts added between 2026-12-19 02:21 UTC and 2026-12-19 03:20 UTC.
+New charts added between 2026-12-19 05:22 UTC and 2026-12-19 06:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-19T03-20-23-244811Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-19T06-19-35-052953Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-19 02:51:42 | [loomagent](https://artifacthub.io/packages/helm/cacotopia/loomagent) | cacotopia | 0.1.0 | LoomAgent enterprise agent development and governance platform |
+| 2026-12-19 05:44:18 | [calibre-web-automated](https://artifacthub.io/packages/helm/k8s-home-lab-repo/calibre-web-automated) | k8s-home-lab-repo | 0.0.1 | calibre-web-automated is a new web app providing a clean interface for browsing… |
 
 ## Data source
 

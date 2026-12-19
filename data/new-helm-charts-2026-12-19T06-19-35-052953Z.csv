@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-19T05:44:18Z,calibre-web-automated,k8s-home-lab-repo,0.0.1,"calibre-web-automated is a new web app providing a clean interface for browsing, reading and downloading eBooks using an existing Calibre database."
