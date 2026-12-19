@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 20:22 UTC
+## Latest list — 2026-12-19 21:22 UTC
 
-New charts added between 2026-12-19 19:20 UTC and 2026-12-19 20:22 UTC.
+New charts added between 2026-12-19 20:22 UTC and 2026-12-19 21:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-19T20-22-48-372374Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-19T21-22-06-658599Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-19 19:27:51 | [atlassian](https://artifacthub.io/packages/helm/mcp-helm-charts/atlassian) | mcp-helm-charts | 0.1.2 | Helm chart for the Atlassian MCP server — Jira and Confluence access via Model… |
+| 2026-12-19 20:39:13 | [kafka](https://artifacthub.io/packages/helm/jkroepke/kafka) | jkroepke | 1.0.0 | Apache Kafka in KRaft mode with dedicated controller and broker StatefulSets |
 
 ## Data source
 

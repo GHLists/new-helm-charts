@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-19T20:39:13Z,kafka,jkroepke,1.0.0,Apache Kafka in KRaft mode with dedicated controller and broker StatefulSets
