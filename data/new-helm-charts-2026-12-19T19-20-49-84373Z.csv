@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-19T19:17:37Z,mailwoman,mailwoman,0.1.0,"Official Helm chart for Mailwoman — calibrated postal-address parser, geocoder, and drop-in Nominatim, Photon, and libpostal server."
