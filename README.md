@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 14:20 UTC
+## Latest list — 2026-12-20 16:21 UTC
 
-New charts added between 2026-12-20 13:22 UTC and 2026-12-20 14:20 UTC.
+New charts added between 2026-12-20 15:21 UTC and 2026-12-20 16:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-20T14-20-00-376403Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-20T16-21-21-712605Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-20 13:46:42 | [domain-locker](https://artifacthub.io/packages/helm/domain-locker/domain-locker) | domain-locker | 0.3.12 | A Helm chart for deploying Domain Locker |
+| 2026-12-20 16:11:18 | [voidllm](https://artifacthub.io/packages/helm/voidllm/voidllm) | voidllm | 0.0.39 | Privacy-first LLM proxy and AI gateway with load balancing, RBAC, MCP gateway,… |
 
 ## Data source
 

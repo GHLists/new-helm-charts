@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-20T16:11:18Z,voidllm,voidllm,0.0.39,"Privacy-first LLM proxy and AI gateway with load balancing, RBAC, MCP gateway, and built-in admin UI. Self-hosted, single binary, sub-500us overhead."
