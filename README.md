@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 13:22 UTC
+## Latest list — 2026-12-20 14:20 UTC
 
-New charts added between 2026-12-20 12:22 UTC and 2026-12-20 13:22 UTC.
+New charts added between 2026-12-20 13:22 UTC and 2026-12-20 14:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-20T13-22-49-17709Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-20T14-20-00-376403Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-20 12:46:37 | [weiche](https://artifacthub.io/packages/helm/weiche/weiche) | weiche | 0.1.0 | Weiche gateway standard installation |
+| 2026-12-20 13:46:42 | [domain-locker](https://artifacthub.io/packages/helm/domain-locker/domain-locker) | domain-locker | 0.3.12 | A Helm chart for deploying Domain Locker |
 
 ## Data source
 

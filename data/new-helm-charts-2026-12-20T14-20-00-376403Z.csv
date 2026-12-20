@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-20T13:46:42Z,domain-locker,domain-locker,0.3.12,A Helm chart for deploying Domain Locker
