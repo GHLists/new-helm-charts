@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 12:22 UTC
+## Latest list — 2026-12-20 13:22 UTC
 
-New charts added between 2026-12-20 11:22 UTC and 2026-12-20 12:22 UTC.
+New charts added between 2026-12-20 12:22 UTC and 2026-12-20 13:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-20T12-22-31-427027Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-20T13-22-49-17709Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-20 11:35:27 | [domain-locker](https://artifacthub.io/packages/helm/domain-locker/domain-locker) | domain-locker | 0.3.11 | A Helm chart for deploying Domain Locker |
-| 2026-12-20 11:58:47 | [aramid-soldier](https://artifacthub.io/packages/helm/biatec-repo/aramid-soldier) | biatec-repo | 1.0.0 | Aramid bridge soldier (validator and relayer of the Aramid bridge), with its ow… |
+| 2026-12-20 12:46:37 | [weiche](https://artifacthub.io/packages/helm/weiche/weiche) | weiche | 0.1.0 | Weiche gateway standard installation |
 
 ## Data source
 
