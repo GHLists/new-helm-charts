@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 16:21 UTC
+## Latest list — 2026-12-20 22:21 UTC
 
-New charts added between 2026-12-20 15:21 UTC and 2026-12-20 16:21 UTC.
+New charts added between 2026-12-20 21:19 UTC and 2026-12-20 22:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-20T16-21-21-712605Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-20T22-21-18-552938Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-20 16:11:18 | [voidllm](https://artifacthub.io/packages/helm/voidllm/voidllm) | voidllm | 0.0.39 | Privacy-first LLM proxy and AI gateway with load balancing, RBAC, MCP gateway,… |
+| 2026-12-20 22:07:52 | [aramid-bridge-web](https://artifacthub.io/packages/helm/biatec-repo/aramid-bridge-web) | biatec-repo | 1.0.0 | Web application of the Aramid bridge (static site served by nginx), with its ru… |
+| 2026-12-20 22:07:52 | [aramid-explorer](https://artifacthub.io/packages/helm/biatec-repo/aramid-explorer) | biatec-repo | 1.0.0 | Explorer of the Aramid bridge (API with the web interface, chain monitoring dae… |
 
 ## Data source
 

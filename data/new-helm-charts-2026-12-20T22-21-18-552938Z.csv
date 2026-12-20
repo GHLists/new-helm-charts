@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-20T22:07:52Z,aramid-bridge-web,biatec-repo,1.0.0,"Web application of the Aramid bridge (static site served by nginx), with its runtime configuration and an optional Ingress."
+2026-12-20T22:07:52Z,aramid-explorer,biatec-repo,1.0.0,"Explorer of the Aramid bridge (API with the web interface, chain monitoring daemon, PostgreSQL), with an optional Ingress."
