@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-20T11:35:27Z,domain-locker,domain-locker,0.3.11,A Helm chart for deploying Domain Locker
+2026-12-20T11:58:47Z,aramid-soldier,biatec-repo,1.0.0,"Aramid bridge soldier (validator and relayer of the Aramid bridge), with its own Redis."
