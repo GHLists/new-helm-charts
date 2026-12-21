@@ -14,21 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 02:03 UTC
+## Latest list — 2026-12-21 06:19 UTC
 
-New charts added between 2026-12-21 00:20 UTC and 2026-12-21 02:03 UTC.
+New charts added between 2026-12-21 05:18 UTC and 2026-12-21 06:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-21T02-03-18-914867Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-21T06-19-20-687271Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-21 00:24:03 | [tumo-issues-api](https://artifacthub.io/packages/helm/tumogroup/tumo-issues-api) | tumogroup | 0.1.0 | A Helm chart for Kubernetes |
-| 2026-12-21 00:24:03 | [tumo-issues-app](https://artifacthub.io/packages/helm/tumogroup/tumo-issues-app) | tumogroup | 0.1.0 | A Helm chart for Kubernetes |
-| 2026-12-21 00:40:38 | [eso-configs](https://artifacthub.io/packages/helm/external-secrets-configs/eso-configs) | external-secrets-configs | 0.2.2 | A simple chart to handle External Secrets Operator configurations via Helm. |
-| 2026-12-21 00:40:39 | [external-services](https://artifacthub.io/packages/helm/external-services/external-services) | external-services | 0.4.1 | Operator and CRD for ExternalService resources - expose servers that live outsi… |
-| 2026-12-21 00:41:13 | [kanbn](https://artifacthub.io/packages/helm/kanbn/kanbn) | kanbn | 0.1.1 | A Helm chart for Kubernetes |
-| 2026-12-21 00:41:48 | [cloudflare-tunnel](https://artifacthub.io/packages/helm/nadd3r-cloudflared-tunnel/cloudflare-tunnel) | nadd3r-cloudflared-tunn… | 0.2.0 | Provides a secure way to connect your resources to Cloudflare. |
-| 2026-12-21 01:15:15 | [sillytavern](https://artifacthub.io/packages/helm/sillytavern/sillytavern) | sillytavern | 0.3.0 | A local interface for text generation LLMs. |
+| 2026-12-21 06:01:19 | [panopticum](https://artifacthub.io/packages/helm/panopticum/panopticum) | panopticum | 1.0.18 | A tool for developers and QA — web interface for viewing and managing database… |
 
 ## Data source
 
