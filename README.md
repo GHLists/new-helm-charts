@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 10:21 UTC
+## Latest list — 2026-12-21 12:19 UTC
 
-New charts added between 2026-12-21 09:20 UTC and 2026-12-21 10:21 UTC.
+New charts added between 2026-12-21 11:23 UTC and 2026-12-21 12:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-21T10-21-17-007526Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-21T12-19-11-05038Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-21 09:45:20 | [aerios-umbrella](https://artifacthub.io/packages/helm/eclipse-aerios/aerios-umbrella) | eclipse-aerios | 0.1.0 | Umbrella Helm chart for the meta-os aerios, bundling all main aeriOS services c… |
+| 2026-12-21 12:10:00 | [netbird](https://artifacthub.io/packages/helm/openshift/netbird) | openshift | 2.0.1 | NetBird VPN management platform |
 
 ## Data source
 
