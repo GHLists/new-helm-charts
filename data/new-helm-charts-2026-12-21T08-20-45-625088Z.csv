@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-21T07:44:26Z,pnex-atlas,pnex,0.1.0,"PNeX geocoder on Kubernetes — the Pelias, Nominatim, Photon and Addok APIs from one Artifact on S3."
