@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 22:21 UTC
+## Latest list — 2026-12-21 00:20 UTC
 
-New charts added between 2026-12-20 21:19 UTC and 2026-12-20 22:21 UTC.
+New charts added between 2026-12-20 23:21 UTC and 2026-12-21 00:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-20T22-21-18-552938Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-21T00-20-38-94558Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-20 22:07:52 | [aramid-bridge-web](https://artifacthub.io/packages/helm/biatec-repo/aramid-bridge-web) | biatec-repo | 1.0.0 | Web application of the Aramid bridge (static site served by nginx), with its ru… |
-| 2026-12-20 22:07:52 | [aramid-explorer](https://artifacthub.io/packages/helm/biatec-repo/aramid-explorer) | biatec-repo | 1.0.0 | Explorer of the Aramid bridge (API with the web interface, chain monitoring dae… |
+| 2026-12-20 23:52:30 | [sillytavern](https://artifacthub.io/packages/helm/nadd3r/sillytavern) | nadd3r | 0.3.0 | A local interface for text generation LLMs. |
 
 ## Data source
 
