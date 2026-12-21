@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-21T12:25:16Z,istio-ambient,arieotech,0.1.0,"Production-grade Istio Ambient Mesh in one chart. Installs istiod, istio-cni and ztunnel for Istio 1.32.2 with one `helm install`, where upstream needs four charts installed in order. NetworkPolicy on by default for all three components, restricted-PSA istiod, STRICT mesh-wide mTLS and JSON audit l…"
+2026-12-21T12:25:16Z,istio-ambient-crds,arieotech,0.1.0,"CRD-only companion chart for the Arieotech istio-ambient chart. Installs the 15 Istio API CRDs (networking, security, telemetry and extensions.istio.io) for Istio 1.32.2 as Helm-managed resources, so they can be versioned, upgraded and rolled back on their own, separate from the control plane and d…"
