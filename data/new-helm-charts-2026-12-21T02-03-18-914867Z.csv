@@ -1,0 +1,8 @@
+created_at,chart,repository,version,description
+2026-12-21T00:24:03Z,tumo-issues-api,tumogroup,0.1.0,A Helm chart for Kubernetes
+2026-12-21T00:24:03Z,tumo-issues-app,tumogroup,0.1.0,A Helm chart for Kubernetes
+2026-12-21T00:40:38Z,eso-configs,external-secrets-configs,0.2.2,A simple chart to handle External Secrets Operator configurations via Helm.
+2026-12-21T00:40:39Z,external-services,external-services,0.4.1,"Operator and CRD for ExternalService resources - expose servers that live outside the cluster through a Service, LoadBalancer, Ingress or HTTPRoute, with per-backend health checks that mark failing backends unready."
+2026-12-21T00:41:13Z,kanbn,kanbn,0.1.1,A Helm chart for Kubernetes
+2026-12-21T00:41:48Z,cloudflare-tunnel,nadd3r-cloudflared-tunnel,0.2.0,Provides a secure way to connect your resources to Cloudflare.
+2026-12-21T01:15:15Z,sillytavern,sillytavern,0.3.0,A local interface for text generation LLMs.
