@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 08:20 UTC
+## Latest list — 2026-12-21 10:21 UTC
 
-New charts added between 2026-12-21 07:19 UTC and 2026-12-21 08:20 UTC.
+New charts added between 2026-12-21 09:20 UTC and 2026-12-21 10:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-21T08-20-45-625088Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-21T10-21-17-007526Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-21 07:44:26 | [pnex-atlas](https://artifacthub.io/packages/helm/pnex/pnex-atlas) | pnex | 0.1.0 | PNeX geocoder on Kubernetes — the Pelias, Nominatim, Photon and Addok APIs from… |
+| 2026-12-21 09:45:20 | [aerios-umbrella](https://artifacthub.io/packages/helm/eclipse-aerios/aerios-umbrella) | eclipse-aerios | 0.1.0 | Umbrella Helm chart for the meta-os aerios, bundling all main aeriOS services c… |
 
 ## Data source
 
