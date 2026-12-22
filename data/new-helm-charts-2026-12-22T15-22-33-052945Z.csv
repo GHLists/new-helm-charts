@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-22T14:35:03Z,apemind-parser,kubeblocks,0.1.0,"Standalone document parsing service for ApeMind. Serves /v1/parse, /v1/tabular, /v1/stats, /healthz, and /readyz on port 8090 with a companion headless Service for per-pod stats discovery."
+2026-12-22T15:17:54Z,kratix,syntasso,0.0.1,A Helm chart for installing Kratix (https://kratix.io)

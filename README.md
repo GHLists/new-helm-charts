@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 09:21 UTC
+## Latest list — 2026-12-22 15:22 UTC
 
-New charts added between 2026-12-22 08:20 UTC and 2026-12-22 09:21 UTC.
+New charts added between 2026-12-22 14:22 UTC and 2026-12-22 15:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-22T09-21-43-352061Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-22T15-22-33-052945Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-22 08:30:50 | [longhorn](https://artifacthub.io/packages/helm/quench-longhorn/longhorn) | quench-longhorn | 1.0.2026122200 | Longhorn 1.13, replicated block storage for Kubernetes with snapshots, backups… |
+| 2026-12-22 14:35:03 | [apemind-parser](https://artifacthub.io/packages/helm/kubeblocks/apemind-parser) | kubeblocks | 0.1.0 | Standalone document parsing service for ApeMind. Serves /v1/parse, /v1/tabular,… |
+| 2026-12-22 15:17:54 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 
