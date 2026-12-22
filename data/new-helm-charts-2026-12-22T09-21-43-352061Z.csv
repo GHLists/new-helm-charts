@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-22T08:30:50Z,longhorn,quench-longhorn,1.0.2026122200,"Longhorn 1.13, replicated block storage for Kubernetes with snapshots, backups and ReadWriteMany volumes. Hardened by QuenchWorks: all 13 images built from source on Wolfi, CVE-gated, cosign-signed and pinned by digest."

@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 21:23 UTC
+## Latest list — 2026-12-22 09:21 UTC
 
-New charts added between 2026-12-21 20:20 UTC and 2026-12-21 21:23 UTC.
+New charts added between 2026-12-22 08:20 UTC and 2026-12-22 09:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-21T21-23-04-513669Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-22T09-21-43-352061Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-21 20:38:24 | [coordinatordb](https://artifacthub.io/packages/helm/coordinatordb/coordinatordb) | coordinatordb | 0.1.0 | High-performance columnar SQL database for trillions of rows - one single binar… |
+| 2026-12-22 08:30:50 | [longhorn](https://artifacthub.io/packages/helm/quench-longhorn/longhorn) | quench-longhorn | 1.0.2026122200 | Longhorn 1.13, replicated block storage for Kubernetes with snapshots, backups… |
 
 ## Data source
 
