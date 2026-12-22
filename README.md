@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 16:23 UTC
+## Latest list — 2026-12-22 17:23 UTC
 
-New charts added between 2026-12-22 15:22 UTC and 2026-12-22 16:23 UTC.
+New charts added between 2026-12-22 16:23 UTC and 2026-12-22 17:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-22T16-23-53-455455Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-22T17-23-39-369652Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-22 16:00:58 | [firmbounds-sidecar](https://artifacthub.io/packages/helm/firmbounds/firmbounds-sidecar) | firmbounds | 1.0.0 | Sovereign VPC Inline Conformal Compliance, Zero-TTFT Self-Healing Proxy, and Pr… |
+| 2026-12-22 16:50:54 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 
