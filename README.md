@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 15:22 UTC
+## Latest list — 2026-12-22 16:23 UTC
 
-New charts added between 2026-12-22 14:22 UTC and 2026-12-22 15:22 UTC.
+New charts added between 2026-12-22 15:22 UTC and 2026-12-22 16:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-22T15-22-33-052945Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-22T16-23-53-455455Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-22 14:35:03 | [apemind-parser](https://artifacthub.io/packages/helm/kubeblocks/apemind-parser) | kubeblocks | 0.1.0 | Standalone document parsing service for ApeMind. Serves /v1/parse, /v1/tabular,… |
-| 2026-12-22 15:17:54 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-22 16:00:58 | [firmbounds-sidecar](https://artifacthub.io/packages/helm/firmbounds/firmbounds-sidecar) | firmbounds | 1.0.0 | Sovereign VPC Inline Conformal Compliance, Zero-TTFT Self-Healing Proxy, and Pr… |
 
 ## Data source
 
