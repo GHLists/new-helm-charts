@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-23T04:11:06Z,matrix-stack,quench-matrix-stack,1.0.2026122300,"Team chat on Matrix: the Synapse homeserver, the Element web app and PostgreSQL, already connected. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
+2026-12-23T04:11:14Z,package-registry-stack,quench-package-registry-stack,1.0.2026122300,"Private package registries for builds: Verdaccio for npm, Athens for Go modules, pypiserver for Python and Reposilite for Maven. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
+2026-12-23T04:11:29Z,victoria-stack,quench-victoria-stack,1.0.2026122300,"Metrics and logs on VictoriaMetrics: VictoriaMetrics scrapes the cluster, Vector sends every pod's log to VictoriaLogs, and Grafana has the dashboards. No operator, no CRDs. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."

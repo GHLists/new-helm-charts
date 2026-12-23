@@ -14,17 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 03:20 UTC
+## Latest list — 2026-12-23 04:22 UTC
 
-New charts added between 2026-12-23 02:20 UTC and 2026-12-23 03:20 UTC.
+New charts added between 2026-12-23 03:20 UTC and 2026-12-23 04:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T03-20-44-945257Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T04-22-43-775617Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 02:30:21 | [limits-stack](https://artifacthub.io/packages/helm/quench-limits-stack/limits-stack) | quench-limits-stack | 1.0.2026122300 | Finds the containers that their own resource limits hurt, and fixes them where… |
-| 2026-12-23 03:18:47 | [nats-stack](https://artifacthub.io/packages/helm/quench-nats-stack/nats-stack) | quench-nats-stack | 1.0.2026122300 | NATS with JetStream, a controller that manages streams and consumers as Kuberne… |
-| 2026-12-23 03:18:47 | [node-maintenance-stack](https://artifacthub.io/packages/helm/quench-node-maintenance-stack/node-maintenance-stack) | quench-node-maintenance… | 1.0.2026122300 | Looks after cluster nodes: node-problem-detector reports kernel and runtime pro… |
+| 2026-12-23 04:11:06 | [matrix-stack](https://artifacthub.io/packages/helm/quench-matrix-stack/matrix-stack) | quench-matrix-stack | 1.0.2026122300 | Team chat on Matrix: the Synapse homeserver, the Element web app and PostgreSQL… |
+| 2026-12-23 04:11:14 | [package-registry-stack](https://artifacthub.io/packages/helm/quench-package-registry-stack/package-registry-stack) | quench-package-registry… | 1.0.2026122300 | Private package registries for builds: Verdaccio for npm, Athens for Go modules… |
+| 2026-12-23 04:11:29 | [victoria-stack](https://artifacthub.io/packages/helm/quench-victoria-stack/victoria-stack) | quench-victoria-stack | 1.0.2026122300 | Metrics and logs on VictoriaMetrics: VictoriaMetrics scrapes the cluster, Vecto… |
 
 ## Data source
 
