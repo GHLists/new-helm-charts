@@ -14,17 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 04:22 UTC
+## Latest list — 2026-12-23 05:20 UTC
 
-New charts added between 2026-12-23 03:20 UTC and 2026-12-23 04:22 UTC.
+New charts added between 2026-12-23 04:22 UTC and 2026-12-23 05:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T04-22-43-775617Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T05-20-55-757343Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 04:11:06 | [matrix-stack](https://artifacthub.io/packages/helm/quench-matrix-stack/matrix-stack) | quench-matrix-stack | 1.0.2026122300 | Team chat on Matrix: the Synapse homeserver, the Element web app and PostgreSQL… |
-| 2026-12-23 04:11:14 | [package-registry-stack](https://artifacthub.io/packages/helm/quench-package-registry-stack/package-registry-stack) | quench-package-registry… | 1.0.2026122300 | Private package registries for builds: Verdaccio for npm, Athens for Go modules… |
-| 2026-12-23 04:11:29 | [victoria-stack](https://artifacthub.io/packages/helm/quench-victoria-stack/victoria-stack) | quench-victoria-stack | 1.0.2026122300 | Metrics and logs on VictoriaMetrics: VictoriaMetrics scrapes the cluster, Vecto… |
+| 2026-12-23 05:02:52 | [newsletter-stack](https://artifacthub.io/packages/helm/quench-newsletter-stack/newsletter-stack) | quench-newsletter-stack | 1.0.2026122300 | Newsletters from your own server: listmonk for lists and campaigns, Stalwart to… |
+| 2026-12-23 05:02:59 | [reading-stack](https://artifacthub.io/packages/helm/quench-reading-stack/reading-stack) | quench-reading-stack | 1.0.2026122300 | A private news reader: Miniflux for RSS feeds, RSS-Bridge for sites that have n… |
 
 ## Data source
 
