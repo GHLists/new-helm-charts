@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 07:23 UTC
+## Latest list — 2026-12-23 08:20 UTC
 
-New charts added between 2026-12-23 06:20 UTC and 2026-12-23 07:23 UTC.
+New charts added between 2026-12-23 07:23 UTC and 2026-12-23 08:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T07-23-06-788963Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T08-20-33-279742Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 06:42:53 | [waf-stack](https://artifacthub.io/packages/helm/quench-waf-stack/waf-stack) | quench-waf-stack | 1.0.2026122300 | A web application firewall in front of a service in your cluster: HAProxy asks… |
+| 2026-12-23 07:33:49 | [dns-filter-stack](https://artifacthub.io/packages/helm/quench-dns-filter-stack/dns-filter-stack) | quench-dns-filter-stack | 1.0.2026122300 | DNS that blocks ads and malware and asks no outside resolver: Blocky filters, a… |
+| 2026-12-23 07:46:04 | [jupyter-imagepuller](https://artifacthub.io/packages/helm/jupyter-jsc/jupyter-imagepuller) | jupyter-jsc | 1.0.0 | A Helm chart for Kubernetes |
 
 ## Data source
 
