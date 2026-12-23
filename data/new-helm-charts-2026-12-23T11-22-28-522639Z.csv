@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-23T10:56:50Z,batch-stack,quench-batch-stack,1.0.2026122300,"A shared queue for heavy jobs: Kueue gives each team a quota of CPU, memory and GPUs, and Jobs, Ray clusters (KubeRay) and training jobs (Kubeflow Trainer) wait until there is room. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
