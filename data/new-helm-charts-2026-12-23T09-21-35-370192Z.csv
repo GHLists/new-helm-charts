@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-23T08:22:48Z,forward-auth-stack,quench-forward-auth-stack,1.0.2026122301,"One sign-in, with an optional second factor, in front of apps that have no login of their own: Traefik asks Authelia about every request. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
+2026-12-23T08:22:50Z,image-build-stack,quench-image-build-stack,1.0.2026122300,"Build container images in the cluster without a Docker socket: rootless BuildKit does the builds, and a Zot registry next to it keeps the images and the build cache. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
+2026-12-23T08:38:18Z,cpanel-exporter,cpanel-exporter,1.0.0,"Prometheus exporter for cPanel hosting accounts. Disk, files, bandwidth, mailboxes and SSL certificates, with an API token and no root."
+2026-12-23T09:16:06Z,load-test-stack,quench-load-test-stack,1.0.2026122300,"Load tests that leave a record: k6 runs your script by hand or on a schedule, Prometheus keeps the results, and a Grafana dashboard compares the runs. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
