@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 01:19 UTC
+## Latest list — 2026-12-23 03:20 UTC
 
-New charts added between 2026-12-23 00:19 UTC and 2026-12-23 01:19 UTC.
+New charts added between 2026-12-23 02:20 UTC and 2026-12-23 03:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T01-19-45-997337Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T03-20-44-945257Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 00:52:00 | [istio-crds](https://artifacthub.io/packages/helm/quench-istio-crds/istio-crds) | quench-istio-crds | 1.0.2026122300 | Istio's custom resource definitions (VirtualService, DestinationRule, PeerAuthe… |
+| 2026-12-23 02:30:21 | [limits-stack](https://artifacthub.io/packages/helm/quench-limits-stack/limits-stack) | quench-limits-stack | 1.0.2026122300 | Finds the containers that their own resource limits hurt, and fixes them where… |
+| 2026-12-23 03:18:47 | [nats-stack](https://artifacthub.io/packages/helm/quench-nats-stack/nats-stack) | quench-nats-stack | 1.0.2026122300 | NATS with JetStream, a controller that manages streams and consumers as Kuberne… |
+| 2026-12-23 03:18:47 | [node-maintenance-stack](https://artifacthub.io/packages/helm/quench-node-maintenance-stack/node-maintenance-stack) | quench-node-maintenance… | 1.0.2026122300 | Looks after cluster nodes: node-problem-detector reports kernel and runtime pro… |
 
 ## Data source
 
