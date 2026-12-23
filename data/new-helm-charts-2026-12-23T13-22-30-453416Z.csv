@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-23T12:39:12Z,egress-stack,quench-egress-stack,1.0.2026122301,"See and limit what leaves the cluster: Smokescreen is the only way out of the namespaces you list, and a Grafana dashboard shows which app called which name and what was refused. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
