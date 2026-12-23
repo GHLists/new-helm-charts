@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 13:22 UTC
+## Latest list — 2026-12-23 14:23 UTC
 
-New charts added between 2026-12-23 12:19 UTC and 2026-12-23 13:22 UTC.
+New charts added between 2026-12-23 13:22 UTC and 2026-12-23 14:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T13-22-30-453416Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T14-23-15-540153Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 12:39:12 | [egress-stack](https://artifacthub.io/packages/helm/quench-egress-stack/egress-stack) | quench-egress-stack | 1.0.2026122301 | See and limit what leaves the cluster: Smokescreen is the only way out of the n… |
+| 2026-12-23 13:28:57 | [events-stack](https://artifacthub.io/packages/helm/quench-events-stack/events-stack) | quench-events-stack | 1.0.2026122300 | Keep the events of the cluster: Kubernetes deletes them after an hour. Fluent B… |
+| 2026-12-23 13:30:02 | [cockpit](https://artifacthub.io/packages/helm/stackable-cockpit/cockpit) | stackable-cockpit | 26.11.0 | Stackable Cockpit, the UI for the Stackable Data Platform (SDP) |
+| 2026-12-23 14:10:25 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
 
 ## Data source
 

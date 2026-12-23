@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-23T13:28:57Z,events-stack,quench-events-stack,1.0.2026122300,"Keep the events of the cluster: Kubernetes deletes them after an hour. Fluent Bit reads them, Loki keeps them for 30 days, and a Grafana dashboard shows what went wrong per namespace and object. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."
+2026-12-23T13:30:02Z,cockpit,stackable-cockpit,26.11.0,"Stackable Cockpit, the UI for the Stackable Data Platform (SDP)"
+2026-12-23T14:10:25Z,kratix,syntasso,0.0.1,A Helm chart for installing Kratix (https://kratix.io)
