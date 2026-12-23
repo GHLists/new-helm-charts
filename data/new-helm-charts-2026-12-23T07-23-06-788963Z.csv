@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-23T06:42:53Z,waf-stack,quench-waf-stack,1.0.2026122300,"A web application firewall in front of a service in your cluster: HAProxy asks Coraza, with the OWASP Core Rule Set, about every request before it passes one on. Block or detect only, with one setting. All QuenchWorks images are CVE-gated, pinned by digest and cosign-signed."

@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 06:20 UTC
+## Latest list — 2026-12-23 07:23 UTC
 
-New charts added between 2026-12-23 05:20 UTC and 2026-12-23 06:20 UTC.
+New charts added between 2026-12-23 06:20 UTC and 2026-12-23 07:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T06-20-25-782123Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T07-23-06-788963Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 05:52:52 | [oncall-stack](https://artifacthub.io/packages/helm/quench-oncall-stack/oncall-stack) | quench-oncall-stack | 1.0.2026122300 | Alerts that page the person on call: Prometheus and Alertmanager find the probl… |
-| 2026-12-23 05:53:07 | [workspace-stack](https://artifacthub.io/packages/helm/quench-workspace-stack/workspace-stack) | quench-workspace-stack | 1.0.2026122300 | Files and tasks for a team, with one sign-in: ownCloud Infinite Scale (oCIS) ke… |
+| 2026-12-23 06:42:53 | [waf-stack](https://artifacthub.io/packages/helm/quench-waf-stack/waf-stack) | quench-waf-stack | 1.0.2026122300 | A web application firewall in front of a service in your cluster: HAProxy asks… |
 
 ## Data source
 
