@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-23T00:52:00Z,istio-crds,quench-istio-crds,1.0.2026122300,"Istio's custom resource definitions (VirtualService, DestinationRule, PeerAuthentication, AuthorizationPolicy and 11 more), upstream's file byte for byte, for the QuenchWorks istiod chart. No image: it installs nothing that runs."

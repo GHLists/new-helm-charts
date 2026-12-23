@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 20:19 UTC
+## Latest list — 2026-12-23 01:19 UTC
 
-New charts added between 2026-12-22 19:21 UTC and 2026-12-22 20:19 UTC.
+New charts added between 2026-12-23 00:19 UTC and 2026-12-23 01:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-22T20-19-25-640891Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T01-19-45-997337Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-22 19:34:59 | [firmbounds-sidecar](https://artifacthub.io/packages/helm/firmbounds/firmbounds-sidecar) | firmbounds | 1.0.0 | Sovereign VPC Inline Conformal Compliance, Zero-TTFT Self-Healing Proxy, and Pr… |
+| 2026-12-23 00:52:00 | [istio-crds](https://artifacthub.io/packages/helm/quench-istio-crds/istio-crds) | quench-istio-crds | 1.0.2026122300 | Istio's custom resource definitions (VirtualService, DestinationRule, PeerAuthe… |
 
 ## Data source
 
