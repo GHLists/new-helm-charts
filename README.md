@@ -14,18 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 22:19 UTC
+## Latest list — 2026-12-23 23:20 UTC
 
-New charts added between 2026-12-23 21:19 UTC and 2026-12-23 22:19 UTC.
+New charts added between 2026-12-23 22:19 UTC and 2026-12-23 23:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T22-19-24-492532Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T23-20-51-013821Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 22:11:19 | [biatec-feature](https://artifacthub.io/packages/helm/biatec-feature/biatec-feature) | biatec-feature | 0.1.0 | Self-hosted feature flags and A/B tests for OpenFeature: control plane and admi… |
-| 2026-12-23 22:11:19 | [biatec-feature-edge](https://artifacthub.io/packages/helm/biatec-feature-edge/biatec-feature-edge) | biatec-feature-edge | 0.1.0 | Self-hosted feature flags and A/B tests for OpenFeature: edge that evaluates th… |
-| 2026-12-23 22:12:37 | [ledge](https://artifacthub.io/packages/helm/ledge/ledge) | ledge | 0.1.0 | ledge-rs — git-style version control for data lakes (stateless HTTP service ove… |
-| 2026-12-23 22:12:54 | [monize](https://artifacthub.io/packages/helm/monize/monize) | monize | 1.24.1 | Helm chart for the Monize personal finance application (backend + frontend) |
+| 2026-12-23 22:32:22 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-23 22:46:32 | [mo-backup-mysql](https://artifacthub.io/packages/helm/mogenius/mo-backup-mysql) | mogenius | 1.0.29 | This is the mogenius backup script. |
+| 2026-12-23 22:47:57 | [mo-backup](https://artifacthub.io/packages/helm/mogenius/mo-backup) | mogenius | 1.0.29 | This is the mogenius backup script. |
 
 ## Data source
 
