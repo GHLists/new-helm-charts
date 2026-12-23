@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 11:22 UTC
+## Latest list — 2026-12-23 12:19 UTC
 
-New charts added between 2026-12-23 10:22 UTC and 2026-12-23 11:22 UTC.
+New charts added between 2026-12-23 11:22 UTC and 2026-12-23 12:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T11-22-28-522639Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T12-19-11-86071Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 10:56:50 | [batch-stack](https://artifacthub.io/packages/helm/quench-batch-stack/batch-stack) | quench-batch-stack | 1.0.2026122300 | A shared queue for heavy jobs: Kueue gives each team a quota of CPU, memory and… |
+| 2026-12-23 11:47:22 | [passless-raa](https://artifacthub.io/packages/helm/passless-raa/passless-raa) | passless-raa | 0.32.0 | Passkeys for remote AI agents, through an authenticated MCP gateway |
 
 ## Data source
 
