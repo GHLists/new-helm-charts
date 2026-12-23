@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-23T22:11:19Z,biatec-feature,biatec-feature,0.1.0,Self-hosted feature flags and A/B tests for OpenFeature: control plane and admin GUI
+2026-12-23T22:11:19Z,biatec-feature-edge,biatec-feature-edge,0.1.0,Self-hosted feature flags and A/B tests for OpenFeature: edge that evaluates the flags of one environment
+2026-12-23T22:12:37Z,ledge,ledge,0.1.0,ledge-rs — git-style version control for data lakes (stateless HTTP service over object storage)
+2026-12-23T22:12:54Z,monize,monize,1.24.1,Helm chart for the Monize personal finance application (backend + frontend)

@@ -14,15 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 20:22 UTC
+## Latest list — 2026-12-23 22:19 UTC
 
-New charts added between 2026-12-23 19:20 UTC and 2026-12-23 20:22 UTC.
+New charts added between 2026-12-23 21:19 UTC and 2026-12-23 22:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T20-22-49-898972Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T22-19-24-492532Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 19:24:30 | [treebind](https://artifacthub.io/packages/helm/treebind/treebind) | treebind | 0.1.0-beta.2 | Kubernetes operator that keeps a Git repository and an application's files in s… |
+| 2026-12-23 22:11:19 | [biatec-feature](https://artifacthub.io/packages/helm/biatec-feature/biatec-feature) | biatec-feature | 0.1.0 | Self-hosted feature flags and A/B tests for OpenFeature: control plane and admi… |
+| 2026-12-23 22:11:19 | [biatec-feature-edge](https://artifacthub.io/packages/helm/biatec-feature-edge/biatec-feature-edge) | biatec-feature-edge | 0.1.0 | Self-hosted feature flags and A/B tests for OpenFeature: edge that evaluates th… |
+| 2026-12-23 22:12:37 | [ledge](https://artifacthub.io/packages/helm/ledge/ledge) | ledge | 0.1.0 | ledge-rs — git-style version control for data lakes (stateless HTTP service ove… |
+| 2026-12-23 22:12:54 | [monize](https://artifacthub.io/packages/helm/monize/monize) | monize | 1.24.1 | Helm chart for the Monize personal finance application (backend + frontend) |
 
 ## Data source
 
