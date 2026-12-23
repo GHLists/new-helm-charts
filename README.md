@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 15:20 UTC
+## Latest list — 2026-12-23 20:22 UTC
 
-New charts added between 2026-12-23 14:23 UTC and 2026-12-23 15:20 UTC.
+New charts added between 2026-12-23 19:20 UTC and 2026-12-23 20:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T15-20-49-047316Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-23T20-22-49-898972Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 14:37:22 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-23 19:24:30 | [treebind](https://artifacthub.io/packages/helm/treebind/treebind) | treebind | 0.1.0-beta.2 | Kubernetes operator that keeps a Git repository and an application's files in s… |
 
 ## Data source
 
