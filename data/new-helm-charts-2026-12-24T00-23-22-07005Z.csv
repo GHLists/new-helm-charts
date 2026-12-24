@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-23T23:41:36Z,zeroreads,zeroreads,0.1.3,Re-checks log removal rules against fresh usage evidence on a schedule. Removing lines is experimental.

@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 23:20 UTC
+## Latest list — 2026-12-24 00:23 UTC
 
-New charts added between 2026-12-23 22:19 UTC and 2026-12-23 23:20 UTC.
+New charts added between 2026-12-23 23:20 UTC and 2026-12-24 00:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-23T23-20-51-013821Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T00-23-22-07005Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-23 22:32:22 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
-| 2026-12-23 22:46:32 | [mo-backup-mysql](https://artifacthub.io/packages/helm/mogenius/mo-backup-mysql) | mogenius | 1.0.29 | This is the mogenius backup script. |
-| 2026-12-23 22:47:57 | [mo-backup](https://artifacthub.io/packages/helm/mogenius/mo-backup) | mogenius | 1.0.29 | This is the mogenius backup script. |
+| 2026-12-23 23:41:36 | [zeroreads](https://artifacthub.io/packages/helm/zeroreads/zeroreads) | zeroreads | 0.1.3 | Re-checks log removal rules against fresh usage evidence on a schedule. Removin… |
 
 ## Data source
 
