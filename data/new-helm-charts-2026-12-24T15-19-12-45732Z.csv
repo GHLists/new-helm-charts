@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-24T14:39:13Z,qorkv,qorkv,1.7.0,"Zero-Trust Hybrid RAM + AES-256-GCM Warm Disk KV, SQL, Vector & Queue Engine in Safe Rust"
+2026-12-24T14:40:59Z,kamaji-crds,clastix,0.0.0+latest,Kamaji is the Hosted Control Plane Manager for Kubernetes.
+2026-12-24T14:49:34Z,jellyfin,quench-jellyfin,1.0.2026122400,"Jellyfin: a self-hosted media server for movies, music, books and live TV with web, mobile and TV apps, with the administrator created at install and your library on a volume. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."
+2026-12-24T14:49:52Z,rundeck,quench-rundeck,1.0.2026122400,"Runbook automation: run scripts and commands across your servers on demand or on a schedule, with access control, a web UI and an API. Hardened by QuenchWorks as a nonroot, CVE-gated image, cosign-signed and pinned by digest. Starts with its own admin password and encrypted key storage, and bundles…"

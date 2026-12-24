@@ -14,16 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 14:22 UTC
+## Latest list — 2026-12-24 15:19 UTC
 
-New charts added between 2026-12-24 13:22 UTC and 2026-12-24 14:22 UTC.
+New charts added between 2026-12-24 14:22 UTC and 2026-12-24 15:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T14-22-12-327344Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T15-19-12-45732Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 14:01:03 | [fider](https://artifacthub.io/packages/helm/quench-fider/fider) | quench-fider | 1.0.2026122400 | Feedback and feature-voting portal: visitors post ideas, vote and comment, and… |
-| 2026-12-24 14:01:09 | [kavita](https://artifacthub.io/packages/helm/quench-kavita/kavita) | quench-kavita | 1.0.2026122400 | Kavita: a reading server for comics, manga and ebooks with a web reader, progre… |
+| 2026-12-24 14:39:13 | [qorkv](https://artifacthub.io/packages/helm/qorkv/qorkv) | qorkv | 1.7.0 | Zero-Trust Hybrid RAM + AES-256-GCM Warm Disk KV, SQL, Vector & Queue Engine in… |
+| 2026-12-24 14:40:59 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-24 14:49:34 | [jellyfin](https://artifacthub.io/packages/helm/quench-jellyfin/jellyfin) | quench-jellyfin | 1.0.2026122400 | Jellyfin: a self-hosted media server for movies, music, books and live TV with… |
+| 2026-12-24 14:49:52 | [rundeck](https://artifacthub.io/packages/helm/quench-rundeck/rundeck) | quench-rundeck | 1.0.2026122400 | Runbook automation: run scripts and commands across your servers on demand or o… |
 
 ## Data source
 
