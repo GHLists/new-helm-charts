@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 13:22 UTC
+## Latest list — 2026-12-24 14:22 UTC
 
-New charts added between 2026-12-24 12:19 UTC and 2026-12-24 13:22 UTC.
+New charts added between 2026-12-24 13:22 UTC and 2026-12-24 14:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T13-22-32-625431Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T14-22-12-327344Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 13:15:47 | [sharko](https://artifacthub.io/packages/helm/sharko/sharko) | sharko | 1.2.1 | Addon management for Kubernetes clusters, built on ArgoCD |
+| 2026-12-24 14:01:03 | [fider](https://artifacthub.io/packages/helm/quench-fider/fider) | quench-fider | 1.0.2026122400 | Feedback and feature-voting portal: visitors post ideas, vote and comment, and… |
+| 2026-12-24 14:01:09 | [kavita](https://artifacthub.io/packages/helm/quench-kavita/kavita) | quench-kavita | 1.0.2026122400 | Kavita: a reading server for comics, manga and ebooks with a web reader, progre… |
 
 ## Data source
 

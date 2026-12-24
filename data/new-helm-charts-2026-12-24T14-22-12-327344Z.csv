@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-24T14:01:03Z,fider,quench-fider,1.0.2026122400,"Feedback and feature-voting portal: visitors post ideas, vote and comment, and your team answers with a status. Hardened by QuenchWorks as a minimal, nonroot, CVE-gated image, cosign-signed and pinned by digest. Ships a bundled PostgreSQL by default for a self-contained install."
+2026-12-24T14:01:09Z,kavita,quench-kavita,1.0.2026122400,"Kavita: a reading server for comics, manga and ebooks with a web reader, progress sync and OPDS for reader apps, with the administrator created at install and your library on a volume. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."
