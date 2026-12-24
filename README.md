@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 04:21 UTC
+## Latest list — 2026-12-24 07:19 UTC
 
-New charts added between 2026-12-24 03:20 UTC and 2026-12-24 04:21 UTC.
+New charts added between 2026-12-24 06:19 UTC and 2026-12-24 07:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T04-21-18-800147Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T07-19-04-107049Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 03:48:05 | [openunison-k8s-cluster-management-by-group](https://artifacthub.io/packages/helm/tremolo/openunison-k8s-cluster-management-by-group) | tremolo | 0.1.0 | A Helm chart for Kubernetes |
-| 2026-12-24 03:48:05 | [openunison-vcluster-admins](https://artifacthub.io/packages/helm/tremolo/openunison-vcluster-admins) | tremolo | 0.1.0 | Generates cluster-admins for vclusters |
+| 2026-12-24 06:31:44 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 
