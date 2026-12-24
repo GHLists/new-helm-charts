@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 12:19 UTC
+## Latest list — 2026-12-24 13:22 UTC
 
-New charts added between 2026-12-24 11:21 UTC and 2026-12-24 12:19 UTC.
+New charts added between 2026-12-24 12:19 UTC and 2026-12-24 13:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T12-19-52-235724Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T13-22-32-625431Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 11:28:42 | [trstctl](https://artifacthub.io/packages/helm/trstctl/trstctl) | trstctl | 0.7.4 | The trstctl control plane (non-human-identity / certificate lifecycle managemen… |
-| 2026-12-24 11:42:01 | [dqstream](https://artifacthub.io/packages/helm/dqstream/dqstream) | dqstream | 0.1.0-rc.2 | A data quality and drift monitor for data streams |
+| 2026-12-24 13:15:47 | [sharko](https://artifacthub.io/packages/helm/sharko/sharko) | sharko | 1.2.1 | Addon management for Kubernetes clusters, built on ArgoCD |
 
 ## Data source
 
