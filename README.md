@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 17:22 UTC
+## Latest list — 2026-12-24 18:23 UTC
 
-New charts added between 2026-12-24 16:22 UTC and 2026-12-24 17:22 UTC.
+New charts added between 2026-12-24 17:22 UTC and 2026-12-24 18:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T17-22-22-668887Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T18-23-13-147162Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 16:29:26 | [kubeflow-pipelines](https://artifacthub.io/packages/helm/quench-kubeflow-pipelines/kubeflow-pipelines) | quench-kubeflow-pipelin… | 1.0.2026122400 | Build and run machine learning pipelines as containers, with a web UI, recurrin… |
+| 2026-12-24 18:09:27 | [cronjob-stack](https://artifacthub.io/packages/helm/quench-cronjob-stack/cronjob-stack) | quench-cronjob-stack | 1.0.2026122400 | Know when a scheduled job did not do its work: alerts for Kubernetes CronJobs t… |
+| 2026-12-24 18:10:18 | [volume-stack](https://artifacthub.io/packages/helm/quench-volume-stack/volume-stack) | quench-volume-stack | 1.0.2026122400 | Know before a volume is full: alerts for Kubernetes PersistentVolumes that are… |
 
 ## Data source
 
