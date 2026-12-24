@@ -14,17 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 11:21 UTC
+## Latest list — 2026-12-24 12:19 UTC
 
-New charts added between 2026-12-24 10:19 UTC and 2026-12-24 11:21 UTC.
+New charts added between 2026-12-24 11:21 UTC and 2026-12-24 12:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T11-21-50-726829Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T12-19-52-235724Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 10:37:18 | [probectl](https://artifacthub.io/packages/helm/probectl/probectl) | probectl | 0.7.10 | Self-hosted, multi-tenant, OpenTelemetry-native network observability control p… |
-| 2026-12-24 10:37:18 | [probectl-agent](https://artifacthub.io/packages/helm/probectl-agent/probectl-agent) | probectl-agent | 0.7.2 | probectl eBPF host agent DaemonSet (U-016): observe-only L3/L4 flow capture wit… |
-| 2026-12-24 10:39:53 | [nri-blockio](https://artifacthub.io/packages/helm/nri-plugins/nri-blockio) | nri-plugins | 0.16.0 | The blockio NRI plugin configures Linux block I/O classes for containers. |
+| 2026-12-24 11:28:42 | [trstctl](https://artifacthub.io/packages/helm/trstctl/trstctl) | trstctl | 0.7.4 | The trstctl control plane (non-human-identity / certificate lifecycle managemen… |
+| 2026-12-24 11:42:01 | [dqstream](https://artifacthub.io/packages/helm/dqstream/dqstream) | dqstream | 0.1.0-rc.2 | A data quality and drift monitor for data streams |
 
 ## Data source
 
