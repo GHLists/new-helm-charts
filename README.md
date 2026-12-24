@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 09:19 UTC
+## Latest list — 2026-12-24 11:21 UTC
 
-New charts added between 2026-12-24 08:20 UTC and 2026-12-24 09:19 UTC.
+New charts added between 2026-12-24 10:19 UTC and 2026-12-24 11:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T09-19-40-847889Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T11-21-50-726829Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 09:10:35 | [fess](https://artifacthub.io/packages/helm/fess/fess) | fess | 0.1.0 | Fess, an open-source enterprise search server built on OpenSearch |
+| 2026-12-24 10:37:18 | [probectl](https://artifacthub.io/packages/helm/probectl/probectl) | probectl | 0.7.10 | Self-hosted, multi-tenant, OpenTelemetry-native network observability control p… |
+| 2026-12-24 10:37:18 | [probectl-agent](https://artifacthub.io/packages/helm/probectl-agent/probectl-agent) | probectl-agent | 0.7.2 | probectl eBPF host agent DaemonSet (U-016): observe-only L3/L4 flow capture wit… |
+| 2026-12-24 10:39:53 | [nri-blockio](https://artifacthub.io/packages/helm/nri-plugins/nri-blockio) | nri-plugins | 0.16.0 | The blockio NRI plugin configures Linux block I/O classes for containers. |
 
 ## Data source
 

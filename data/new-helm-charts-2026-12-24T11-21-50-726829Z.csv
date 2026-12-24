@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-24T10:37:18Z,probectl,probectl,0.7.10,"Self-hosted, multi-tenant, OpenTelemetry-native network observability control plane. HTTPS-by-default on the control listener and ingress, with HSTS and no plaintext API hop. Ships single-tenant and multi-tenant/provider references."
+2026-12-24T10:37:18Z,probectl-agent,probectl-agent,0.7.2,"probectl eBPF host agent DaemonSet (U-016): observe-only L3/L4 flow capture with an explicit, minimal privilege contract — exact capabilities (CAP_BPF+CAP_PERFMON; fenced CAP_SYS_ADMIN break-glass only after runtime ring-buffer support is confirmed), a seccomp profile, a read-only root filesystem,…"
+2026-12-24T10:39:53Z,nri-blockio,nri-plugins,0.16.0,The blockio NRI plugin configures Linux block I/O classes for containers.
