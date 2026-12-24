@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 22:21 UTC
+## Latest list — 2026-12-24 23:22 UTC
 
-New charts added between 2026-12-24 21:19 UTC and 2026-12-24 22:21 UTC.
+New charts added between 2026-12-24 22:21 UTC and 2026-12-24 23:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T22-21-20-608648Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T23-22-12-678045Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 22:19:18 | [database-health-stack](https://artifacthub.io/packages/helm/quench-database-health-stack/database-health-stack) | quench-database-health-… | 1.0.2026122400 | Know when a database is in trouble: alerts for PostgreSQL, MySQL, MariaDB, Redi… |
+| 2026-12-24 23:08:38 | [queue-health-stack](https://artifacthub.io/packages/helm/quench-queue-health-stack/queue-health-stack) | quench-queue-health-sta… | 1.0.2026122500 | Know when messages get stuck: alerts for Kafka, RabbitMQ and NATS JetStream ser… |
 
 ## Data source
 
