@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 16:22 UTC
+## Latest list — 2026-12-24 17:22 UTC
 
-New charts added between 2026-12-24 15:19 UTC and 2026-12-24 16:22 UTC.
+New charts added between 2026-12-24 16:22 UTC and 2026-12-24 17:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T16-22-09-99204Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T17-22-22-668887Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 15:23:04 | [kratix](https://artifacthub.io/packages/helm/syntasso/kratix) | syntasso | 0.0.1 | A Helm chart for installing Kratix (https://kratix.io) |
+| 2026-12-24 16:29:26 | [kubeflow-pipelines](https://artifacthub.io/packages/helm/quench-kubeflow-pipelines/kubeflow-pipelines) | quench-kubeflow-pipelin… | 1.0.2026122400 | Build and run machine learning pipelines as containers, with a web UI, recurrin… |
 
 ## Data source
 

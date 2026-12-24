@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-24T16:29:26Z,kubeflow-pipelines,quench-kubeflow-pipelines,1.0.2026122400,"Build and run machine learning pipelines as containers, with a web UI, recurring runs, caching and a record of every artifact. Kubeflow Pipelines v2 hardened by QuenchWorks: nonroot, CVE-gated images, cosign-signed and pinned by digest, with steps that get only the permissions they use. Bundles Arg…"
