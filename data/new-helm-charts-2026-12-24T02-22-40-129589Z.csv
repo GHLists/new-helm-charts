@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-24T01:34:36Z,thanos,chpock-thanos,18.0.0,"Thanos is a highly available metrics system that can be added on top of existing Prometheus deployments, providing a global query view across all Prometheus installations."
