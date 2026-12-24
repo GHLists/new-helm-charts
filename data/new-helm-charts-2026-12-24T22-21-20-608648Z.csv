@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-24T22:19:18Z,database-health-stack,quench-database-health-stack,1.0.2026122400,"Know when a database is in trouble: alerts for PostgreSQL, MySQL, MariaDB, Redis and Valkey servers that are down, run out of connections, have a replica that falls behind or lost its primary, or are about to refuse writes, with a dashboard that shows them side by side. Exporters, Prometheus, Alert…"

@@ -14,17 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 20:20 UTC
+## Latest list — 2026-12-24 22:21 UTC
 
-New charts added between 2026-12-24 19:21 UTC and 2026-12-24 20:20 UTC.
+New charts added between 2026-12-24 21:19 UTC and 2026-12-24 22:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T20-20-53-764625Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T22-21-20-608648Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 19:48:46 | [portal-validator-helm](https://artifacthub.io/packages/helm/portal-validator/portal-validator-helm) | portal-validator | 1.13.15 | Validate authorized portals in Chromium and review TLS, redirects, authenticati… |
-| 2026-12-24 19:53:05 | [node-health-stack](https://artifacthub.io/packages/helm/quench-node-health-stack/node-health-stack) | quench-node-health-stack | 1.0.2026122400 | Know when a node is in trouble: alerts for a node that is not ready, a full dis… |
-| 2026-12-24 19:54:48 | [workload-stack](https://artifacthub.io/packages/helm/quench-workload-stack/workload-stack) | quench-workload-stack | 1.0.2026122400 | Know when an app keeps crashing: alerts for Pods that crash, run out of memory,… |
+| 2026-12-24 22:19:18 | [database-health-stack](https://artifacthub.io/packages/helm/quench-database-health-stack/database-health-stack) | quench-database-health-… | 1.0.2026122400 | Know when a database is in trouble: alerts for PostgreSQL, MySQL, MariaDB, Redi… |
 
 ## Data source
 
