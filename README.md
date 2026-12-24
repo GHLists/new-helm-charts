@@ -14,16 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 18:23 UTC
+## Latest list — 2026-12-24 19:21 UTC
 
-New charts added between 2026-12-24 17:22 UTC and 2026-12-24 18:23 UTC.
+New charts added between 2026-12-24 18:23 UTC and 2026-12-24 19:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T18-23-13-147162Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T19-21-30-807444Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 18:09:27 | [cronjob-stack](https://artifacthub.io/packages/helm/quench-cronjob-stack/cronjob-stack) | quench-cronjob-stack | 1.0.2026122400 | Know when a scheduled job did not do its work: alerts for Kubernetes CronJobs t… |
-| 2026-12-24 18:10:18 | [volume-stack](https://artifacthub.io/packages/helm/quench-volume-stack/volume-stack) | quench-volume-stack | 1.0.2026122400 | Know before a volume is full: alerts for Kubernetes PersistentVolumes that are… |
+| 2026-12-24 18:55:49 | [qorkv](https://artifacthub.io/packages/helm/qorkv/qorkv) | qorkv | 1.7.0 | Zero-Trust Hybrid RAM + AES-256-GCM Warm Disk KV, SQL, Vector & Queue Engine in… |
+| 2026-12-24 18:57:13 | [certificate-stack](https://artifacthub.io/packages/helm/quench-certificate-stack/certificate-stack) | quench-certificate-stack | 1.0.2026122400 | Know before a TLS certificate expires: alerts for every host with an Ingress an… |
+| 2026-12-24 18:59:34 | [forgejo-runner](https://artifacthub.io/packages/helm/vmtlw/forgejo-runner) | vmtlw | 13.3.0-rc.1 | Forgejo Runner with a Podman backend for Talos Kubernetes |
+| 2026-12-24 19:13:58 | [mongo-portal-helm](https://artifacthub.io/packages/helm/mongo-portal/mongo-portal-helm) | mongo-portal | 0.0.14 | Manage MongoDB on Kubernetes and OpenShift with individual database identities,… |
 
 ## Data source
 

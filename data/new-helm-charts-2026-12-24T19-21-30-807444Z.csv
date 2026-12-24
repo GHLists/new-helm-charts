@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-24T18:55:49Z,qorkv,qorkv,1.7.0,"Zero-Trust Hybrid RAM + AES-256-GCM Warm Disk KV, SQL, Vector & Queue Engine in Safe Rust"
+2026-12-24T18:57:13Z,certificate-stack,quench-certificate-stack,1.0.2026122400,"Know before a TLS certificate expires: alerts for every host with an Ingress and for the addresses you add, based on the certificate the site really serves, with a dashboard that sorts them by days left. Blackbox exporter, Prometheus, Alertmanager and Grafana, connected on install. All QuenchWorks…"
+2026-12-24T18:59:34Z,forgejo-runner,vmtlw,13.3.0-rc.1,Forgejo Runner with a Podman backend for Talos Kubernetes
+2026-12-24T19:13:58Z,mongo-portal-helm,mongo-portal,0.0.14,"Manage MongoDB on Kubernetes and OpenShift with individual database identities, optional single sign-on, role-based access and auditing."
