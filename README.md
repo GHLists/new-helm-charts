@@ -14,18 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 19:21 UTC
+## Latest list — 2026-12-24 20:20 UTC
 
-New charts added between 2026-12-24 18:23 UTC and 2026-12-24 19:21 UTC.
+New charts added between 2026-12-24 19:21 UTC and 2026-12-24 20:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-24T19-21-30-807444Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-24T20-20-53-764625Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 18:55:49 | [qorkv](https://artifacthub.io/packages/helm/qorkv/qorkv) | qorkv | 1.7.0 | Zero-Trust Hybrid RAM + AES-256-GCM Warm Disk KV, SQL, Vector & Queue Engine in… |
-| 2026-12-24 18:57:13 | [certificate-stack](https://artifacthub.io/packages/helm/quench-certificate-stack/certificate-stack) | quench-certificate-stack | 1.0.2026122400 | Know before a TLS certificate expires: alerts for every host with an Ingress an… |
-| 2026-12-24 18:59:34 | [forgejo-runner](https://artifacthub.io/packages/helm/vmtlw/forgejo-runner) | vmtlw | 13.3.0-rc.1 | Forgejo Runner with a Podman backend for Talos Kubernetes |
-| 2026-12-24 19:13:58 | [mongo-portal-helm](https://artifacthub.io/packages/helm/mongo-portal/mongo-portal-helm) | mongo-portal | 0.0.14 | Manage MongoDB on Kubernetes and OpenShift with individual database identities,… |
+| 2026-12-24 19:48:46 | [portal-validator-helm](https://artifacthub.io/packages/helm/portal-validator/portal-validator-helm) | portal-validator | 1.13.15 | Validate authorized portals in Chromium and review TLS, redirects, authenticati… |
+| 2026-12-24 19:53:05 | [node-health-stack](https://artifacthub.io/packages/helm/quench-node-health-stack/node-health-stack) | quench-node-health-stack | 1.0.2026122400 | Know when a node is in trouble: alerts for a node that is not ready, a full dis… |
+| 2026-12-24 19:54:48 | [workload-stack](https://artifacthub.io/packages/helm/quench-workload-stack/workload-stack) | quench-workload-stack | 1.0.2026122400 | Know when an app keeps crashing: alerts for Pods that crash, run out of memory,… |
 
 ## Data source
 
