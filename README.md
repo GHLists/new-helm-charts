@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 14:22 UTC
+## Latest list — 2026-12-25 21:20 UTC
 
-New charts added between 2026-12-25 13:21 UTC and 2026-12-25 14:22 UTC.
+New charts added between 2026-12-25 20:21 UTC and 2026-12-25 21:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-25T14-22-56-248523Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-25T21-20-19-955215Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-25 14:02:35 | [rustxng](https://artifacthub.io/packages/helm/qaoru/rustxng) | qaoru | 0.1.0 | Self-hosted metasearch and web-extraction server in Rust (a SearXNG rewrite) --… |
+| 2026-12-25 20:36:41 | [m18-horn-acoustics](https://artifacthub.io/packages/helm/m18-horn-acoustics/m18-horn-acoustics) | m18-horn-acoustics | 1.0.0 | Interactive web calculator for free-field sound attenuation, comparison distanc… |
 
 ## Data source
 
