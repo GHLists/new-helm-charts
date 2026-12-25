@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-25T14:02:35Z,rustxng,qaoru,0.1.0,"Self-hosted metasearch and web-extraction server in Rust (a SearXNG rewrite) -- web UI, JSON API, optional local Tantivy indexes and MCP, with configurable TOML settings and optional index persistence/crawl CronJob."

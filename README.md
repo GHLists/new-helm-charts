@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 12:22 UTC
+## Latest list — 2026-12-25 14:22 UTC
 
-New charts added between 2026-12-25 11:19 UTC and 2026-12-25 12:22 UTC.
+New charts added between 2026-12-25 13:21 UTC and 2026-12-25 14:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-25T12-22-09-182353Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-25T14-22-56-248523Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-25 11:34:52 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-25 14:02:35 | [rustxng](https://artifacthub.io/packages/helm/qaoru/rustxng) | qaoru | 0.1.0 | Self-hosted metasearch and web-extraction server in Rust (a SearXNG rewrite) --… |
 
 ## Data source
 
