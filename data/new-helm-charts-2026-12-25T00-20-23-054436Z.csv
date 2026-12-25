@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-24T23:59:17Z,ingress-health-stack,quench-ingress-health-stack,1.0.2026122500,"Know when visitors get errors: Prometheus finds your ingress-nginx, Traefik and Envoy Gateway Pods by itself, and an alert tells you which site fails, is slow or has lost its visitors, with a dashboard that lists every site. Prometheus, Alertmanager and Grafana, connected on install. All QuenchWork…"
