@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-25T04:59:14Z,quiesce,quiesce,0.1.1,"Declarative, PDB-aware maintenance windows for Kubernetes nodes"
+2026-12-25T05:02:54Z,wikihub,wikihub,0.4.3,"Open-source, self-hosted Confluence & Notion alternative with Spaces, real-time Yjs co-editing, Tiptap editor, team chat, RBAC, Confluence migration, and optional AI assistant."

@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 03:20 UTC
+## Latest list — 2026-12-25 05:20 UTC
 
-New charts added between 2026-12-25 02:20 UTC and 2026-12-25 03:20 UTC.
+New charts added between 2026-12-25 04:21 UTC and 2026-12-25 05:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-25T03-20-43-593417Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-25T05-20-20-662738Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-25 02:27:46 | [backup-health-stack](https://artifacthub.io/packages/helm/quench-backup-health-stack/backup-health-stack) | quench-backup-health-st… | 1.0.2026122500 | Know when a backup failed, is too old or does not exist: alerts for the schedul… |
+| 2026-12-25 04:59:14 | [quiesce](https://artifacthub.io/packages/helm/quiesce/quiesce) | quiesce | 0.1.1 | Declarative, PDB-aware maintenance windows for Kubernetes nodes |
+| 2026-12-25 05:02:54 | [wikihub](https://artifacthub.io/packages/helm/wikihub/wikihub) | wikihub | 0.4.3 | Open-source, self-hosted Confluence & Notion alternative with Spaces, real-time… |
 
 ## Data source
 
