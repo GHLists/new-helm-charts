@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 00:20 UTC
+## Latest list — 2026-12-25 01:22 UTC
 
-New charts added between 2026-12-24 23:22 UTC and 2026-12-25 00:20 UTC.
+New charts added between 2026-12-25 00:20 UTC and 2026-12-25 01:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-25T00-20-23-054436Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-25T01-22-19-939051Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-24 23:59:17 | [ingress-health-stack](https://artifacthub.io/packages/helm/quench-ingress-health-stack/ingress-health-stack) | quench-ingress-health-s… | 1.0.2026122500 | Know when visitors get errors: Prometheus finds your ingress-nginx, Traefik and… |
+| 2026-12-25 00:47:39 | [gitops-health-stack](https://artifacthub.io/packages/helm/quench-gitops-health-stack/gitops-health-stack) | quench-gitops-health-st… | 1.0.2026122500 | Know when Git and the cluster drift apart: alerts when Argo CD or Flux cannot d… |
 
 ## Data source
 

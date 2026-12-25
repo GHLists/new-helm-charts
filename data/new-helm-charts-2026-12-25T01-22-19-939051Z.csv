@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-25T00:47:39Z,gitops-health-stack,quench-gitops-health-stack,1.0.2026122500,"Know when Git and the cluster drift apart: alerts when Argo CD or Flux cannot deploy a change or read its source, when a controller is down, and when External Secrets stops updating a Secret, with one dashboard for all of it. kube-state-metrics, Prometheus, Alertmanager and Grafana, connected on in…"
