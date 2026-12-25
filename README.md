@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 01:22 UTC
+## Latest list — 2026-12-25 03:20 UTC
 
-New charts added between 2026-12-25 00:20 UTC and 2026-12-25 01:22 UTC.
+New charts added between 2026-12-25 02:20 UTC and 2026-12-25 03:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-25T01-22-19-939051Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-25T03-20-43-593417Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-25 00:47:39 | [gitops-health-stack](https://artifacthub.io/packages/helm/quench-gitops-health-stack/gitops-health-stack) | quench-gitops-health-st… | 1.0.2026122500 | Know when Git and the cluster drift apart: alerts when Argo CD or Flux cannot d… |
+| 2026-12-25 02:27:46 | [backup-health-stack](https://artifacthub.io/packages/helm/quench-backup-health-stack/backup-health-stack) | quench-backup-health-st… | 1.0.2026122500 | Know when a backup failed, is too old or does not exist: alerts for the schedul… |
 
 ## Data source
 
