@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 15:22 UTC
+## Latest list — 2026-12-26 18:22 UTC
 
-New charts added between 2026-12-26 14:19 UTC and 2026-12-26 15:22 UTC.
+New charts added between 2026-12-26 17:21 UTC and 2026-12-26 18:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-26T15-22-37-398634Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-26T18-22-54-548434Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-26 14:29:58 | [terrakube](https://artifacthub.io/packages/helm/terrakube-go/terrakube) | terrakube-go | 1.4.2 | Terrakube Go API with embedded console, executor, private registry, migrations,… |
+| 2026-12-26 18:04:10 | [arcadedb-operator](https://artifacthub.io/packages/helm/arcadedb-operator/arcadedb-operator) | arcadedb-operator | 0.1.0-rc.1 | Kubernetes operator that runs highly available ArcadeDB clusters |
 
 ## Data source
 

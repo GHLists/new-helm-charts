@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-26T18:04:10Z,arcadedb-operator,arcadedb-operator,0.1.0-rc.1,Kubernetes operator that runs highly available ArcadeDB clusters
