@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-26T14:29:58Z,terrakube,terrakube-go,1.4.2,"Terrakube Go API with embedded console, executor, private registry, migrations, backups and key rotation"
