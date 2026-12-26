@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-26T19:20:46Z,prometheus-vicare-exporter,prometheus-community,0.1.0,Prometheus exporter for Viessmann heating systems via the ViCare API

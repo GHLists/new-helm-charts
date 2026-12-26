@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 18:22 UTC
+## Latest list — 2026-12-26 20:21 UTC
 
-New charts added between 2026-12-26 17:21 UTC and 2026-12-26 18:22 UTC.
+New charts added between 2026-12-26 19:19 UTC and 2026-12-26 20:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-26T18-22-54-548434Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-26T20-21-33-908583Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-26 18:04:10 | [arcadedb-operator](https://artifacthub.io/packages/helm/arcadedb-operator/arcadedb-operator) | arcadedb-operator | 0.1.0-rc.1 | Kubernetes operator that runs highly available ArcadeDB clusters |
+| 2026-12-26 19:20:46 | [prometheus-vicare-exporter](https://artifacthub.io/packages/helm/prometheus-community/prometheus-vicare-exporter) | prometheus-community | 0.1.0 | Prometheus exporter for Viessmann heating systems via the ViCare API |
 
 ## Data source
 
