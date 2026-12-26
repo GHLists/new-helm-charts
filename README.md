@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 21:20 UTC
+## Latest list — 2026-12-26 12:22 UTC
 
-New charts added between 2026-12-25 20:21 UTC and 2026-12-25 21:20 UTC.
+New charts added between 2026-12-26 11:19 UTC and 2026-12-26 12:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-25T21-20-19-955215Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-26T12-22-23-285231Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-25 20:36:41 | [m18-horn-acoustics](https://artifacthub.io/packages/helm/m18-horn-acoustics/m18-horn-acoustics) | m18-horn-acoustics | 1.0.0 | Interactive web calculator for free-field sound attenuation, comparison distanc… |
+| 2026-12-26 11:28:11 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 
