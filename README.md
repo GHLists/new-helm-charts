@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 20:21 UTC
+## Latest list — 2026-12-27 01:19 UTC
 
-New charts added between 2026-12-26 19:19 UTC and 2026-12-26 20:21 UTC.
+New charts added between 2026-12-27 00:19 UTC and 2026-12-27 01:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-26T20-21-33-908583Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-27T01-19-05-504205Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-26 19:20:46 | [prometheus-vicare-exporter](https://artifacthub.io/packages/helm/prometheus-community/prometheus-vicare-exporter) | prometheus-community | 0.1.0 | Prometheus exporter for Viessmann heating systems via the ViCare API |
+| 2026-12-27 00:22:34 | [prometheus-anker-solix-exporter](https://artifacthub.io/packages/helm/prometheus-community/prometheus-anker-solix-exporter) | prometheus-community | 0.1.0 | Prometheus exporter for Anker Solix solar and battery systems via the Anker Sol… |
 
 ## Data source
 
