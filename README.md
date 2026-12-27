@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 06:22 UTC
+## Latest list — 2026-12-27 09:18 UTC
 
-New charts added between 2026-12-27 05:22 UTC and 2026-12-27 06:22 UTC.
+New charts added between 2026-12-27 08:21 UTC and 2026-12-27 09:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-27T06-22-47-933553Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-27T09-18-52-208751Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 05:43:26 | [contabo-cloud-controller-manager](https://artifacthub.io/packages/helm/contabo-cloud-controller-manager/contabo-cloud-controller-manager) | contabo-cloud-controlle… | 0.2.0 | Kubernetes cloud controller manager for Contabo. It sets the provider ID, the a… |
-| 2026-12-27 05:43:26 | [contabo-cluster-autoscaler](https://artifacthub.io/packages/helm/contabo-cluster-autoscaler/contabo-cluster-autoscaler) | contabo-cluster-autosca… | 0.2.0 | Kubernetes Cluster Autoscaler for Talos clusters on Contabo. It reuses free ser… |
+| 2026-12-27 08:51:24 | [slo-stack](https://artifacthub.io/packages/helm/quench-slo-stack/slo-stack) | quench-slo-stack | 1.0.2026122700 | Say how often a service must work, for example 99.9% over 30 days, and get told… |
+| 2026-12-27 09:06:45 | [kin-cd](https://artifacthub.io/packages/helm/kin-cd/kin-cd) | kin-cd | 0.1.2 | Sync kintone app records to Kubernetes custom resources. |
 
 ## Data source
 
