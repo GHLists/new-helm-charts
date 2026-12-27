@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 14:22 UTC
+## Latest list — 2026-12-27 15:18 UTC
 
-New charts added between 2026-12-27 13:18 UTC and 2026-12-27 14:22 UTC.
+New charts added between 2026-12-27 14:22 UTC and 2026-12-27 15:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-27T14-22-30-027296Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-27T15-18-59-94644Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 13:54:46 | [scaling-health-stack](https://artifacthub.io/packages/helm/quench-scaling-health-stack/scaling-health-stack) | quench-scaling-health-s… | 1.0.2026122700 | Know when an app cannot grow any more: alerts for an autoscaler at its limit or… |
+| 2026-12-27 14:31:41 | [prometheus-google-health-exporter](https://artifacthub.io/packages/helm/prometheus-community/prometheus-google-health-exporter) | prometheus-community | 0.1.0 | Prometheus exporter for health data from the Google Health API, e.g. synced fro… |
+| 2026-12-27 14:45:49 | [api-health-stack](https://artifacthub.io/packages/helm/quench-api-health-stack/api-health-stack) | quench-api-health-stack | 1.0.2026122700 | Know when the Kubernetes API is in trouble: alerts for a broken webhook that bl… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-27T14:31:41Z,prometheus-google-health-exporter,prometheus-community,0.1.0,"Prometheus exporter for health data from the Google Health API, e.g. synced from Health Connect"
+2026-12-27T14:45:49Z,api-health-stack,quench-api-health-stack,1.0.2026122700,"Know when the Kubernetes API is in trouble: alerts for a broken webhook that blocks or skips requests, an API extension that is down, errors, slow answers, and apps that still call an API that a coming Kubernetes version removes, with one dashboard. Prometheus, Alertmanager and Grafana. All QuenchW…"
