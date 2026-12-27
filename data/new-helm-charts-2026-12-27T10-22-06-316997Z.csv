@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-27T09:23:13Z,koivo-video-metadata,koivoai,0.1.0,"Lightweight FFprobe-ready ConfigMap and Helm metadata template for inspecting MP4 codec, framerate, and audio streams with Koivo's video metadata viewer."
+2026-12-27T09:42:20Z,dns-health-stack,quench-dns-health-stack,1.0.2026122700,"Know when the DNS of your cluster fails or slows down, before every app looks broken: it asks every DNS Pod and the DNS Service real questions, and still reaches you while cluster DNS is down. Prometheus, Alertmanager, Grafana and the blackbox exporter, connected on install. All QuenchWorks images…"
+2026-12-27T09:54:28Z,common,cacotopia,2.31.3,A Library Helm Chart for grouping common logic between bitnami charts. This chart is not deployable by itself.
+2026-12-27T09:54:28Z,new-api,cacotopia,0.4.0,A Helm chart for deploying new-api on Kubernetes
