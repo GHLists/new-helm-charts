@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 01:19 UTC
+## Latest list — 2026-12-27 02:19 UTC
 
-New charts added between 2026-12-27 00:19 UTC and 2026-12-27 01:19 UTC.
+New charts added between 2026-12-27 01:19 UTC and 2026-12-27 02:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-27T01-19-05-504205Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-27T02-19-33-841754Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 00:22:34 | [prometheus-anker-solix-exporter](https://artifacthub.io/packages/helm/prometheus-community/prometheus-anker-solix-exporter) | prometheus-community | 0.1.0 | Prometheus exporter for Anker Solix solar and battery systems via the Anker Sol… |
+| 2026-12-27 01:43:29 | [mensetsu](https://artifacthub.io/packages/helm/mensetsu/mensetsu) | mensetsu | 1.0.11 | Evidence-backed AI interview preparation platform — CV/JD analysis, hybrid RAG,… |
 
 ## Data source
 
