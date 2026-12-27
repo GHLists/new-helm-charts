@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 03:20 UTC
+## Latest list — 2026-12-27 06:22 UTC
 
-New charts added between 2026-12-27 02:19 UTC and 2026-12-27 03:20 UTC.
+New charts added between 2026-12-27 05:22 UTC and 2026-12-27 06:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-27T03-20-12-57225Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-27T06-22-47-933553Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 02:33:50 | [dnsweaver](https://artifacthub.io/packages/helm/dnsweaver/dnsweaver) | dnsweaver | 3.7.1 | Automatic DNS records for containers, VMs and clusters |
+| 2026-12-27 05:43:26 | [contabo-cloud-controller-manager](https://artifacthub.io/packages/helm/contabo-cloud-controller-manager/contabo-cloud-controller-manager) | contabo-cloud-controlle… | 0.2.0 | Kubernetes cloud controller manager for Contabo. It sets the provider ID, the a… |
+| 2026-12-27 05:43:26 | [contabo-cluster-autoscaler](https://artifacthub.io/packages/helm/contabo-cluster-autoscaler/contabo-cluster-autoscaler) | contabo-cluster-autosca… | 0.2.0 | Kubernetes Cluster Autoscaler for Talos clusters on Contabo. It reuses free ser… |
 
 ## Data source
 

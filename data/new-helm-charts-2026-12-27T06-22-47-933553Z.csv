@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-27T05:43:26Z,contabo-cloud-controller-manager,contabo-cloud-controller-manager,0.2.0,"Kubernetes cloud controller manager for Contabo. It sets the provider ID, the addresses and the location of nodes, and it manages Services of type LoadBalancer on the Contabo load balancer. The load balancer is part of Contabo Labs and is not stable."
+2026-12-27T05:43:26Z,contabo-cluster-autoscaler,contabo-cluster-autoscaler,0.2.0,"Kubernetes Cluster Autoscaler for Talos clusters on Contabo. It reuses free servers of a shared pool, cancels the servers that it releases, and can buy servers within the limits of the owner."
