@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-27T13:54:46Z,scaling-health-stack,quench-scaling-health-stack,1.0.2026122700,"Know when an app cannot grow any more: alerts for an autoscaler at its limit or without metrics, a namespace quota that is almost full or refuses Pods, and a disruption budget that blocks every node drain, with one dashboard. kube-state-metrics, Prometheus, Alertmanager and Grafana. All QuenchWorks…"

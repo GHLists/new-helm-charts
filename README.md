@@ -14,18 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 10:22 UTC
+## Latest list — 2026-12-27 14:22 UTC
 
-New charts added between 2026-12-27 09:18 UTC and 2026-12-27 10:22 UTC.
+New charts added between 2026-12-27 13:18 UTC and 2026-12-27 14:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-27T10-22-06-316997Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-27T14-22-30-027296Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 09:23:13 | [koivo-video-metadata](https://artifacthub.io/packages/helm/koivoai/koivo-video-metadata) | koivoai | 0.1.0 | Lightweight FFprobe-ready ConfigMap and Helm metadata template for inspecting M… |
-| 2026-12-27 09:42:20 | [dns-health-stack](https://artifacthub.io/packages/helm/quench-dns-health-stack/dns-health-stack) | quench-dns-health-stack | 1.0.2026122700 | Know when the DNS of your cluster fails or slows down, before every app looks b… |
-| 2026-12-27 09:54:28 | [common](https://artifacthub.io/packages/helm/cacotopia/common) | cacotopia | 2.31.3 | A Library Helm Chart for grouping common logic between bitnami charts. This cha… |
-| 2026-12-27 09:54:28 | [new-api](https://artifacthub.io/packages/helm/cacotopia/new-api) | cacotopia | 0.4.0 | A Helm chart for deploying new-api on Kubernetes |
+| 2026-12-27 13:54:46 | [scaling-health-stack](https://artifacthub.io/packages/helm/quench-scaling-health-stack/scaling-health-stack) | quench-scaling-health-s… | 1.0.2026122700 | Know when an app cannot grow any more: alerts for an autoscaler at its limit or… |
 
 ## Data source
 
