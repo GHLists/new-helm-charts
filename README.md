@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 15:18 UTC
+## Latest list — 2026-12-27 18:22 UTC
 
-New charts added between 2026-12-27 14:22 UTC and 2026-12-27 15:18 UTC.
+New charts added between 2026-12-27 17:21 UTC and 2026-12-27 18:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-27T15-18-59-94644Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-27T18-22-09-691047Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 14:31:41 | [prometheus-google-health-exporter](https://artifacthub.io/packages/helm/prometheus-community/prometheus-google-health-exporter) | prometheus-community | 0.1.0 | Prometheus exporter for health data from the Google Health API, e.g. synced fro… |
-| 2026-12-27 14:45:49 | [api-health-stack](https://artifacthub.io/packages/helm/quench-api-health-stack/api-health-stack) | quench-api-health-stack | 1.0.2026122700 | Know when the Kubernetes API is in trouble: alerts for a broken webhook that bl… |
+| 2026-12-27 17:30:44 | [daemongrid](https://artifacthub.io/packages/helm/daemongrid/daemongrid) | daemongrid | 0.3.4 | AI runtime and edge defense for Kubernetes: inline WAF gateway, Falco-fed AI an… |
+| 2026-12-27 17:39:48 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 
