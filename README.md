@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 02:19 UTC
+## Latest list — 2026-12-27 03:20 UTC
 
-New charts added between 2026-12-27 01:19 UTC and 2026-12-27 02:19 UTC.
+New charts added between 2026-12-27 02:19 UTC and 2026-12-27 03:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-27T02-19-33-841754Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-27T03-20-12-57225Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 01:43:29 | [mensetsu](https://artifacthub.io/packages/helm/mensetsu/mensetsu) | mensetsu | 1.0.11 | Evidence-backed AI interview preparation platform — CV/JD analysis, hybrid RAG,… |
+| 2026-12-27 02:33:50 | [dnsweaver](https://artifacthub.io/packages/helm/dnsweaver/dnsweaver) | dnsweaver | 3.7.1 | Automatic DNS records for containers, VMs and clusters |
 
 ## Data source
 
