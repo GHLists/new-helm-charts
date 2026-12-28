@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 15:19 UTC
+## Latest list — 2026-12-28 16:20 UTC
 
-New charts added between 2026-12-28 14:19 UTC and 2026-12-28 15:19 UTC.
+New charts added between 2026-12-28 15:19 UTC and 2026-12-28 16:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T15-19-25-42478Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T16-20-23-319585Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 14:31:19 | [napoli](https://artifacthub.io/packages/helm/jfwenisch/napoli) | jfwenisch | 0.0.2 | See and shape network traffic in Kubernetes and OpenShift |
-| 2026-12-28 15:07:41 | [design-stack](https://artifacthub.io/packages/helm/quench-design-stack/design-stack) | quench-design-stack | 1.0.2026122800 | Penpot with single sign-on, connected after one install: design and prototype i… |
+| 2026-12-28 16:02:51 | [document-stack](https://artifacthub.io/packages/helm/quench-document-stack/document-stack) | quench-document-stack | 1.0.2026122800 | A paperless office with single sign-on, connected after one install: Paperless-… |
+| 2026-12-28 16:03:54 | [photo-stack](https://artifacthub.io/packages/helm/quench-photo-stack/photo-stack) | quench-photo-stack | 1.0.2026122800 | Your photos and videos with single sign-on, connected after one install: Immich… |
 
 ## Data source
 
