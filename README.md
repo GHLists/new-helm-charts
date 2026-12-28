@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 19:19 UTC
+## Latest list — 2026-12-28 20:18 UTC
 
-New charts added between 2026-12-28 18:21 UTC and 2026-12-28 19:19 UTC.
+New charts added between 2026-12-28 19:19 UTC and 2026-12-28 20:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T19-19-27-709451Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T20-18-51-862769Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 18:27:30 | [task-stack](https://artifacthub.io/packages/helm/quench-task-stack/task-stack) | quench-task-stack | 1.0.2026122800 | Tasks for a team with single sign-on, connected after one install: Vikunja for… |
-| 2026-12-28 18:27:34 | [wiki-stack](https://artifacthub.io/packages/helm/quench-wiki-stack/wiki-stack) | quench-wiki-stack | 1.0.2026122800 | A wiki with single sign-on, connected after one install: your team writes in Bo… |
+| 2026-12-28 20:07:56 | [git-stack](https://artifacthub.io/packages/helm/quench-git-stack/git-stack) | quench-git-stack | 1.0.2026122800 | Git hosting with single sign-on, connected after one install: code, reviews, is… |
 
 ## Data source
 

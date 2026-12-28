@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-28T20:07:56Z,git-stack,quench-git-stack,1.0.2026122800,"Git hosting with single sign-on, connected after one install: code, reviews, issues and packages in Gitea, and your team signs in with the accounts of a Keycloak that comes along. Groups in Keycloak decide who is an admin, and can fill the teams. QuenchWorks images: built from source, CVE-gated, co…"
