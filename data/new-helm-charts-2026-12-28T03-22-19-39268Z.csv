@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-28T02:47:59Z,suite,startx,21.3.509,"Helm chart used to install the La Suite numerique operator (lsn-operator), to declare its platform and suites, and to deploy the La Suite root (AppProject and Applications)"

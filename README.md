@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 01:18 UTC
+## Latest list — 2026-12-28 03:22 UTC
 
-New charts added between 2026-12-28 00:18 UTC and 2026-12-28 01:18 UTC.
+New charts added between 2026-12-28 02:22 UTC and 2026-12-28 03:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T01-18-58-74805Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T03-22-19-39268Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 01:03:01 | [arneb](https://artifacthub.io/packages/helm/arneb/arneb) | arneb | 0.3.6 | Arneb distributed SQL query engine (coordinator + workers) |
+| 2026-12-28 02:47:59 | [suite](https://artifacthub.io/packages/helm/startx/suite) | startx | 21.3.509 | Helm chart used to install the La Suite numerique operator (lsn-operator), to d… |
 
 ## Data source
 
