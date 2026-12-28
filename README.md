@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 18:22 UTC
+## Latest list — 2026-12-28 00:18 UTC
 
-New charts added between 2026-12-27 17:21 UTC and 2026-12-27 18:22 UTC.
+New charts added between 2026-12-27 23:21 UTC and 2026-12-28 00:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-27T18-22-09-691047Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T00-18-58-091122Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 17:30:44 | [daemongrid](https://artifacthub.io/packages/helm/daemongrid/daemongrid) | daemongrid | 0.3.4 | AI runtime and edge defense for Kubernetes: inline WAF gateway, Falco-fed AI an… |
-| 2026-12-27 17:39:48 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
+| 2026-12-27 23:22:59 | [kmp](https://artifacthub.io/packages/helm/kmp/kmp) | kmp | 0.1.9 | Local-first agent memory that preserves what happened, when and why |
 
 ## Data source
 
