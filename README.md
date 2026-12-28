@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 16:20 UTC
+## Latest list — 2026-12-28 17:20 UTC
 
-New charts added between 2026-12-28 15:19 UTC and 2026-12-28 16:20 UTC.
+New charts added between 2026-12-28 16:20 UTC and 2026-12-28 17:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T16-20-23-319585Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T17-20-44-815445Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 16:02:51 | [document-stack](https://artifacthub.io/packages/helm/quench-document-stack/document-stack) | quench-document-stack | 1.0.2026122800 | A paperless office with single sign-on, connected after one install: Paperless-… |
-| 2026-12-28 16:03:54 | [photo-stack](https://artifacthub.io/packages/helm/quench-photo-stack/photo-stack) | quench-photo-stack | 1.0.2026122800 | Your photos and videos with single sign-on, connected after one install: Immich… |
+| 2026-12-28 16:48:39 | [password-stack](https://artifacthub.io/packages/helm/quench-password-stack/password-stack) | quench-password-stack | 1.0.2026122800 | A password manager with single sign-on, connected after one install: Vaultwarde… |
 
 ## Data source
 

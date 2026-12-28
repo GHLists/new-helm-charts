@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-28T16:48:39Z,password-stack,quench-password-stack,1.0.2026122800,"A password manager with single sign-on, connected after one install: Vaultwarden for the Bitwarden apps, and people sign in with the accounts of a Keycloak that comes along. Nobody without such an account gets a vault, and an account that you switch off loses its access. QuenchWorks images: built f…"
