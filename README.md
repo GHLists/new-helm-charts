@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 12:18 UTC
+## Latest list — 2026-12-28 14:19 UTC
 
-New charts added between 2026-12-28 11:21 UTC and 2026-12-28 12:18 UTC.
+New charts added between 2026-12-28 13:20 UTC and 2026-12-28 14:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T12-18-58-554908Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T14-19-51-331981Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 11:46:01 | [cluster-health-stack](https://artifacthub.io/packages/helm/quench-cluster-health-stack/cluster-health-stack) | quench-cluster-health-s… | 1.0.2026122800 | The most useful alerts for a Kubernetes cluster in one chart: apps that crash o… |
-| 2026-12-28 11:46:39 | [relaybridge](https://artifacthub.io/packages/helm/relayguard/relaybridge) | relayguard | 0.4.2 | Docker-Service RelayBridge - connector for pentests and continuous security tes… |
+| 2026-12-28 13:28:27 | [penpot](https://artifacthub.io/packages/helm/quench-penpot/penpot) | quench-penpot | 1.0.2026122800 | Penpot: design and prototype in the browser, open source, for whole teams. The… |
+| 2026-12-28 14:17:40 | [helpdesk-stack](https://artifacthub.io/packages/helm/quench-helpdesk-stack/helpdesk-stack) | quench-helpdesk-stack | 1.0.2026122800 | A help desk with single sign-on, connected after one install: Zammad for the ti… |
 
 ## Data source
 

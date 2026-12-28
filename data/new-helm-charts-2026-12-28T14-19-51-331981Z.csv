@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-28T13:28:27Z,penpot,quench-penpot,1.0.2026122800,"Penpot: design and prototype in the browser, open source, for whole teams. The backend and the web app in one Pod with a volume for uploads, on the bundled PostgreSQL and Valkey. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-28T14:17:40Z,helpdesk-stack,quench-helpdesk-stack,1.0.2026122800,"A help desk with single sign-on, connected after one install: Zammad for the tickets and Keycloak for the sign-in, each with its own PostgreSQL. The first admin of Zammad exists before the page opens, so no visitor can claim it. QuenchWorks images: built from source, CVE-gated, cosign-signed and pi…"
