@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-28T11:46:01Z,cluster-health-stack,quench-cluster-health-stack,1.0.2026122800,"The most useful alerts for a Kubernetes cluster in one chart: apps that crash or do not start, CronJobs that fail or do not run, autoscalers and quotas at their limit, volumes and disks that fill up, nodes in trouble and a Kubernetes API that fails, with seven dashboards and one place to set who is…"
+2026-12-28T11:46:39Z,relaybridge,relayguard,0.4.2,Docker-Service RelayBridge - connector for pentests and continuous security tests (OmniScan / DriftWatch) in your network. Opens no inbound ports; works only with a registration key from Docker-Service.
