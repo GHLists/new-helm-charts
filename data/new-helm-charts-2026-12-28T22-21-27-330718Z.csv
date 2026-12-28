@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-28T21:48:44Z,inventory-stack,quench-inventory-stack,1.0.2026122800,"The things a household or a team owns, with single sign-on, connected after one install: Homebox for items, places, labels, warranties and receipts, and people sign in with the accounts of a Keycloak that comes along. QuenchWorks images: built from source, CVE-gated, cosign-signed and pinned by dig…"

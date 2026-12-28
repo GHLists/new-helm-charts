@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 21:21 UTC
+## Latest list — 2026-12-28 22:21 UTC
 
-New charts added between 2026-12-28 20:18 UTC and 2026-12-28 21:21 UTC.
+New charts added between 2026-12-28 21:21 UTC and 2026-12-28 22:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T21-21-52-315342Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T22-21-27-330718Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 20:57:14 | [bookmark-stack](https://artifacthub.io/packages/helm/quench-bookmark-stack/bookmark-stack) | quench-bookmark-stack | 1.0.2026122800 | Bookmarks for a household or a team with single sign-on, connected after one in… |
-| 2026-12-28 20:57:37 | [recipe-stack](https://artifacthub.io/packages/helm/quench-recipe-stack/recipe-stack) | quench-recipe-stack | 1.0.2026122800 | Recipes for a household or a team with single sign-on, connected after one inst… |
+| 2026-12-28 21:48:44 | [inventory-stack](https://artifacthub.io/packages/helm/quench-inventory-stack/inventory-stack) | quench-inventory-stack | 1.0.2026122800 | The things a household or a team owns, with single sign-on, connected after one… |
 
 ## Data source
 
