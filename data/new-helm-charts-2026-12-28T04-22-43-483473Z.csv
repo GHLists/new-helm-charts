@@ -1,0 +1,6 @@
+created_at,chart,repository,version,description
+2026-12-28T03:23:23Z,atlassian-mcp,mcp-helm-charts,0.1.0,"mcp-atlassian, a community MCP server for Jira and Confluence, on Kubernetes over Streamable HTTP"
+2026-12-28T03:23:23Z,github-mcp,mcp-helm-charts,0.1.0,"The GitHub MCP server over HTTP, where each client sends its own GitHub token"
+2026-12-28T03:23:24Z,mcp-common,mcp-helm-charts,0.1.0,Library chart with the templates and defaults of the Model Context Protocol (MCP) server charts in this repository; not installable
+2026-12-28T03:23:24Z,perses-mcp,mcp-helm-charts,0.1.0,"The Perses MCP server, read-only by default, with no authentication of its own"
+2026-12-28T03:23:24Z,toolbox-mcp,mcp-helm-charts,0.1.0,MCP Toolbox on a scratch SQLite database that anyone who reaches it can query
