@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 00:18 UTC
+## Latest list — 2026-12-28 01:18 UTC
 
-New charts added between 2026-12-27 23:21 UTC and 2026-12-28 00:18 UTC.
+New charts added between 2026-12-28 00:18 UTC and 2026-12-28 01:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T00-18-58-091122Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T01-18-58-74805Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-27 23:22:59 | [kmp](https://artifacthub.io/packages/helm/kmp/kmp) | kmp | 0.1.9 | Local-first agent memory that preserves what happened, when and why |
+| 2026-12-28 01:03:01 | [arneb](https://artifacthub.io/packages/helm/arneb/arneb) | arneb | 0.3.6 | Arneb distributed SQL query engine (coordinator + workers) |
 
 ## Data source
 

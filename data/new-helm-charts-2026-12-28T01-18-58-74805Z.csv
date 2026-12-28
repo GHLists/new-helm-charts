@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-28T01:03:01Z,arneb,arneb,0.3.6,Arneb distributed SQL query engine (coordinator + workers)
