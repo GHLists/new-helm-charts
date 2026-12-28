@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 17:20 UTC
+## Latest list — 2026-12-28 18:21 UTC
 
-New charts added between 2026-12-28 16:20 UTC and 2026-12-28 17:20 UTC.
+New charts added between 2026-12-28 17:20 UTC and 2026-12-28 18:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T17-20-44-815445Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T18-21-55-906147Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 16:48:39 | [password-stack](https://artifacthub.io/packages/helm/quench-password-stack/password-stack) | quench-password-stack | 1.0.2026122800 | A password manager with single sign-on, connected after one install: Vaultwarde… |
+| 2026-12-28 17:27:18 | [openpanel](https://artifacthub.io/packages/helm/korioinc/openpanel) | korioinc | 0.1.1 | OpenPanel with operator-managed Apache Kafka, ClickHouse and Keeper |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-28T17:27:18Z,openpanel,korioinc,0.1.1,"OpenPanel with operator-managed Apache Kafka, ClickHouse and Keeper"
