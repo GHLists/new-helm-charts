@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 14:19 UTC
+## Latest list — 2026-12-28 15:19 UTC
 
-New charts added between 2026-12-28 13:20 UTC and 2026-12-28 14:19 UTC.
+New charts added between 2026-12-28 14:19 UTC and 2026-12-28 15:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T14-19-51-331981Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T15-19-25-42478Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 13:28:27 | [penpot](https://artifacthub.io/packages/helm/quench-penpot/penpot) | quench-penpot | 1.0.2026122800 | Penpot: design and prototype in the browser, open source, for whole teams. The… |
-| 2026-12-28 14:17:40 | [helpdesk-stack](https://artifacthub.io/packages/helm/quench-helpdesk-stack/helpdesk-stack) | quench-helpdesk-stack | 1.0.2026122800 | A help desk with single sign-on, connected after one install: Zammad for the ti… |
+| 2026-12-28 14:31:19 | [napoli](https://artifacthub.io/packages/helm/jfwenisch/napoli) | jfwenisch | 0.0.2 | See and shape network traffic in Kubernetes and OpenShift |
+| 2026-12-28 15:07:41 | [design-stack](https://artifacthub.io/packages/helm/quench-design-stack/design-stack) | quench-design-stack | 1.0.2026122800 | Penpot with single sign-on, connected after one install: design and prototype i… |
 
 ## Data source
 
