@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 18:21 UTC
+## Latest list — 2026-12-28 19:19 UTC
 
-New charts added between 2026-12-28 17:20 UTC and 2026-12-28 18:21 UTC.
+New charts added between 2026-12-28 18:21 UTC and 2026-12-28 19:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-28T18-21-55-906147Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-28T19-19-27-709451Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 17:27:18 | [openpanel](https://artifacthub.io/packages/helm/korioinc/openpanel) | korioinc | 0.1.1 | OpenPanel with operator-managed Apache Kafka, ClickHouse and Keeper |
+| 2026-12-28 18:27:30 | [task-stack](https://artifacthub.io/packages/helm/quench-task-stack/task-stack) | quench-task-stack | 1.0.2026122800 | Tasks for a team with single sign-on, connected after one install: Vikunja for… |
+| 2026-12-28 18:27:34 | [wiki-stack](https://artifacthub.io/packages/helm/quench-wiki-stack/wiki-stack) | quench-wiki-stack | 1.0.2026122800 | A wiki with single sign-on, connected after one install: your team writes in Bo… |
 
 ## Data source
 
