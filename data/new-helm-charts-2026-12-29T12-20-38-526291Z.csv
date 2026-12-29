@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T12:13:30Z,rauthy,quench-rauthy,1.0.2026122900,"Rauthy: a small OpenID Connect and OAuth provider with passkeys, an admin UI and its own embedded database, no external one to run. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."

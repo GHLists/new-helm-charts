@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 11:23 UTC
+## Latest list — 2026-12-29 12:20 UTC
 
-New charts added between 2026-12-29 10:20 UTC and 2026-12-29 11:23 UTC.
+New charts added between 2026-12-29 11:23 UTC and 2026-12-29 12:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T11-23-01-041469Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T12-20-38-526291Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 10:31:23 | [dagu](https://artifacthub.io/packages/helm/quench-dagu/dagu) | quench-dagu | 1.0.2026122901 | Dagu: a workflow engine with a web UI, without a database. Workflows are YAML f… |
+| 2026-12-29 12:13:30 | [rauthy](https://artifacthub.io/packages/helm/quench-rauthy/rauthy) | quench-rauthy | 1.0.2026122900 | Rauthy: a small OpenID Connect and OAuth provider with passkeys, an admin UI an… |
 
 ## Data source
 
