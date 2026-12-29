@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T05:22:28Z,netbox-stack,quench-netbox-stack,1.0.2026122902,"Your networks, addresses, racks and devices in one place with single sign-on, connected after one install: NetBox, and a Keycloak that comes along for the accounts. QuenchWorks images: built from source or from the official release, CVE-gated, cosign-signed and pinned by digest."

@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 04:19 UTC
+## Latest list — 2026-12-29 06:21 UTC
 
-New charts added between 2026-12-29 03:22 UTC and 2026-12-29 04:19 UTC.
+New charts added between 2026-12-29 05:20 UTC and 2026-12-29 06:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T04-19-42-186882Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T06-21-10-66405Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 03:42:50 | [ansible-stack](https://artifacthub.io/packages/helm/quench-ansible-stack/ansible-stack) | quench-ansible-stack | 1.0.2026122900 | Ansible, OpenTofu and scripts from the browser with single sign-on, connected a… |
+| 2026-12-29 05:22:28 | [netbox-stack](https://artifacthub.io/packages/helm/quench-netbox-stack/netbox-stack) | quench-netbox-stack | 1.0.2026122902 | Your networks, addresses, racks and devices in one place with single sign-on, c… |
 
 ## Data source
 
