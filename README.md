@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 12:20 UTC
+## Latest list — 2026-12-29 14:20 UTC
 
-New charts added between 2026-12-29 11:23 UTC and 2026-12-29 12:20 UTC.
+New charts added between 2026-12-29 13:23 UTC and 2026-12-29 14:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T12-20-38-526291Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T14-20-34-468207Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 12:13:30 | [rauthy](https://artifacthub.io/packages/helm/quench-rauthy/rauthy) | quench-rauthy | 1.0.2026122900 | Rauthy: a small OpenID Connect and OAuth provider with passkeys, an admin UI an… |
+| 2026-12-29 13:57:43 | [tetragon-falco-ports](https://artifacthub.io/packages/helm/tetragon-falco-ports/tetragon-falco-ports) | tetragon-falco-ports | 0.1.1 | Falco rules as Tetragon TracingPolicies. Needs Tetragon 1.8 in the cluster. |
 
 ## Data source
 
