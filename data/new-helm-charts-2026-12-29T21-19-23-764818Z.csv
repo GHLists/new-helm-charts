@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T20:46:05Z,libredesk,quench-libredesk,1.0.2026122900,"Libredesk: a customer support desk with shared e-mail inboxes, live chat for your website, automations and a help center, on the bundled PostgreSQL and Valkey. The first admin has a generated password. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."

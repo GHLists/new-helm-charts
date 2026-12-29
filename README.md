@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 19:21 UTC
+## Latest list — 2026-12-29 21:19 UTC
 
-New charts added between 2026-12-29 18:22 UTC and 2026-12-29 19:21 UTC.
+New charts added between 2026-12-29 20:21 UTC and 2026-12-29 21:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T19-21-30-72442Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T21-19-23-764818Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 19:02:55 | [dkron](https://artifacthub.io/packages/helm/quench-dkron/dkron) | quench-dkron | 1.0.2026122900 | Dkron: distributed cron. Three servers choose a leader that starts jobs on time… |
+| 2026-12-29 20:46:05 | [libredesk](https://artifacthub.io/packages/helm/quench-libredesk/libredesk) | quench-libredesk | 1.0.2026122900 | Libredesk: a customer support desk with shared e-mail inboxes, live chat for yo… |
 
 ## Data source
 
