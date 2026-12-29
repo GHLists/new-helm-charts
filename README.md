@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 02:21 UTC
+## Latest list — 2026-12-29 04:19 UTC
 
-New charts added between 2026-12-29 01:19 UTC and 2026-12-29 02:21 UTC.
+New charts added between 2026-12-29 03:22 UTC and 2026-12-29 04:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T02-21-17-307501Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T04-19-42-186882Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 02:02:37 | [tracking-stack](https://artifacthub.io/packages/helm/quench-tracking-stack/tracking-stack) | quench-tracking-stack | 1.0.2026122900 | GPS tracking with single sign-on, connected after one install: Traccar for vehi… |
+| 2026-12-29 03:42:50 | [ansible-stack](https://artifacthub.io/packages/helm/quench-ansible-stack/ansible-stack) | quench-ansible-stack | 1.0.2026122900 | Ansible, OpenTofu and scripts from the browser with single sign-on, connected a… |
 
 ## Data source
 

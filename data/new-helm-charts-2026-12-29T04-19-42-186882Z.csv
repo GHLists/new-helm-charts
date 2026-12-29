@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T03:42:50Z,ansible-stack,quench-ansible-stack,1.0.2026122900,"Ansible, OpenTofu and scripts from the browser with single sign-on, connected after one install: Semaphore UI runs them from your Git repositories, and people sign in with the accounts of a Keycloak that comes along. QuenchWorks images: built from source or from the official release, CVE-gated, cos…"
