@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-29T07:24:42Z,kamaji-crds,clastix,0.0.0+latest,Kamaji is the Hosted Control Plane Manager for Kubernetes.
+2026-12-29T07:54:44Z,error-tracking-stack,quench-error-tracking-stack,1.0.2026122900,"The errors of your apps in one place with single sign-on, connected after one install: GlitchTip, which takes the SDKs of Sentry, and a Keycloak that comes along for the accounts. QuenchWorks images: built from source or from the official release, CVE-gated, cosign-signed and pinned by digest."
