@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-29T23:12:28Z,answer,quench-answer,1.0.2026123000,"Apache Answer: a question and answer site for your team, product or community, with votes, tags, reputation and search, on the bundled PostgreSQL. The first admin has a generated password, and the web installer never opens. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by di…"
+2026-12-29T23:18:55Z,verdictan,verdictan,0.6.97,Run the Verdictan AI governance gateway with a local policy file
