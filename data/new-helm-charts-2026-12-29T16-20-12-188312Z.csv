@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T15:37:01Z,unprobe,quench-unprobe,1.0.2026122900,"unprobe: finds Kubernetes containers that their own liveness probe keeps restarting. One operator Deployment, no node agent and no access to the kubelet: it reads pods and events, tells a probe that ran out of time from a probe that is right, writes a ProbeReport per workload, records Events, and g…"

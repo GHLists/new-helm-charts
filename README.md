@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 15:23 UTC
+## Latest list — 2026-12-29 16:20 UTC
 
-New charts added between 2026-12-29 14:20 UTC and 2026-12-29 15:23 UTC.
+New charts added between 2026-12-29 15:23 UTC and 2026-12-29 16:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T15-23-51-777588Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T16-20-12-188312Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 15:00:22 | [idwick](https://artifacthub.io/packages/helm/idwick/idwick) | idwick | 0.8.0 | Lightweight, headless-first self-hosted OpenID Connect (OIDC) Identity Provider… |
+| 2026-12-29 15:37:01 | [unprobe](https://artifacthub.io/packages/helm/quench-unprobe/unprobe) | quench-unprobe | 1.0.2026122900 | unprobe: finds Kubernetes containers that their own liveness probe keeps restar… |
 
 ## Data source
 
