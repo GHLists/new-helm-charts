@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T02:02:37Z,tracking-stack,quench-tracking-stack,1.0.2026122900,"GPS tracking with single sign-on, connected after one install: Traccar for vehicles, phones and other trackers on a live map, and people sign in with the accounts of a Keycloak that comes along. QuenchWorks images: built from source or from the official release, CVE-gated, cosign-signed and pinned…"
