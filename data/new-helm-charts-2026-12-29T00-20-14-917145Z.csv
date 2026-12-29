@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-28T23:45:19Z,sheets-stack,quench-sheets-stack,1.0.2026122900,"Shared spreadsheets with single sign-on, connected after one install: Grist for tables, relations, Python formulas and forms, and people sign in with the accounts of a Keycloak that comes along. QuenchWorks images: built from source, CVE-gated, cosign-signed and pinned by digest."
