@@ -14,16 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 08:22 UTC
+## Latest list — 2026-12-29 09:20 UTC
 
-New charts added between 2026-12-29 07:21 UTC and 2026-12-29 08:22 UTC.
+New charts added between 2026-12-29 08:22 UTC and 2026-12-29 09:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T08-22-34-009905Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T09-20-38-49012Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 07:24:42 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
-| 2026-12-29 07:54:44 | [error-tracking-stack](https://artifacthub.io/packages/helm/quench-error-tracking-stack/error-tracking-stack) | quench-error-tracking-s… | 1.0.2026122900 | The errors of your apps in one place with single sign-on, connected after one i… |
+| 2026-12-29 08:46:01 | [library-stack](https://artifacthub.io/packages/helm/quench-library-stack/library-stack) | quench-library-stack | 1.0.2026122900 | Your books, comics and manga in the browser with single sign-on, connected afte… |
+| 2026-12-29 08:59:49 | [aegis-os](https://artifacthub.io/packages/helm/aegis-os/aegis-os) | aegis-os | 5.0.0 | Autonomous Cyber-Immune & Self-Healing MAPE-K Platform — Embedded Coraza WAF v3… |
+| 2026-12-29 09:01:55 | [khoist](https://artifacthub.io/packages/helm/khoist/khoist) | khoist | 9.0.7 | Controller, registry, and example for portable composable data products |
+| 2026-12-29 09:04:49 | [ksail-operator](https://artifacthub.io/packages/helm/ksail-operator/ksail-operator) | ksail-operator | 7.176.1 | Create and manage Kubernetes clusters from inside Kubernetes. Declare Vanilla,… |
 
 ## Data source
 

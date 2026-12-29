@@ -1,0 +1,5 @@
+created_at,chart,repository,version,description
+2026-12-29T08:46:01Z,library-stack,quench-library-stack,1.0.2026122900,"Your books, comics and manga in the browser with single sign-on, connected after one install: Kavita, a reading server, and a Keycloak that comes along for the accounts. QuenchWorks images: built from source or from the official release, CVE-gated, cosign-signed and pinned by digest."
+2026-12-29T08:59:49Z,aegis-os,aegis-os,5.0.0,"Autonomous Cyber-Immune & Self-Healing MAPE-K Platform — Embedded Coraza WAF v3 + OWASP CRS v4 Go Edge Gateway (HTTP/2 + HTTP/3 QUIC), Proxy-WASM Filter, Envoy ext_authz, OpenAPI Positive-Security & Stateful Shadow Honeypot, Learned SQL AST RASP, eBPF Bridge & Pure ML"
+2026-12-29T09:01:55Z,khoist,khoist,9.0.7,"Controller, registry, and example for portable composable data products"
+2026-12-29T09:04:49Z,ksail-operator,ksail-operator,7.176.1,"Create and manage Kubernetes clusters from inside Kubernetes. Declare Vanilla, K3s, Talos, VCluster and cloud clusters as resources, with a built-in web UI and REST API."
