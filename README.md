@@ -14,18 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 09:20 UTC
+## Latest list — 2026-12-29 10:20 UTC
 
-New charts added between 2026-12-29 08:22 UTC and 2026-12-29 09:20 UTC.
+New charts added between 2026-12-29 09:20 UTC and 2026-12-29 10:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T09-20-38-49012Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T10-20-53-226235Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 08:46:01 | [library-stack](https://artifacthub.io/packages/helm/quench-library-stack/library-stack) | quench-library-stack | 1.0.2026122900 | Your books, comics and manga in the browser with single sign-on, connected afte… |
-| 2026-12-29 08:59:49 | [aegis-os](https://artifacthub.io/packages/helm/aegis-os/aegis-os) | aegis-os | 5.0.0 | Autonomous Cyber-Immune & Self-Healing MAPE-K Platform — Embedded Coraza WAF v3… |
-| 2026-12-29 09:01:55 | [khoist](https://artifacthub.io/packages/helm/khoist/khoist) | khoist | 9.0.7 | Controller, registry, and example for portable composable data products |
-| 2026-12-29 09:04:49 | [ksail-operator](https://artifacthub.io/packages/helm/ksail-operator/ksail-operator) | ksail-operator | 7.176.1 | Create and manage Kubernetes clusters from inside Kubernetes. Declare Vanilla,… |
+| 2026-12-29 09:36:54 | [garage-stack](https://artifacthub.io/packages/helm/quench-garage-stack/garage-stack) | quench-garage-stack | 1.0.2026122900 | The service book of your vehicles with single sign-on, connected after one inst… |
+| 2026-12-29 09:36:59 | [linkace](https://artifacthub.io/packages/helm/quench-linkace/linkace) | quench-linkace | 1.0.2026122900 | LinkAce: a self-hosted bookmark archive with tags, lists, notes, link checks an… |
 
 ## Data source
 

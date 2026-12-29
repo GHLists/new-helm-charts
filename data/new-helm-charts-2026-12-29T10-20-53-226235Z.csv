@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-29T09:36:54Z,garage-stack,quench-garage-stack,1.0.2026122900,"The service book of your vehicles with single sign-on, connected after one install: LubeLogger for service, fuel, costs and reminders, and a Keycloak that comes along for the accounts. QuenchWorks images: built from source or from the official release, CVE-gated, cosign-signed and pinned by digest."
+2026-12-29T09:36:59Z,linkace,quench-linkace,1.0.2026122900,"LinkAce: a self-hosted bookmark archive with tags, lists, notes, link checks and an API. The first admin and APP_KEY are generated at install, before anybody can open the setup pages. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."
