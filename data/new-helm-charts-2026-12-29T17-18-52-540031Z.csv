@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T17:18:19Z,undrain,quench-undrain,1.0.2026122900,"undrain: finds what would block a Kubernetes node drain. One operator Deployment, no node agent and no right to evict: it reads pods and PodDisruptionBudgets, tells a budget that never allows an eviction from one that waits for broken pods, writes a DrainReport per budget, records Events, and lets…"
