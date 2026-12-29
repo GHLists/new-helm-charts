@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T15:00:22Z,idwick,idwick,0.8.0,"Lightweight, headless-first self-hosted OpenID Connect (OIDC) Identity Provider written in Rust (~18 MB RAM)"

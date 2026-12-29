@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 14:20 UTC
+## Latest list — 2026-12-29 15:23 UTC
 
-New charts added between 2026-12-29 13:23 UTC and 2026-12-29 14:20 UTC.
+New charts added between 2026-12-29 14:20 UTC and 2026-12-29 15:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T14-20-34-468207Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T15-23-51-777588Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 13:57:43 | [tetragon-falco-ports](https://artifacthub.io/packages/helm/tetragon-falco-ports/tetragon-falco-ports) | tetragon-falco-ports | 0.1.1 | Falco rules as Tetragon TracingPolicies. Needs Tetragon 1.8 in the cluster. |
+| 2026-12-29 15:00:22 | [idwick](https://artifacthub.io/packages/helm/idwick/idwick) | idwick | 0.8.0 | Lightweight, headless-first self-hosted OpenID Connect (OIDC) Identity Provider… |
 
 ## Data source
 
