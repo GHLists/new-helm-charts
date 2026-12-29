@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 00:20 UTC
+## Latest list — 2026-12-29 01:19 UTC
 
-New charts added between 2026-12-28 23:20 UTC and 2026-12-29 00:20 UTC.
+New charts added between 2026-12-29 00:20 UTC and 2026-12-29 01:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T00-20-14-917145Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T01-19-58-502044Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-28 23:45:19 | [sheets-stack](https://artifacthub.io/packages/helm/quench-sheets-stack/sheets-stack) | quench-sheets-stack | 1.0.2026122900 | Shared spreadsheets with single sign-on, connected after one install: Grist for… |
+| 2026-12-29 00:23:32 | [budget-stack](https://artifacthub.io/packages/helm/quench-budget-stack/budget-stack) | quench-budget-stack | 1.0.2026122901 | A shared household budget with single sign-on, connected after one install: Act… |
+| 2026-12-29 01:12:41 | [share-stack](https://artifacthub.io/packages/helm/quench-share-stack/share-stack) | quench-share-stack | 1.0.2026122900 | File sharing with single sign-on, connected after one install: Zipline for file… |
 
 ## Data source
 
