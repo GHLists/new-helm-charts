@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 10:20 UTC
+## Latest list — 2026-12-29 11:23 UTC
 
-New charts added between 2026-12-29 09:20 UTC and 2026-12-29 10:20 UTC.
+New charts added between 2026-12-29 10:20 UTC and 2026-12-29 11:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T10-20-53-226235Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-29T11-23-01-041469Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 09:36:54 | [garage-stack](https://artifacthub.io/packages/helm/quench-garage-stack/garage-stack) | quench-garage-stack | 1.0.2026122900 | The service book of your vehicles with single sign-on, connected after one inst… |
-| 2026-12-29 09:36:59 | [linkace](https://artifacthub.io/packages/helm/quench-linkace/linkace) | quench-linkace | 1.0.2026122900 | LinkAce: a self-hosted bookmark archive with tags, lists, notes, link checks an… |
+| 2026-12-29 10:31:23 | [dagu](https://artifacthub.io/packages/helm/quench-dagu/dagu) | quench-dagu | 1.0.2026122901 | Dagu: a workflow engine with a web UI, without a database. Workflows are YAML f… |
 
 ## Data source
 
