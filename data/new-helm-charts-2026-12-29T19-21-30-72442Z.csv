@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-29T19:02:55Z,dkron,quench-dkron,1.0.2026122900,"Dkron: distributed cron. Three servers choose a leader that starts jobs on time, so a schedule survives the loss of a node, and optional agents run them. Closed by default, because Dkron has no sign-in and its API runs commands. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned…"
