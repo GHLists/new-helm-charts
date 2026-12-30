@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-30T08:25:09Z,espocrm,quench-espocrm,1.0.2026123001,"EspoCRM: customer relations with contacts, accounts, sales, e-mail, calendars and a REST API. It installs itself with a generated admin password, has no web installer, and PostgreSQL comes with it. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."
+2026-12-30T09:16:13Z,glpi,quench-glpi,1.0.2026123000,"GLPI: IT asset management with a help desk, for computers, software, licenses, contracts and tickets. It installs itself with a generated admin password, has no web installer and none of the public passwords, and MariaDB comes with it. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and…"

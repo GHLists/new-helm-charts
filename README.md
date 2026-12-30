@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 07:20 UTC
+## Latest list — 2026-12-30 09:21 UTC
 
-New charts added between 2026-12-30 06:21 UTC and 2026-12-30 07:20 UTC.
+New charts added between 2026-12-30 08:19 UTC and 2026-12-30 09:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T07-20-23-778869Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T09-21-32-641308Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 06:44:01 | [opencloud](https://artifacthub.io/packages/helm/quench-opencloud/opencloud) | quench-opencloud | 1.0.0 | OpenCloud: file sync and sharing with spaces, versions, WebDAV and a web UI, ne… |
+| 2026-12-30 08:25:09 | [espocrm](https://artifacthub.io/packages/helm/quench-espocrm/espocrm) | quench-espocrm | 1.0.2026123001 | EspoCRM: customer relations with contacts, accounts, sales, e-mail, calendars a… |
+| 2026-12-30 09:16:13 | [glpi](https://artifacthub.io/packages/helm/quench-glpi/glpi) | quench-glpi | 1.0.2026123000 | GLPI: IT asset management with a help desk, for computers, software, licenses,… |
 
 ## Data source
 
