@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 11:22 UTC
+## Latest list — 2026-12-30 12:22 UTC
 
-New charts added between 2026-12-30 10:21 UTC and 2026-12-30 11:22 UTC.
+New charts added between 2026-12-30 11:22 UTC and 2026-12-30 12:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T11-22-26-201031Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T12-22-29-877909Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 11:11:40 | [aidome-exporter](https://artifacthub.io/packages/helm/aidome-exporter/aidome-exporter) | aidome-exporter | 0.1.1 | Prometheus exporter for the AIdome Telemetry API. |
+| 2026-12-30 12:03:34 | [jmeter](https://artifacthub.io/packages/helm/jmeter-chart/jmeter) | jmeter-chart | 1.0.0 | Distributed Apache JMeter load tests on Kubernetes, with scalable servers and a… |
 
 ## Data source
 
