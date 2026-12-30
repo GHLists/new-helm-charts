@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 04:18 UTC
+## Latest list — 2026-12-30 05:20 UTC
 
-New charts added between 2026-12-30 03:22 UTC and 2026-12-30 04:18 UTC.
+New charts added between 2026-12-30 04:18 UTC and 2026-12-30 05:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T04-18-56-473255Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T05-20-16-626066Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 04:11:26 | [go2rtc](https://artifacthub.io/packages/helm/quench-go2rtc/go2rtc) | quench-go2rtc | 1.0.2026123000 | go2rtc: turns camera streams (RTSP, WebRTC, HomeKit, RTMP and more) into one an… |
+| 2026-12-30 04:27:04 | [kube-startup-cpu-dashboard](https://artifacthub.io/packages/helm/kube-startup-cpu-dashboard/kube-startup-cpu-dashboard) | kube-startup-cpu-dashbo… | 0.1.1 | Dashboard and persistent metrics history for Google kube-startup-cpu-boost even… |
+| 2026-12-30 05:02:10 | [solidtime](https://artifacthub.io/packages/helm/quench-solidtime/solidtime) | quench-solidtime | 1.0.0 | Solidtime: self-hosted time tracking with projects, clients, tags, billable rat… |
 
 ## Data source
 

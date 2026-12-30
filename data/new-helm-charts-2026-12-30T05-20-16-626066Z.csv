@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-30T04:27:04Z,kube-startup-cpu-dashboard,kube-startup-cpu-dashboard,0.1.1,Dashboard and persistent metrics history for Google kube-startup-cpu-boost events
+2026-12-30T05:02:10Z,solidtime,quench-solidtime,1.0.0,"Solidtime: self-hosted time tracking with projects, clients, tags, billable rates, reports and an API. Sign-up is closed, the first admin is made at install, and PostgreSQL comes with it. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."
