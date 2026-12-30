@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 16:19 UTC
+## Latest list — 2026-12-30 17:22 UTC
 
-New charts added between 2026-12-30 15:23 UTC and 2026-12-30 16:19 UTC.
+New charts added between 2026-12-30 16:19 UTC and 2026-12-30 17:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T16-19-28-198243Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T17-22-53-036556Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 15:59:06 | [olivetin](https://artifacthub.io/packages/helm/quench-olivetin/olivetin) | quench-olivetin | 1.0.2026123001 | OliveTin: a web page with buttons that run the commands you defined, for people… |
+| 2026-12-30 16:51:00 | [diun](https://artifacthub.io/packages/helm/quench-diun/diun) | quench-diun | 1.0.2026123001 | Diun: watches the images your cluster runs and sends a message when a registry… |
+| 2026-12-30 16:51:41 | [zigbee2mqtt](https://artifacthub.io/packages/helm/quench-zigbee2mqtt/zigbee2mqtt) | quench-zigbee2mqtt | 1.0.2026123001 | Zigbee2MQTT: connects Zigbee lamps, sensors and switches to MQTT without the ma… |
 
 ## Data source
 
