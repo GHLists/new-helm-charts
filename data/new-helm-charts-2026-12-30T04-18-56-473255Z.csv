@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-30T04:11:26Z,go2rtc,quench-go2rtc,1.0.2026123000,"go2rtc: turns camera streams (RTSP, WebRTC, HomeKit, RTMP and more) into one another, for browsers and recorders. A password on the web page, API and RTSP from the first start, and no program but ffmpeg may be started. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by digest."

@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 02:23 UTC
+## Latest list — 2026-12-30 04:18 UTC
 
-New charts added between 2026-12-30 01:22 UTC and 2026-12-30 02:23 UTC.
+New charts added between 2026-12-30 03:22 UTC and 2026-12-30 04:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T02-23-39-045031Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T04-18-56-473255Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 01:42:02 | [openlist](https://artifacthub.io/packages/helm/quench-openlist/openlist) | quench-openlist | 1.0.2026123000 | OpenList: a file browser and WebDAV server that puts local disks, S3 and many c… |
+| 2026-12-30 04:11:26 | [go2rtc](https://artifacthub.io/packages/helm/quench-go2rtc/go2rtc) | quench-go2rtc | 1.0.2026123000 | go2rtc: turns camera streams (RTSP, WebRTC, HomeKit, RTMP and more) into one an… |
 
 ## Data source
 
