@@ -14,15 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 13:22 UTC
+## Latest list — 2026-12-30 15:23 UTC
 
-New charts added between 2026-12-30 12:22 UTC and 2026-12-30 13:22 UTC.
+New charts added between 2026-12-30 14:19 UTC and 2026-12-30 15:23 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T13-22-33-053881Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T15-23-30-147796Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 12:38:05 | [coturn](https://artifacthub.io/packages/helm/quench-coturn/coturn) | quench-coturn | 1.0.2026123000 | coturn, a TURN and STUN server that relays voice and video when two callers can… |
+| 2026-12-30 14:35:15 | [jmeter](https://artifacthub.io/packages/helm/jmeter-chart/jmeter) | jmeter-chart | 1.0.0 | Distributed Apache JMeter load tests on Kubernetes, with scalable servers and a… |
+| 2026-12-30 15:10:57 | [inventree](https://artifacthub.io/packages/helm/quench-inventree/inventree) | quench-inventree | 1.0.2026123000 | InvenTree: parts and stock management with PDF reports and barcodes, a backgrou… |
+| 2026-12-30 15:11:25 | [weblate](https://artifacthub.io/packages/helm/quench-weblate/weblate) | quench-weblate | 1.0.2026123000 | Weblate: web-based translation tied to Git, with Celery and the bundled Postgre… |
 
 ## Data source
 

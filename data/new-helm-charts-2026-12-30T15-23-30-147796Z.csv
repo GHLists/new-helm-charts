@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-30T14:35:15Z,jmeter,jmeter-chart,1.0.0,"Distributed Apache JMeter load tests on Kubernetes, with scalable servers and a controller Job, using the Think-Cube jmeter image"
+2026-12-30T15:10:57Z,inventree,quench-inventree,1.0.2026123000,"InvenTree: parts and stock management with PDF reports and barcodes, a background worker and the bundled PostgreSQL and Valkey. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
+2026-12-30T15:11:25Z,weblate,quench-weblate,1.0.2026123000,"Weblate: web-based translation tied to Git, with Celery and the bundled PostgreSQL and Valkey. Hardened by QuenchWorks: built from source, CVE-gated, cosign-signed and pinned by digest."
