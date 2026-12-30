@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-30T01:42:02Z,openlist,quench-openlist,1.0.2026123000,"OpenList: a file browser and WebDAV server that puts local disks, S3 and many cloud storage services into one tree, with sharing, previews and accounts. The admin is made at install, before anybody can open the setup page. Hardened by QuenchWorks: nonroot, CVE-gated, cosign-signed and pinned by dig…"
