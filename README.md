@@ -14,16 +14,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 23:22 UTC
+## Latest list — 2026-12-30 01:22 UTC
 
-New charts added between 2026-12-29 22:21 UTC and 2026-12-29 23:22 UTC.
+New charts added between 2026-12-30 00:20 UTC and 2026-12-30 01:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-29T23-22-24-653643Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T01-22-34-093238Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-29 23:12:28 | [answer](https://artifacthub.io/packages/helm/quench-answer/answer) | quench-answer | 1.0.2026123000 | Apache Answer: a question and answer site for your team, product or community,… |
-| 2026-12-29 23:18:55 | [verdictan](https://artifacthub.io/packages/helm/verdictan/verdictan) | verdictan | 0.6.97 | Run the Verdictan AI governance gateway with a local policy file |
+| 2026-12-30 00:45:30 | [wardrowbe](https://artifacthub.io/packages/helm/jeffresc/wardrowbe) | jeffresc | 0.1.0 | Self-hosted wardrobe manager with AI-powered outfit suggestions |
+| 2026-12-30 00:52:41 | [invoiceshelf](https://artifacthub.io/packages/helm/quench-invoiceshelf/invoiceshelf) | quench-invoiceshelf | 1.0.2026123000 | InvoiceShelf: invoices, estimates, payments and expenses for freelancers and sm… |
+| 2026-12-30 01:07:38 | [forgejo-runner-rs](https://artifacthub.io/packages/helm/forgejo-runner-rs/forgejo-runner-rs) | forgejo-runner-rs | 1.0.0-rc.3 | Forgejo Actions runner written in Rust, with Docker or Podman next to it |
 
 ## Data source
 

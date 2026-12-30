@@ -1,0 +1,4 @@
+created_at,chart,repository,version,description
+2026-12-30T00:45:30Z,wardrowbe,jeffresc,0.1.0,Self-hosted wardrobe manager with AI-powered outfit suggestions
+2026-12-30T00:52:41Z,invoiceshelf,quench-invoiceshelf,1.0.2026123000,"InvoiceShelf: invoices, estimates, payments and expenses for freelancers and small companies, with PDFs, recurring invoices and a customer portal. The first admin, the company and APP_KEY are made at install, before anybody can open the setup pages. Hardened by QuenchWorks: nonroot, CVE-gated, cosi…"
+2026-12-30T01:07:38Z,forgejo-runner-rs,forgejo-runner-rs,1.0.0-rc.3,"Forgejo Actions runner written in Rust, with Docker or Podman next to it"
