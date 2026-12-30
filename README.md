@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 09:21 UTC
+## Latest list — 2026-12-30 11:22 UTC
 
-New charts added between 2026-12-30 08:19 UTC and 2026-12-30 09:21 UTC.
+New charts added between 2026-12-30 10:21 UTC and 2026-12-30 11:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T09-21-32-641308Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T11-22-26-201031Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 08:25:09 | [espocrm](https://artifacthub.io/packages/helm/quench-espocrm/espocrm) | quench-espocrm | 1.0.2026123001 | EspoCRM: customer relations with contacts, accounts, sales, e-mail, calendars a… |
-| 2026-12-30 09:16:13 | [glpi](https://artifacthub.io/packages/helm/quench-glpi/glpi) | quench-glpi | 1.0.2026123000 | GLPI: IT asset management with a help desk, for computers, software, licenses,… |
+| 2026-12-30 11:11:40 | [aidome-exporter](https://artifacthub.io/packages/helm/aidome-exporter/aidome-exporter) | aidome-exporter | 0.1.1 | Prometheus exporter for the AIdome Telemetry API. |
 
 ## Data source
 

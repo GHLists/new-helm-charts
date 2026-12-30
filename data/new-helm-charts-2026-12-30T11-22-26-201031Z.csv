@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-30T11:11:40Z,aidome-exporter,aidome-exporter,0.1.1,Prometheus exporter for the AIdome Telemetry API.
