@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-30T15:59:06Z,olivetin,quench-olivetin,1.0.2026123001,"OliveTin: a web page with buttons that run the commands you defined, for people who should not have a shell. Everybody signs in, and only the group you name sees and runs an action. Hardened by QuenchWorks: built from source, nonroot, CVE-gated, cosign-signed and pinned by digest."
