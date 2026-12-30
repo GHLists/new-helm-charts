@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-30T12:38:05Z,coturn,quench-coturn,1.0.2026123000,"coturn, a TURN and STUN server that relays voice and video when two callers cannot reach each other directly. For Matrix, Jitsi, Nextcloud Talk and LiveKit. A login is required and private addresses are refused as peers. Hardened by QuenchWorks, nonroot, CVE-gated, cosign-signed and pinned by diges…"

@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 12:22 UTC
+## Latest list — 2026-12-30 13:22 UTC
 
-New charts added between 2026-12-30 11:22 UTC and 2026-12-30 12:22 UTC.
+New charts added between 2026-12-30 12:22 UTC and 2026-12-30 13:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T12-22-29-877909Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T13-22-33-053881Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 12:03:34 | [jmeter](https://artifacthub.io/packages/helm/jmeter-chart/jmeter) | jmeter-chart | 1.0.0 | Distributed Apache JMeter load tests on Kubernetes, with scalable servers and a… |
+| 2026-12-30 12:38:05 | [coturn](https://artifacthub.io/packages/helm/quench-coturn/coturn) | quench-coturn | 1.0.2026123000 | coturn, a TURN and STUN server that relays voice and video when two callers can… |
 
 ## Data source
 
