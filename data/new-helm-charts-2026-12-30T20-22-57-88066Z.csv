@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-30T19:24:52Z,sd-core,sd-core,6.0.0,"Aether SD-Core, an open source, cloud native 5G core for private 5G networks"
+2026-12-30T19:38:35Z,openpanel,korioinc,0.1.2,"OpenPanel with operator-managed Apache Kafka, ClickHouse and Keeper"

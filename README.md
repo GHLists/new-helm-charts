@@ -14,15 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 19:19 UTC
+## Latest list — 2026-12-30 20:22 UTC
 
-New charts added between 2026-12-30 18:22 UTC and 2026-12-30 19:19 UTC.
+New charts added between 2026-12-30 19:19 UTC and 2026-12-30 20:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T19-19-13-702235Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-30T20-22-57-88066Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 18:32:09 | [oops](https://artifacthub.io/packages/helm/oops/oops) | oops | 3.0.1 | A Kubernetes PaaS where humans and AI Agents are equal first-class operators. |
+| 2026-12-30 19:24:52 | [sd-core](https://artifacthub.io/packages/helm/sd-core/sd-core) | sd-core | 6.0.0 | Aether SD-Core, an open source, cloud native 5G core for private 5G networks |
+| 2026-12-30 19:38:35 | [openpanel](https://artifacthub.io/packages/helm/korioinc/openpanel) | korioinc | 0.1.2 | OpenPanel with operator-managed Apache Kafka, ClickHouse and Keeper |
 
 ## Data source
 
