@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 11:21 UTC
+## Latest list — 2026-12-31 13:22 UTC
 
-New charts added between 2026-12-31 10:19 UTC and 2026-12-31 11:21 UTC.
+New charts added between 2026-12-31 12:20 UTC and 2026-12-31 13:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-31T11-21-20-606865Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-31T13-22-36-296166Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-31 10:34:58 | [vfunction-server](https://artifacthub.io/packages/helm/vfunction-server/vfunction-server) | vfunction-server | 5.1.2201 | vFunction Server for Kubernetes - declarative install/upgrade (Helm CLI, Argo C… |
-| 2026-12-31 10:35:11 | [vfunction-server-operator](https://artifacthub.io/packages/helm/vfunction-server-operator/vfunction-server-operator) | vfunction-server-operat… | 5.2.2273 | The vFunction Server Operator - installs and manages a vFunction server in its… |
+| 2026-12-31 13:20:40 | [dexaflow](https://artifacthub.io/packages/helm/dexaflow/dexaflow) | dexaflow | 0.6.5-rc.3 | Dexaflow control plane, a GitOps-first, container-native workflow orchestrator… |
+| 2026-12-31 13:21:27 | [kretto-mcp](https://artifacthub.io/packages/helm/kretto-mcp/kretto-mcp) | kretto-mcp | 0.31.0 | MCP server for kretto: exposes kretto jobs, executions, cronjobs and Actions to… |
 
 ## Data source
 

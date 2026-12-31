@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-31T13:20:40Z,dexaflow,dexaflow,0.6.5-rc.3,"Dexaflow control plane, a GitOps-first, container-native workflow orchestrator (Airflow 3.2.x UI/API compatible)."
+2026-12-31T13:21:27Z,kretto-mcp,kretto-mcp,0.31.0,"MCP server for kretto: exposes kretto jobs, executions, cronjobs and Actions to MCP clients (LLM agents) over the Streamable HTTP transport."
