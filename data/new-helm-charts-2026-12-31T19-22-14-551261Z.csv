@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2026-12-31T18:42:10Z,byparr,kubernetes-homelab-helm-charts,0.1.0,"Deploys Byparr, a FlareSolverr-compatible challenge solver, on Kubernetes"

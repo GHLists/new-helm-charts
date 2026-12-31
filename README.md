@@ -14,16 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 18:20 UTC
+## Latest list — 2026-12-31 19:22 UTC
 
-New charts added between 2026-12-31 17:23 UTC and 2026-12-31 18:20 UTC.
+New charts added between 2026-12-31 18:20 UTC and 2026-12-31 19:22 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-31T18-20-30-98228Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-31T19-22-14-551261Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-31 18:08:29 | [ctxflow](https://artifacthub.io/packages/helm/ctxflow/ctxflow) | ctxflow | 0.8.0 | Self-hosted ctxflow core (source-available, ELv2) on Kubernetes, with an extern… |
-| 2026-12-31 18:09:20 | [karon](https://artifacthub.io/packages/helm/karon/karon) | karon | 2.5.0 | Enterprise live runtime, served-folder, CycloneDX SBOM, TLS certificate, and CV… |
+| 2026-12-31 18:42:10 | [byparr](https://artifacthub.io/packages/helm/kubernetes-homelab-helm-charts/byparr) | kubernetes-homelab-helm… | 0.1.0 | Deploys Byparr, a FlareSolverr-compatible challenge solver, on Kubernetes |
 
 ## Data source
 
