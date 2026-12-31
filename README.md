@@ -14,16 +14,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 20:22 UTC
+## Latest list — 2026-12-31 00:19 UTC
 
-New charts added between 2026-12-30 19:19 UTC and 2026-12-30 20:22 UTC.
+New charts added between 2026-12-30 23:21 UTC and 2026-12-31 00:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-30T20-22-57-88066Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-31T00-19-48-045223Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 19:24:52 | [sd-core](https://artifacthub.io/packages/helm/sd-core/sd-core) | sd-core | 6.0.0 | Aether SD-Core, an open source, cloud native 5G core for private 5G networks |
-| 2026-12-30 19:38:35 | [openpanel](https://artifacthub.io/packages/helm/korioinc/openpanel) | korioinc | 0.1.2 | OpenPanel with operator-managed Apache Kafka, ClickHouse and Keeper |
+| 2026-12-30 23:23:11 | [azureblob](https://artifacthub.io/packages/helm/speedscale-byoc/azureblob) | speedscale-byoc | 1.2.1 | Speedscale BYOC → OTel Collector → Azure Blob Storage. The collector's azureblo… |
+| 2026-12-30 23:23:11 | [elasticsearch](https://artifacthub.io/packages/helm/speedscale-byoc/elasticsearch) | speedscale-byoc | 1.0.2 | Speedscale BYOC reference architecture — OTel Collector → Elasticsearch → Kiban… |
+| 2026-12-30 23:23:11 | [fluentbit-s3](https://artifacthub.io/packages/helm/speedscale-byoc/fluentbit-s3) | speedscale-byoc | 2.3.1 | Speedscale BYOC reference architecture — OTel Collector → Amazon S3. The chart… |
+| 2026-12-30 23:23:12 | [grafana](https://artifacthub.io/packages/helm/speedscale-byoc/grafana) | speedscale-byoc | 2.0.1 | Speedscale BYOC reference architecture — OTel Collector → Loki → Grafana. Singl… |
 
 ## Data source
 
