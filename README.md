@@ -14,16 +14,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 13:22 UTC
+## Latest list — 2026-12-31 18:20 UTC
 
-New charts added between 2026-12-31 12:20 UTC and 2026-12-31 13:22 UTC.
+New charts added between 2026-12-31 17:23 UTC and 2026-12-31 18:20 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-31T13-22-36-296166Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-31T18-20-30-98228Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-31 13:20:40 | [dexaflow](https://artifacthub.io/packages/helm/dexaflow/dexaflow) | dexaflow | 0.6.5-rc.3 | Dexaflow control plane, a GitOps-first, container-native workflow orchestrator… |
-| 2026-12-31 13:21:27 | [kretto-mcp](https://artifacthub.io/packages/helm/kretto-mcp/kretto-mcp) | kretto-mcp | 0.31.0 | MCP server for kretto: exposes kretto jobs, executions, cronjobs and Actions to… |
+| 2026-12-31 18:08:29 | [ctxflow](https://artifacthub.io/packages/helm/ctxflow/ctxflow) | ctxflow | 0.8.0 | Self-hosted ctxflow core (source-available, ELv2) on Kubernetes, with an extern… |
+| 2026-12-31 18:09:20 | [karon](https://artifacthub.io/packages/helm/karon/karon) | karon | 2.5.0 | Enterprise live runtime, served-folder, CycloneDX SBOM, TLS certificate, and CV… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,chart,repository,version,description
+2026-12-31T18:08:29Z,ctxflow,ctxflow,0.8.0,"Self-hosted ctxflow core (source-available, ELv2) on Kubernetes, with an external PostgreSQL."
+2026-12-31T18:09:20Z,karon,karon,2.5.0,"Enterprise live runtime, served-folder, CycloneDX SBOM, TLS certificate, and CVE/KEV/EPSS discovery platform"
