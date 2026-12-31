@@ -14,18 +14,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 00:19 UTC
+## Latest list — 2026-12-31 07:18 UTC
 
-New charts added between 2026-12-30 23:21 UTC and 2026-12-31 00:19 UTC.
+New charts added between 2026-12-31 06:18 UTC and 2026-12-31 07:18 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-31T00-19-48-045223Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-31T07-18-59-205778Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-30 23:23:11 | [azureblob](https://artifacthub.io/packages/helm/speedscale-byoc/azureblob) | speedscale-byoc | 1.2.1 | Speedscale BYOC → OTel Collector → Azure Blob Storage. The collector's azureblo… |
-| 2026-12-30 23:23:11 | [elasticsearch](https://artifacthub.io/packages/helm/speedscale-byoc/elasticsearch) | speedscale-byoc | 1.0.2 | Speedscale BYOC reference architecture — OTel Collector → Elasticsearch → Kiban… |
-| 2026-12-30 23:23:11 | [fluentbit-s3](https://artifacthub.io/packages/helm/speedscale-byoc/fluentbit-s3) | speedscale-byoc | 2.3.1 | Speedscale BYOC reference architecture — OTel Collector → Amazon S3. The chart… |
-| 2026-12-30 23:23:12 | [grafana](https://artifacthub.io/packages/helm/speedscale-byoc/grafana) | speedscale-byoc | 2.0.1 | Speedscale BYOC reference architecture — OTel Collector → Loki → Grafana. Singl… |
+| 2026-12-31 06:20:02 | [generic_service](https://artifacthub.io/packages/helm/loeken-at-home/generic_service) | loeken-at-home | 1.0.0 | a helm chart to install sinusbot |
+| 2026-12-31 06:20:02 | [home-assistant](https://artifacthub.io/packages/helm/loeken-at-home/home-assistant) | loeken-at-home | 2026.12.3 | home-assistant - a free and open-source software for home automation designed t… |
+| 2026-12-31 06:20:02 | [jellyfin](https://artifacthub.io/packages/helm/loeken-at-home/jellyfin) | loeken-at-home | 10.11.11 | a helm chart to install jellyfin |
+| 2026-12-31 06:20:02 | [jellyseerr](https://artifacthub.io/packages/helm/loeken-at-home/jellyseerr) | loeken-at-home | 3.1.0 | a helm chart to install jellyseer |
+| 2026-12-31 06:20:02 | [nzbget](https://artifacthub.io/packages/helm/loeken-at-home/nzbget) | loeken-at-home | 26.3.0-ls278 | nzbget - efficient usenet downloader. |
+| 2026-12-31 06:20:02 | [prowlarr](https://artifacthub.io/packages/helm/loeken-at-home/prowlarr) | loeken-at-home | 1.37.0 | prowlarr - Prowlarr is an indexer manager/proxy built on the popular *arr softw… |
+| 2026-12-31 06:20:02 | [radarr](https://artifacthub.io/packages/helm/loeken-at-home/radarr) | loeken-at-home | 5.27.0-nightly | a helm chart to install radarr |
+| 2026-12-31 06:20:02 | [sinusbot](https://artifacthub.io/packages/helm/loeken-at-home/sinusbot) | loeken-at-home | 2.3.0 | a helm chart to install sinusbot |
+| 2026-12-31 06:20:02 | [sonarr](https://artifacthub.io/packages/helm/loeken-at-home/sonarr) | loeken-at-home | 4.0.20 | sonarr - an internet PVR for Usenet and Torrents. |
+| 2026-12-31 06:20:02 | [uptime-kuma](https://artifacthub.io/packages/helm/loeken-at-home/uptime-kuma) | loeken-at-home | 2.5.14 | a helm chart to install uptime-kuma |
+| 2026-12-31 06:20:02 | [vaultwarden](https://artifacthub.io/packages/helm/loeken-at-home/vaultwarden) | loeken-at-home | 1.38.0-alpine | vaultwarden - unofficial bitwarden compatible server written in rust, formerly… |
 
 ## Data source
 
