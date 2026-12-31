@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 19:22 UTC
+## Latest list — 2026-12-31 21:21 UTC
 
-New charts added between 2026-12-31 18:20 UTC and 2026-12-31 19:22 UTC.
+New charts added between 2026-12-31 20:19 UTC and 2026-12-31 21:21 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-31T19-22-14-551261Z.csv)
+[Full CSV](data/new-helm-charts-2026-12-31T21-21-06-659363Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-31 18:42:10 | [byparr](https://artifacthub.io/packages/helm/kubernetes-homelab-helm-charts/byparr) | kubernetes-homelab-helm… | 0.1.0 | Deploys Byparr, a FlareSolverr-compatible challenge solver, on Kubernetes |
+| 2026-12-31 20:25:11 | [secret-contract-operator](https://artifacthub.io/packages/helm/secret-contract-operator/secret-contract-operator) | secret-contract-operator | 0.1.0 | Validate application requirements for Kubernetes Secrets |
 
 ## Data source
 
