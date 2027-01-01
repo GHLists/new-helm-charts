@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2027-01-01T16:51:58Z,kubecapybara,kubecapybara,0.1.0,"eBPF observability for Kubernetes - pod-to-pod latency, DNS, CPU time breakdown, crashes, rollouts"

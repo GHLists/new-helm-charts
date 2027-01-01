@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 15:21 UTC
+## Latest list — 2027-01-01 17:23 UTC
 
-New charts added between 2027-01-01 14:22 UTC and 2027-01-01 15:21 UTC.
+New charts added between 2027-01-01 16:19 UTC and 2027-01-01 17:23 UTC.
 
-[Full CSV](data/new-helm-charts-2027-01-01T15-21-10-263717Z.csv)
+[Full CSV](data/new-helm-charts-2027-01-01T17-23-01-3065Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2027-01-01 15:12:22 | [nono-operator](https://artifacthub.io/packages/helm/nono-operator/nono-operator) | nono-operator | 0.5.1 | Run sandboxed batch agents on Kubernetes with nono |
+| 2027-01-01 16:51:58 | [kubecapybara](https://artifacthub.io/packages/helm/kubecapybara/kubecapybara) | kubecapybara | 0.1.0 | eBPF observability for Kubernetes - pod-to-pod latency, DNS, CPU time breakdown… |
 
 ## Data source
 
