@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 21:20 UTC
+## Latest list — 2027-01-01 22:21 UTC
 
-New charts added between 2027-01-01 20:20 UTC and 2027-01-01 21:20 UTC.
+New charts added between 2027-01-01 21:20 UTC and 2027-01-01 22:21 UTC.
 
-[Full CSV](data/new-helm-charts-2027-01-01T21-20-36-67586Z.csv)
+[Full CSV](data/new-helm-charts-2027-01-01T22-21-59-911827Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2027-01-01 21:04:25 | [cnds](https://artifacthub.io/packages/helm/cnds/cnds) | cnds | 0.0.3 | CNDS (Cloud Native Directory Services) — a managed Active Directory on Samba fo… |
+| 2027-01-01 21:22:31 | [kamaji-crds](https://artifacthub.io/packages/helm/clastix/kamaji-crds) | clastix | 0.0.0+latest | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 
 ## Data source
 
