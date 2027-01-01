@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 21:21 UTC
+## Latest list — 2027-01-01 05:19 UTC
 
-New charts added between 2026-12-31 20:19 UTC and 2026-12-31 21:21 UTC.
+New charts added between 2027-01-01 04:19 UTC and 2027-01-01 05:19 UTC.
 
-[Full CSV](data/new-helm-charts-2026-12-31T21-21-06-659363Z.csv)
+[Full CSV](data/new-helm-charts-2027-01-01T05-19-38-63104Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2026-12-31 20:25:11 | [secret-contract-operator](https://artifacthub.io/packages/helm/secret-contract-operator/secret-contract-operator) | secret-contract-operator | 0.1.0 | Validate application requirements for Kubernetes Secrets |
+| 2027-01-01 04:50:48 | [schema-atlas](https://artifacthub.io/packages/helm/schema-atlas/schema-atlas) | schema-atlas | 0.1.1 | SchemaAtlas — Unified Database Portal for guarded, read-only exploration |
 
 ## Data source
 
