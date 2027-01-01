@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 14:22 UTC
+## Latest list — 2027-01-01 15:21 UTC
 
-New charts added between 2027-01-01 13:20 UTC and 2027-01-01 14:22 UTC.
+New charts added between 2027-01-01 14:22 UTC and 2027-01-01 15:21 UTC.
 
-[Full CSV](data/new-helm-charts-2027-01-01T14-22-07-227235Z.csv)
+[Full CSV](data/new-helm-charts-2027-01-01T15-21-10-263717Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2027-01-01 13:48:04 | [gluecksrad-wheel](https://artifacthub.io/packages/helm/gluecksradonline/gluecksrad-wheel) | gluecksradonline | 0.1.0 | Self-hosted random wheel picker for classrooms, families and teams, maintained… |
+| 2027-01-01 15:12:22 | [nono-operator](https://artifacthub.io/packages/helm/nono-operator/nono-operator) | nono-operator | 0.5.1 | Run sandboxed batch agents on Kubernetes with nono |
 
 ## Data source
 
