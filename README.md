@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 17:23 UTC
+## Latest list — 2027-01-01 21:20 UTC
 
-New charts added between 2027-01-01 16:19 UTC and 2027-01-01 17:23 UTC.
+New charts added between 2027-01-01 20:20 UTC and 2027-01-01 21:20 UTC.
 
-[Full CSV](data/new-helm-charts-2027-01-01T17-23-01-3065Z.csv)
+[Full CSV](data/new-helm-charts-2027-01-01T21-20-36-67586Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2027-01-01 16:51:58 | [kubecapybara](https://artifacthub.io/packages/helm/kubecapybara/kubecapybara) | kubecapybara | 0.1.0 | eBPF observability for Kubernetes - pod-to-pod latency, DNS, CPU time breakdown… |
+| 2027-01-01 21:04:25 | [cnds](https://artifacthub.io/packages/helm/cnds/cnds) | cnds | 0.0.3 | CNDS (Cloud Native Directory Services) — a managed Active Directory on Samba fo… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,chart,repository,version,description
+2027-01-01T21:04:25Z,cnds,cnds,0.0.3,"CNDS (Cloud Native Directory Services) — a managed Active Directory on Samba for Kubernetes: domain controllers, directory objects, Group Policy, file servers, certificate enrollment, RADIUS, Windows updates and backup/restore, all as cnds.dev/v1alpha1 resources."
