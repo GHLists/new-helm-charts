@@ -14,15 +14,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 08:19 UTC
+## Latest list — 2027-01-01 13:20 UTC
 
-New charts added between 2027-01-01 07:20 UTC and 2027-01-01 08:19 UTC.
+New charts added between 2027-01-01 12:21 UTC and 2027-01-01 13:20 UTC.
 
-[Full CSV](data/new-helm-charts-2027-01-01T08-19-25-941315Z.csv)
+[Full CSV](data/new-helm-charts-2027-01-01T13-20-25-190885Z.csv)
 
 | Created (UTC) | Chart | Repository | Version | Description |
 | :------------ | :---- | :--------- | :------ | :---------- |
-| 2027-01-01 07:35:40 | [wikistead](https://artifacthub.io/packages/helm/wikistead/wikistead) | wikistead | 0.4.3 | Self-hostable multi-tenant collaborative knowledge base — anonymous real-time e… |
+| 2027-01-01 12:40:38 | [blackflame](https://artifacthub.io/packages/helm/blackflame/blackflame) | blackflame | 0.1.0-rc.2 | A Flame-compatible homelab dashboard with Kubernetes and Docker discovery. |
 
 ## Data source
 
